@@ -1,0 +1,76 @@
+{
+  "slug": "cheetah",
+  "commonName": "Cheetah",
+  "scientificName": "Acinonyx jubatus",
+  "gbifKey": 2435270,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "africa",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      25,
+      -5
+    ],
+    "zoom": 2.2
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The cheetah is one of the fastest land animals, with top speeds between 80 and 112 km/h. It can keep up a chase for only about 500 m, so it must first get close. Some males hold a territory and mark its edges with scent and scratches.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.1 to 1.5 m long, and 21 to 72 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly gazelles, plus impalas, other small and medium grazers, hares and birds.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Grassland and desert.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Parts of Africa. It once ranged from Arabia to central India as well.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Acinonyx jubatus (cheetah)",
+      "url": "https://animaldiversity.org/accounts/Acinonyx_jubatus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/cheetah/photo.jpg",
+    "alt": "A cheetah standing at the edge of trees",
+    "author": "AfricanConservation",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/cheetah/silhouette.svg",
+    "alt": "A cheetah running at full stretch",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/36338b79-0f53-4977-9e1b-e61c89cdaf4b"
+  },
+  "sensitive": false,
+  "stories": []
+}

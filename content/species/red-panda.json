@@ -1,0 +1,82 @@
+{
+  "slug": "red-panda",
+  "commonName": "Red panda",
+  "scientificName": "Ailurus fulgens",
+  "gbifKey": 5219446,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      91,
+      28
+    ],
+    "zoom": 4.0
+  },
+  "movement": {
+    "kind": "local",
+    "source": "redpanda-gps"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The red panda lives mostly in trees, where it sleeps and uses its long ringed tail for balance. It can climb down a trunk head first. It is most active at dawn, at dusk and during the night.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "56 to 63 cm long, with a tail of 37 to 47 cm. It weighs 3.7 to 6.2 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly bamboo leaves, plus berries, blossom, bird eggs and other small leaves.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Cool mountain forest with bamboo and hollow trees, 2,200 to 4,800 m up.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The Himalayas, from Nepal through northern India and Myanmar to southwest China.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "redpanda-gps",
+      "publisher": "Movement Ecology",
+      "title": "Movement and dispersal of a habitat specialist in human-dominated landscapes: a case study of the red panda",
+      "url": "https://doi.org/10.1186/s40462-021-00297-z",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Ailurus fulgens (red panda)",
+      "url": "https://animaldiversity.org/accounts/Ailurus_fulgens/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/red-panda/photo.jpg",
+    "alt": "A red panda walking along a branch",
+    "author": "Mathias Appel",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/red-panda/silhouette.svg",
+    "alt": "A red panda walking",
+    "author": "Xavier A. Jenkins",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/02990f6d-82d3-45a9-b85e-99deb69d2a96"
+  },
+  "sensitive": true,
+  "stories": []
+}

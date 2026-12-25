@@ -1,0 +1,76 @@
+{
+  "slug": "jaguar",
+  "commonName": "Jaguar",
+  "scientificName": "Panthera onca",
+  "gbifKey": 5219426,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "central-south-america",
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -70,
+      -5
+    ],
+    "zoom": 2.2
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The jaguar is the largest cat in the Americas. It swims very well and usually lives near water. It can kill in an instant by biting through the back of the skull with its canine teeth.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.5 to 1.85 m long, and 68 to 136 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Over 85 kinds of animals, above all peccaries, tapirs and deer, and also caimans and turtles.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Dense tropical forest, swamps and scrub, usually near water.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "From Mexico to northern Argentina. Very few remain in the United States.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Panthera onca (jaguar)",
+      "url": "https://animaldiversity.org/accounts/Panthera_onca/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/jaguar/photo.jpg",
+    "alt": "A jaguar walking along a sandy river bank",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River.JPG"
+  },
+  "silhouette": {
+    "src": "/animals/jaguar/silhouette.svg",
+    "alt": "A jaguar standing",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/c5362c8a-0c93-41f5-9d4d-674dbe231318"
+  },
+  "sensitive": false,
+  "stories": []
+}

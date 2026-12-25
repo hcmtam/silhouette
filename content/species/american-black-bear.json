@@ -1,0 +1,75 @@
+{
+  "slug": "american-black-bear",
+  "commonName": "American black bear",
+  "scientificName": "Ursus americanus",
+  "gbifKey": 2433407,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -100,
+      46
+    ],
+    "zoom": 2.2
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Not every black bear is black: in the west many are brown, cinnamon or blond. What they eat follows the seasons, from fresh grass in spring to berries in summer and nuts in autumn. They are usually most active at dawn and dusk.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.2 to 2 m long. Males weigh 47 to 409 kg and females 39 to 236 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly plants: grass, berries, fruit and nuts.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Forest with thick undergrowth that is hard to reach and rich in food.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "From Alaska and Canada through much of the United States to central Mexico.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Ursus americanus (American black bear)",
+      "url": "https://animaldiversity.org/accounts/Ursus_americanus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/american-black-bear/photo.jpg",
+    "alt": "An American black bear walking",
+    "author": "HBarrison",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canadian_Rockies_-_the_bear_at_Lake_Louise.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/american-black-bear/silhouette.svg",
+    "alt": "An American black bear walking",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/369a7880-4798-41bf-851a-ec5da17fafa3"
+  },
+  "sensitive": false,
+  "stories": []
+}

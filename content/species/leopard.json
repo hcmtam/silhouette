@@ -1,0 +1,76 @@
+{
+  "slug": "leopard",
+  "commonName": "Leopard",
+  "scientificName": "Panthera pardus",
+  "gbifKey": 5219436,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "africa",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      50,
+      10
+    ],
+    "zoom": 1.8
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The leopard hunts alone at night. It creeps to within 3 to 10 m of its prey before it pounces, and seldom gives chase. It then often carries its meal up a tree, where it can eat in peace.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.6 to 2.3 m long, and 17 to 65 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly animals of 10 to 40 kg, such as small antelope, gazelles, deer, pigs and monkeys.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Woodland, savanna, forest, mountains, scrub and desert.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Africa and parts of Asia, from Arabia to India, Sri Lanka and Java.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Panthera pardus (leopard)",
+      "url": "https://animaldiversity.org/accounts/Panthera_pardus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/leopard/photo.jpg",
+    "alt": "A leopard resting on a tree branch",
+    "author": "Sumeet Moghe",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/leopard/silhouette.svg",
+    "alt": "A leopard walking",
+    "author": "Ivan Iofrida",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/b79d7633-c28d-4e0b-9f20-a28c9d4a4825"
+  },
+  "sensitive": false,
+  "stories": []
+}

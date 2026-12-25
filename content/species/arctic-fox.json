@@ -1,0 +1,85 @@
+{
+  "slug": "arctic-fox",
+  "commonName": "Arctic fox",
+  "scientificName": "Vulpes lagopus",
+  "gbifKey": 5219303,
+  "obisName": "Vulpes lagopus",
+  "group": "carnivores",
+  "regions": [
+    "arctic",
+    "europe",
+    "north-america",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      -20,
+      68
+    ],
+    "zoom": 1.7
+  },
+  "movement": {
+    "kind": "local",
+    "source": "wiki-fox"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The Arctic fox stays active all winter. In summer it stores extra food under stones for later. Most foxes stay within their home range, but a few travel far: one crossed the ice to Canada, covering 3,506 km in 76 days.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 5.2 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly lemmings inland in summer. In winter, seabirds, fish, seals and other sea life.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Treeless tundra, usually near the coast.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The Arctic parts of Europe, Asia and North America, with Greenland and Iceland.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "wiki-fox",
+      "publisher": "Wikipedia",
+      "title": "Arctic fox",
+      "url": "https://en.wikipedia.org/wiki/Arctic_fox",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Vulpes lagopus (Arctic fox)",
+      "url": "https://animaldiversity.org/accounts/Vulpes_lagopus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/arctic-fox/photo.jpg",
+    "alt": "A white Arctic fox sitting in snow",
+    "author": "Jonatan Pie ( unsplash.com/@r3dmax )",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_(cropped_3).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/arctic-fox/silhouette.svg",
+    "alt": "An Arctic fox standing",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/8e5dfa51-961d-48be-acda-fd7a00f0e565"
+  },
+  "sensitive": false,
+  "stories": []
+}

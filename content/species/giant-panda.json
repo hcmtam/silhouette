@@ -1,0 +1,82 @@
+{
+  "slug": "giant-panda",
+  "commonName": "Giant panda",
+  "scientificName": "Ailuropoda melanoleuca",
+  "gbifKey": 2433399,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      104.5,
+      31.5
+    ],
+    "zoom": 4.6
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "panda-gps"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Bamboo makes up over 99% of a giant panda’s food. It has so little goodness that the panda eats for 10 to 12 hours a day. An extra “thumb”, really a wrist bone under a pad of skin, helps it grip the stems.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.5 to 1.8 m long, and 80 to 125 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Almost only bamboo.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Mountain forest with bamboo. In winter it moves down to lower ground.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "A few mountain areas in central China.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "panda-gps",
+      "publisher": "Zoological Research",
+      "title": "Stable seasonal migration patterns in giant pandas",
+      "url": "https://doi.org/10.24272/j.issn.2095-8137.2022.421",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Ailuropoda melanoleuca (giant panda)",
+      "url": "https://animaldiversity.org/accounts/Ailuropoda_melanoleuca/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/giant-panda/photo.jpg",
+    "alt": "A giant panda standing on a log",
+    "author": "J. Patrick Fischer",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
+  },
+  "silhouette": {
+    "src": "/animals/giant-panda/silhouette.svg",
+    "alt": "A giant panda walking",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/887ea34b-b62a-4126-9e98-434d6000dd0c"
+  },
+  "sensitive": true,
+  "stories": []
+}

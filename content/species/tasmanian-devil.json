@@ -1,0 +1,75 @@
+{
+  "slug": "tasmanian-devil",
+  "commonName": "Tasmanian devil",
+  "scientificName": "Sarcophilus harrisii",
+  "gbifKey": 2435451,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      146.6,
+      -42
+    ],
+    "zoom": 5.6
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The Tasmanian devil is a night-time scavenger with a massive head and strong jaws. It eats everything, even bones and fur. Devils usually live alone, but they growl and screech at one another when they meet over food.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "53 to 80 cm long, and 4 to 12 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly dead animals, such as wombats, wallabies, sheep and rabbits.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Coastal heath and open grazing land.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Tasmania, though fossils show it once lived on the Australian mainland.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Sarcophilus harrisii (Tasmanian devil)",
+      "url": "https://animaldiversity.org/accounts/Sarcophilus_harrisii/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/tasmanian-devil/photo.jpg",
+    "alt": "A Tasmanian devil sitting on grass",
+    "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarcophilus_harrisii_taranna.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/tasmanian-devil/silhouette.svg",
+    "alt": "A Tasmanian devil walking",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/b511b4fa-c6c4-437e-b286-3c67c3b1aaac"
+  },
+  "sensitive": true,
+  "stories": []
+}

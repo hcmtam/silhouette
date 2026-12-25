@@ -1,0 +1,78 @@
+{
+  "slug": "brown-bear",
+  "commonName": "Brown bear",
+  "scientificName": "Ursus arctos",
+  "gbifKey": 2433433,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "north-america",
+    "europe",
+    "asia",
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -30,
+      62
+    ],
+    "zoom": 1.5
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The brown bear eats almost anything, from roots and berries to moths and salmon. In autumn some travel hundreds of kilometres to reach a good supply of food. In winter it sleeps, but lightly enough to be woken.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1 to 2.8 m long, and 80 to over 600 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Grass, roots, nuts, berries, insects, small animals and salmon.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Desert edges, forest, mountains, tundra and coasts.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Northwestern North America, and parts of Europe and Asia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Ursus arctos (brown bear)",
+      "url": "https://animaldiversity.org/accounts/Ursus_arctos/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/brown-bear/photo.jpg",
+    "alt": "A brown bear standing in long grass",
+    "author": "Yathin S Krishnappa",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/brown-bear/silhouette.svg",
+    "alt": "A brown bear walking",
+    "author": "Kai Caspar",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/1cddcd20-9c80-4c98-9a3a-881e724ee4e7"
+  },
+  "sensitive": false,
+  "stories": []
+}

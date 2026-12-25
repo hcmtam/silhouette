@@ -1,0 +1,76 @@
+{
+  "slug": "puma",
+  "commonName": "Puma",
+  "scientificName": "Puma concolor",
+  "gbifKey": 2435099,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "north-america",
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -90,
+      15
+    ],
+    "zoom": 1.6
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The puma goes by many names, including cougar and mountain lion. It creeps up close, leaps on its prey’s back, and hides large kills under leaves to eat later. In some areas it moves between a summer and a winter range.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "86 cm to 1.5 m long, and 29 to 120 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly deer, elk and moose, plus smaller animals such as squirrels and beavers.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Mountain and lowland forest, grassland, dry scrub and swamps.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "From western Canada to southern Argentina and Chile, with a few in Florida.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Puma concolor (cougar)",
+      "url": "https://animaldiversity.org/accounts/Puma_concolor/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/puma/photo.jpg",
+    "alt": "A puma standing on a rocky ledge",
+    "author": "National Park Service",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mountain_Lion_in_Glacier_National_Park.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/puma/silhouette.svg",
+    "alt": "A puma walking",
+    "author": "An Ignorant Atheist",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/3f8eff77-2868-4121-8d7d-a55ebdd49e04"
+  },
+  "sensitive": false,
+  "stories": []
+}

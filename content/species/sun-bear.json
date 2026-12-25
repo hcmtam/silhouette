@@ -1,0 +1,75 @@
+{
+  "slug": "sun-bear",
+  "commonName": "Sun bear",
+  "scientificName": "Helarctos malayanus",
+  "gbifKey": 2433403,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      105,
+      8
+    ],
+    "zoom": 2.9
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The sun bear is the smallest bear. It climbs well, and sleeps and sunbathes in trees. Its long tongue reaches insects in trees, termites in their nests and honey in beehives.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.2 to 1.5 m long, and 27 to 65 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly bees, termites and earthworms, and fruit when it can find some.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Dense lowland tropical forest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "From the eastern Himalayas and southern China to the Malay Peninsula.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Helarctos malayanus (sun bear)",
+      "url": "https://animaldiversity.org/accounts/Helarctos_malayanus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/sun-bear/photo.jpg",
+    "alt": "A sun bear sitting, with its pale chest patch showing",
+    "author": "Rushenb",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sun-bear.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/sun-bear/silhouette.svg",
+    "alt": "A sun bear walking",
+    "author": "Tracy A. Heath",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/22938c15-0d24-4d45-a403-4280a10cd3d1"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "lion",
+  "commonName": "Lion",
+  "scientificName": "Panthera leo",
+  "gbifKey": 5219404,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "africa",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      28,
+      -8
+    ],
+    "zoom": 2.2
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Lions are the only cats whose males have manes. They live in prides of 2 to 40, though the whole pride is rarely together at once. Where prey is plentiful, they sleep for about 20 hours a day.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "2.4 to 3.3 m long. Males weigh about 189 kg and females about 126 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Common large grazers such as zebra, wildebeest, impala and gazelles.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Plains and savanna with plenty of prey and some cover.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Much of Africa south of the Sahara, and one forest in northwest India.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Panthera leo (lion)",
+      "url": "https://animaldiversity.org/accounts/Panthera_leo/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/lion/photo.jpg",
+    "alt": "A male lion lying on a rock",
+    "author": "Giles Laurent",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/lion/silhouette.svg",
+    "alt": "A male lion walking",
+    "author": "Lisa Nicvert",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/b2ea5bb0-2208-4b2d-8734-0432be9b9ce8"
+  },
+  "sensitive": false,
+  "stories": []
+}

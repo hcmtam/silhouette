@@ -1,0 +1,75 @@
+{
+  "slug": "african-wild-dog",
+  "commonName": "African wild dog",
+  "scientificName": "Lycaon pictus",
+  "gbifKey": 5219317,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      25,
+      -12
+    ],
+    "zoom": 2.6
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "No two African wild dogs have the same coat: each has its own pattern of brown, red, black, yellow and white. They hunt in packs, usually of 7 to 15, and chase prey for several kilometres. They almost never eat animals they did not kill.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "75 cm to 1.1 m long, and 18 to 36 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly mammals about twice their own weight, such as impala.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Grassland, savanna and open woodland. A pack’s home range can cover 2,000 square km.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Scattered parts of Africa south of the Sahara, mostly in the south.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Lycaon pictus (African wild dog)",
+      "url": "https://animaldiversity.org/accounts/Lycaon_pictus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/african-wild-dog/photo.jpg",
+    "alt": "An African wild dog trotting over dry ground",
+    "author": "AfricanConservation",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:African_Wild_Dog_at_Working_with_Wildlife.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/african-wild-dog/silhouette.svg",
+    "alt": "An African wild dog standing",
+    "author": "Lisa Nicvert",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/832e5f72-4291-4916-bbbe-3a540b01fa1a"
+  },
+  "sensitive": true,
+  "stories": []
+}

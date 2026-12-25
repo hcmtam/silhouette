@@ -1,0 +1,75 @@
+{
+  "slug": "spotted-hyena",
+  "commonName": "Spotted hyena",
+  "scientificName": "Crocuta crocuta",
+  "gbifKey": 5218781,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      22,
+      -5
+    ],
+    "zoom": 2.2
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Spotted hyenas are known as scavengers, but in one Kalahari study they had killed 70% of their food themselves. They live in clans of 3 to 80, and every female ranks above every male. They can chase prey at up to 60 km/h.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "95 cm to 1.5 m long, and 45 to 80 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Wildebeest, zebra, gazelles and many other animals, killed or found dead.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open, dry country such as savanna and semi-desert, and mountain forest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Much of Africa south of the Sahara.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Crocuta crocuta (spotted hyena)",
+      "url": "https://animaldiversity.org/accounts/Crocuta_crocuta/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/spotted-hyena/photo.jpg",
+    "alt": "A spotted hyena walking through low plants",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spotted_hyena_(Crocuta_crocuta).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/spotted-hyena/silhouette.svg",
+    "alt": "A spotted hyena walking",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/49b72776-1f99-442b-a084-65f402cdbd69"
+  },
+  "sensitive": false,
+  "stories": []
+}

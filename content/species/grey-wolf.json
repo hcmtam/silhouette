@@ -1,0 +1,78 @@
+{
+  "slug": "grey-wolf",
+  "commonName": "Grey wolf",
+  "scientificName": "Canis lupus",
+  "gbifKey": 5219173,
+  "obisName": null,
+  "group": "carnivores",
+  "regions": [
+    "north-america",
+    "europe",
+    "asia",
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -20,
+      60
+    ],
+    "zoom": 1.5
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Grey wolves live in packs, usually of five to nine. Working together, they can bring down animals as large as moose and bison. A pack stays in one place for part of the year, then roams in autumn and winter.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "87 cm to 1.3 m long with the tail, and 23 to 80 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Large grazers such as moose, elk and reindeer, plus smaller prey and dead animals.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Almost anywhere, from tundra and forest to prairie and dry land.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Parts of North America, Europe and Asia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Canis lupus (gray wolf)",
+      "url": "https://animaldiversity.org/accounts/Canis_lupus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/grey-wolf/photo.jpg",
+    "alt": "A grey wolf standing in snow",
+    "author": "User:Mas3cf",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/grey-wolf/silhouette.svg",
+    "alt": "A grey wolf lying down and howling",
+    "author": "François-Louis PELISSIER",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/98e693d8-b353-4952-9547-e60ec8fe8386"
+  },
+  "sensitive": false,
+  "stories": []
+}
