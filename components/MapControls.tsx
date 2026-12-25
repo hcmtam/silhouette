@@ -56,7 +56,7 @@ export function MapControls({ filter, hasObis, onChange }: Props) {
         )}
       </div>
       {hasObis && filter.month && <p>OBIS can&apos;t be filtered by month, so this shows GBIF only.</p>}
-      <p>Dots show where people recorded this animal, not how many there are.</p>
+      <p>Dots are reported sightings.</p>
     </div>
   )
 }
