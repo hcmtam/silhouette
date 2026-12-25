@@ -29,6 +29,7 @@ export function creditProblems(saved: Picture, live: Credit): string[] {
 
 /** The same animal, under the name PhyloPic files it by. */
 const PHYLOPIC_NAMES: Record<string, string> = {
+  'Bison bison': 'Bos bison',
   'Eschrichtius robustus': 'Balaenoptera robusta',
   'Megaptera novaeangliae': 'Balaenoptera novaeangliae',
 }

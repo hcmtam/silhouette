@@ -1,0 +1,75 @@
+{
+  "slug": "blue-wildebeest",
+  "commonName": "Blue wildebeest",
+  "scientificName": "Connochaetes taurinus",
+  "gbifKey": 2441105,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      29,
+      -14
+    ],
+    "zoom": 2.8
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "When food runs short, herds of several thousand wildebeest travel hundreds of kilometres to find fresh grass. They need to drink often, so they never settle far from water. Dark stripes run down their shoulders and back.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "118 to 270 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Short, fast-growing grass, and leaves when grass is scarce.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Acacia savanna and grassy plains, not too dry.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "From Kenya to eastern Namibia and the Orange River in South Africa.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Connochaetes taurinus (blue wildebeest)",
+      "url": "https://animaldiversity.org/accounts/Connochaetes_taurinus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/blue-wildebeest/photo.jpg",
+    "alt": "A blue wildebeest with small birds on its back",
+    "author": "Giles Laurent",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:040_Blue_wildebeest_with_wattled_starlings_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/blue-wildebeest/silhouette.svg",
+    "alt": "A blue wildebeest walking",
+    "author": "Graham Montgomery",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/10e283ad-5f6b-4e14-8e1a-a3476b992474"
+  },
+  "sensitive": false,
+  "stories": []
+}

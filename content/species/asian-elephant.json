@@ -1,0 +1,75 @@
+{
+  "slug": "asian-elephant",
+  "commonName": "Asian elephant",
+  "scientificName": "Elephas maximus",
+  "gbifKey": 5219461,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      92,
+      16
+    ],
+    "zoom": 2.8
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Asian elephants spend 12 to 18 hours a day finding food and eating. They swim well, with only the trunk above the water. Related females live together with their young, and today their range is only about 5% of what it once was.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "5.5 to 6.4 m long. Males weigh 3,500 to 6,000 kg and females 2,000 to 3,500 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Over 100 kinds of plants, such as grass, bamboo, bark, roots and fruit.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Grassland and tropical forest, from sea level to 3,000 m.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Scattered parts of India, Sri Lanka and southeast Asia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Elephas maximus (Asiatic elephant)",
+      "url": "https://animaldiversity.org/accounts/Elephas_maximus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/asian-elephant/photo.jpg",
+    "alt": "An Asian elephant with tusks in green forest",
+    "author": "Yathin S Krishnappa",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/asian-elephant/silhouette.svg",
+    "alt": "An Asian elephant walking",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/db278f3b-d8c1-47e9-afce-0478980f5875"
+  },
+  "sensitive": true,
+  "stories": []
+}

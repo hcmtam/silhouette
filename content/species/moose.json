@@ -1,0 +1,78 @@
+{
+  "slug": "moose",
+  "commonName": "Moose",
+  "scientificName": "Alces alces",
+  "gbifKey": 2440940,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "north-america",
+    "europe",
+    "asia",
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -20,
+      58
+    ],
+    "zoom": 1.5
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The moose is the largest deer, and males carry the largest antlers of any mammal, weighing up to 35 kg. It swims well and can run silently through dense forest. Most moose stay in one area, but some walk up to 300 km between seasons.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 2.3 m tall at the shoulder. Males weigh 360 to 600 kg and females 270 to 400 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Twigs and stems in winter, and leaves and shoots in summer.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Cold northern forest with snow in winter.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Alaska, Canada and the Rocky Mountains, and from Scandinavia and Poland to Siberia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Alces alces (Eurasian elk)",
+      "url": "https://animaldiversity.org/accounts/Alces_alces/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/moose/photo.jpg",
+    "alt": "A bull moose with wide antlers walking through long grass",
+    "author": "Paxson Woelber",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alaska_moose.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/moose/silhouette.svg",
+    "alt": "A bull moose walking",
+    "author": "T. Michael Keesey",
+    "licence": "Public domain",
+    "page": "https://www.phylopic.org/images/1a20a65d-1342-4833-a9dd-1611b9fb383c"
+  },
+  "sensitive": false,
+  "stories": []
+}

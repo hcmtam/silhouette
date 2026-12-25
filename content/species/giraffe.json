@@ -1,0 +1,75 @@
+{
+  "slug": "giraffe",
+  "commonName": "Giraffe",
+  "scientificName": "Giraffa camelopardalis",
+  "gbifKey": 2441205,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      27,
+      -8
+    ],
+    "zoom": 2.3
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The giraffe is the tallest mammal in the world. Its long neck and long tongue reach leaves high in the trees. It can live far from water because it drinks only now and then, and it usually sleeps standing up.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males are up to 5.7 m tall and 1,930 kg. Females are up to 1 m shorter and weigh up to 1,180 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Leaves, flowers, seed pods and fruit.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Dry savanna, grassland and open woodland, often with acacia trees.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Scattered parts of Africa south of the Sahara.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Giraffa camelopardalis (giraffe)",
+      "url": "https://animaldiversity.org/accounts/Giraffa_camelopardalis/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/giraffe/photo.jpg",
+    "alt": "A giraffe standing above trees and grassland",
+    "author": "Thomas Fuhrmann",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rothschild's_giraffe_(Giraffa_camelopardalis_rothschildi)_-_Murchison_Falls_National_Park.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/giraffe/silhouette.svg",
+    "alt": "A giraffe standing",
+    "author": "Bernard Dupont (photograph) and T. Michael Keesey (tracing)",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://www.phylopic.org/images/b35f867d-26e8-4c48-806e-0f07f18b1844"
+  },
+  "sensitive": false,
+  "stories": []
+}

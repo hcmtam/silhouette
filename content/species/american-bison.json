@@ -1,0 +1,82 @@
+{
+  "slug": "american-bison",
+  "commonName": "American bison",
+  "scientificName": "Bison bison",
+  "gbifKey": 2441176,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -106,
+      48
+    ],
+    "zoom": 2.6
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "nps-bison"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Huge herds of bison once lived from Alaska to northern Mexico, until people killed most of them. Today they live on private and protected land, such as Yellowstone. For all their size, they can run at 62 km/h.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males are 3.6 to 3.8 m long and females 2.1 to 3.2 m. They stand 1.5 to 1.9 m at the shoulder.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly grass, and sagebrush when food is short.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Grassland and open savanna.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Protected and private land in the western United States and Canada.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "nps-bison",
+      "publisher": "U.S. National Park Service",
+      "title": "Bison Ecology",
+      "url": "https://www.nps.gov/yell/learn/nature/bison.htm",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Bison bison (American bison)",
+      "url": "https://animaldiversity.org/accounts/Bison_bison/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/american-bison/photo.jpg",
+    "alt": "An American bison standing among tall plants",
+    "author": "Jack Dykinga",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:American_bison_k5680-1.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/american-bison/silhouette.svg",
+    "alt": "An American bison standing",
+    "author": "Tracy A. Heath",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/d44d834e-1c32-4a08-a5d5-f30139de4450"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "red-kangaroo",
+  "commonName": "Red kangaroo",
+  "scientificName": "Osphranter rufus",
+  "gbifName": "Macropus rufus",
+  "gbifKey": 5219963,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      135,
+      -26
+    ],
+    "zoom": 3.0
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw-kangaroo"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The red kangaroo is the largest living marsupial. Its tail is strong enough to hold up its whole body. It usually stays in one area, but it can travel widely when conditions are bad: one moved 216 km.",
+    "sources": [
+      "adw-kangaroo"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males are 1.3 to 1.6 m long and females 0.85 to 1.05 m, plus the tail. It weighs up to 90 kg.",
+      "source": "adw-kangaroo"
+    },
+    "diet": {
+      "text": "Only plants, mostly fresh green grass and herbs.",
+      "source": "adw-kangaroo"
+    },
+    "habitat": {
+      "text": "Dry open plains with a few trees for shade.",
+      "source": "adw-kangaroo"
+    },
+    "range": {
+      "text": "Most of inland Australia.",
+      "source": "adw-kangaroo"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw-kangaroo",
+      "publisher": "Animal Diversity Web",
+      "title": "Macropus rufus (red kangaroo)",
+      "url": "https://animaldiversity.org/accounts/Macropus_rufus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/red-kangaroo/photo.jpg",
+    "alt": "Two red kangaroos standing upright in dry scrub",
+    "author": "PotMart186",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_Kangaroos_at_Sturt_National_Park_NSW.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/red-kangaroo/silhouette.svg",
+    "alt": "A wallaby in mid hop",
+    "author": "Geoff Shaw",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/667fc1b9-e5f8-46f3-9a02-3443e830133e",
+    "of": "the tammar wallaby"
+  },
+  "sensitive": false,
+  "stories": []
+}

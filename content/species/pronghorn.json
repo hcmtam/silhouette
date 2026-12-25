@@ -1,0 +1,75 @@
+{
+  "slug": "pronghorn",
+  "commonName": "Pronghorn",
+  "scientificName": "Antilocapra americana",
+  "gbifKey": 2440902,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -107,
+      41
+    ],
+    "zoom": 3.0
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Pronghorns gather in large herds for winter and spread out in spring. Some move up to 160 km to escape deep snow. Fences, roads and railways now block their way and force them to travel further for food.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 1.4 m long and 87 cm tall at the shoulder. It weighs 35 to 70 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Leaves, stems, grass and shrubs, above all sagebrush in winter.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open grassland, sagebrush and desert.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Western North America, from southern Canada to northern Mexico.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Antilocapra americana (pronghorn)",
+      "url": "https://animaldiversity.org/accounts/Antilocapra_americana/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/pronghorn/photo.jpg",
+    "alt": "A pronghorn standing on dry grassland",
+    "author": "Thomas Wolf , www.foto-tw.de",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pronghorn_Yellowstone.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/pronghorn/silhouette.svg",
+    "alt": "A pronghorn standing",
+    "author": "Xavier Giroux-Bougard",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/a1ead819-3839-4430-9774-ae6984178fe8"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "black-rhinoceros",
+  "commonName": "Black rhinoceros",
+  "scientificName": "Diceros bicornis",
+  "gbifKey": 5220111,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      27,
+      -15
+    ],
+    "zoom": 2.8
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The black rhino has a pointed upper lip that can grip twigs like a finger. It mostly lives alone and stays in one area. If something startles it, it runs away snorting, then often comes back to look.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "3 to 3.75 m long, and 800 to 1,400 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Twigs, shrubs, small trees and other plants, about 24 kg a day.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "From desert to grassland, and where grassland meets forest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Scattered parts of Africa, from Kenya to South Africa.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Diceros bicornis (black rhinoceros)",
+      "url": "https://animaldiversity.org/accounts/Diceros_bicornis/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/black-rhinoceros/photo.jpg",
+    "alt": "A black rhinoceros standing side on",
+    "author": "AfricanConservation",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Rhino_at_Working_with_Wildlife.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/black-rhinoceros/silhouette.svg",
+    "alt": "A black rhinoceros standing",
+    "author": "An Ignorant Atheist",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/6fdf83e3-7155-41d6-b6d1-3fba78bc1a6e"
+  },
+  "sensitive": true,
+  "stories": []
+}

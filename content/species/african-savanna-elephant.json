@@ -1,0 +1,75 @@
+{
+  "slug": "african-savanna-elephant",
+  "commonName": "African savanna elephant",
+  "scientificName": "Loxodonta africana",
+  "gbifKey": 2435350,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      27,
+      -12
+    ],
+    "zoom": 2.5
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The African savanna elephant is the largest land animal. It walks about 10 km a day and sleeps only about 4 hours. Herds once moved hundreds of kilometres with the seasons, but most now live inside protected areas.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males stand 3.2 to 4 m tall and weigh 4,500 to 6,100 kg. Females weigh 2,000 to 3,500 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Leaves, fruit, grass, roots, twigs and bark.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Savanna and woodland, and sometimes desert, mostly in protected areas.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Scattered parts of Africa south of the Sahara.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Loxodonta africana (African bush elephant)",
+      "url": "https://animaldiversity.org/accounts/Loxodonta_africana/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/african-savanna-elephant/photo.jpg",
+    "alt": "An African savanna elephant walking on dry ground",
+    "author": "Giles Laurent",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/african-savanna-elephant/silhouette.svg",
+    "alt": "An African savanna elephant walking",
+    "author": "Natalie Kestel",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/b98f5417-9fa3-400f-b389-4bf1a961cce3"
+  },
+  "sensitive": true,
+  "stories": []
+}

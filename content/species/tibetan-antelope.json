@@ -1,0 +1,75 @@
+{
+  "slug": "tibetan-antelope",
+  "commonName": "Tibetan antelope",
+  "scientificName": "Pantholops hodgsonii",
+  "gbifKey": 2441103,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      88,
+      34
+    ],
+    "zoom": 4.0
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Every spring most female Tibetan antelopes walk north to give birth, and they stay until late summer. Some males remain behind on the winter grounds. When they rest, they often dig shallow bowls in the soil.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "26 to 40 kg. Males have straight horns up to 58 cm long.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly grass, though little is known about what it eats.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "High, dry grassland, about 4,000 to 5,500 m up.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The Tibetan Plateau in China, and Ladakh in India.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Pantholops hodgsonii (chiru)",
+      "url": "https://animaldiversity.org/accounts/Pantholops_hodgsonii/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/tibetan-antelope/photo.jpg",
+    "alt": "A female Tibetan antelope, which has no horns",
+    "author": "Khondort",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ant%C3%ADlope_tibetano_(hembra).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/tibetan-antelope/silhouette.svg",
+    "alt": "A male Tibetan antelope",
+    "author": "Jiekun He",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/276215b5-957c-46dd-a24b-881b4545576c"
+  },
+  "sensitive": false,
+  "stories": []
+}

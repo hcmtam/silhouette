@@ -1,0 +1,71 @@
+{
+  "slug": "african-forest-elephant",
+  "commonName": "African forest elephant",
+  "scientificName": "Loxodonta cyclotis",
+  "gbifKey": 2435349,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      14,
+      1
+    ],
+    "zoom": 3.6
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The African forest elephant is smaller than its savanna relative, with rounder ears. Its straight, thin tusks point down, which helps it move through dense forest. It spreads the seeds of the fruit it eats, and some trees depend on it.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "diet": {
+      "text": "Mainly fruit, leaves, bark and twigs from rainforest trees.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Lowland rainforest in the wet season, and swamps in the dry season.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Separate parts of central and western Africa.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Loxodonta cyclotis (African forest elephant)",
+      "url": "https://animaldiversity.org/accounts/Loxodonta_cyclotis/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/african-forest-elephant/photo.jpg",
+    "alt": "An African forest elephant and its calf in a pool",
+    "author": "Thomas Breuer",
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Loxodontacyclotis.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/african-forest-elephant/silhouette.svg",
+    "alt": "An African forest elephant walking",
+    "author": "Evan Hockridge",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/0489d246-d871-494d-987f-7c735a9a8bc0"
+  },
+  "sensitive": true,
+  "stories": []
+}

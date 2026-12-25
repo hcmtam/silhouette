@@ -1,0 +1,75 @@
+{
+  "slug": "indian-rhinoceros",
+  "commonName": "Indian rhinoceros",
+  "scientificName": "Rhinoceros unicornis",
+  "gbifKey": 5220113,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      87,
+      27
+    ],
+    "zoom": 4.8
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The Indian rhino has one horn, unlike its African relatives, which have two. Deep folds in its skin make it look as if it wears armour. It mostly lives alone and loves to bathe in rivers and pools.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males are 3.7 to 3.8 m long and about 2,200 kg. Females are 3.1 to 3.4 m and about 1,600 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly grass, plus fruit, flowers, twigs and crops such as rice. It eats 150 to 200 kg a day.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Wet grassland beside rivers.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Northeast India and southern Nepal.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Rhinoceros unicornis (Indian rhinoceros)",
+      "url": "https://animaldiversity.org/accounts/Rhinoceros_unicornis/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/indian-rhinoceros/photo.jpg",
+    "alt": "An Indian rhinoceros walking on grass",
+    "author": "Mayank1704",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/indian-rhinoceros/silhouette.svg",
+    "alt": "An Indian rhinoceros standing",
+    "author": "Christophe Mallet",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/ed67acfc-c0aa-44cb-a3d4-b209e9641f8f"
+  },
+  "sensitive": false,
+  "stories": []
+}

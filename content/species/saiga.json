@@ -1,0 +1,76 @@
+{
+  "slug": "saiga",
+  "commonName": "Saiga",
+  "scientificName": "Saiga tatarica",
+  "gbifKey": 2441067,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "asia",
+    "europe"
+  ],
+  "home": {
+    "center": [
+      62,
+      47
+    ],
+    "zoom": 3.3
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The saiga’s most striking feature is its big, floppy nose, which hangs down over its mouth. After the breeding season, herds of 30 to 40 form. They sometimes travel together to escape snowstorms and droughts.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1 to 1.5 m long, and 60 to 80 cm tall at the shoulder.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Over 100 kinds of plants, such as grasses, sagebrush and saltworts.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Dry, flat grassland and half-desert.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Kazakhstan, Mongolia and Kalmykia in southern Russia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Saiga tatarica (saiga)",
+      "url": "https://animaldiversity.org/accounts/Saiga_tatarica/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/saiga/photo.jpg",
+    "alt": "A male saiga walking beside water",
+    "author": "Andrey Giljov",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/saiga/silhouette.svg",
+    "alt": "A male saiga walking",
+    "author": "Trent Sperry",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/fcb4f3e0-4bd8-416d-9466-edf91aafc77e"
+  },
+  "sensitive": false,
+  "stories": []
+}

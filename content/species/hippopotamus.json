@@ -1,0 +1,75 @@
+{
+  "slug": "hippopotamus",
+  "commonName": "Hippopotamus",
+  "scientificName": "Hippopotamus amphibius",
+  "gbifKey": 2441247,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      25,
+      -8
+    ],
+    "zoom": 2.4
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Hippos rest in water all day, then walk out at dusk to graze for four to five hours. They live in groups of about 20 to 100. Their skin gives off a thick, oily red liquid.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "2.1 to 5 m long, and 1,300 to 3,200 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Grass.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Shallow lakes, rivers and swamps, about 2 m deep, with grass nearby.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Rivers and lakes across much of Africa south of the Sahara.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Hippopotamus amphibius (hippopotamus)",
+      "url": "https://animaldiversity.org/accounts/Hippopotamus_amphibius/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/hippopotamus/photo.jpg",
+    "alt": "A hippopotamus standing in shallow water",
+    "author": "Muhammad Mahdi Karim",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/hippopotamus/silhouette.svg",
+    "alt": "A hippopotamus walking",
+    "author": "Ivan Iofrida",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/d74455cd-daac-41f6-9e2a-195a07b472eb"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "plains-zebra",
+  "commonName": "Plains zebra",
+  "scientificName": "Equus quagga",
+  "gbifKey": 2440892,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      30,
+      -14
+    ],
+    "zoom": 2.7
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw-zebra"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Plains zebras live in family groups of one male, up to six females and their young. Families join into large herds when they migrate. When they walk in line, a female leads and the male guards the back.",
+    "sources": [
+      "adw-zebra"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "2.2 to 2.5 m long, and 1.1 to 1.45 m tall at the shoulder.",
+      "source": "adw-zebra"
+    },
+    "diet": {
+      "text": "About 90% short grass, plus some herbs, leaves and twigs.",
+      "source": "adw-zebra"
+    },
+    "habitat": {
+      "text": "Open grassland, woodland and scrub.",
+      "source": "adw-zebra"
+    },
+    "range": {
+      "text": "Eastern and southern Africa, from Ethiopia to South Africa.",
+      "source": "adw-zebra"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw-zebra",
+      "publisher": "Animal Diversity Web",
+      "title": "Equus burchellii (Burchell’s zebra)",
+      "url": "https://animaldiversity.org/accounts/Equus_burchellii/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/plains-zebra/photo.jpg",
+    "alt": "A plains zebra standing on open ground",
+    "author": "Yathin S Krishnappa",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/plains-zebra/silhouette.svg",
+    "alt": "A plains zebra standing",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/f7d817d0-d733-493d-bd4a-3f178e0760a8"
+  },
+  "sensitive": false,
+  "stories": []
+}

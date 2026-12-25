@@ -31,6 +31,7 @@ describe('speciesShown', () => {
     const humpback = { ...orca, scientificName: 'Megaptera novaeangliae' }
     expect(speciesShown(humpback, ['Balaenoptera novaeangliae'])).toBeNull()
     expect(speciesShown(humpback, ['Balaenoptera musculus'])).toContain('Balaenoptera musculus')
+    expect(speciesShown({ ...orca, scientificName: 'Bison bison' }, ['Bos bison'])).toBeNull()
   })
   it('names what else it shows', () => expect(speciesShown(tiger, ['Panthera uncia'])).toContain('Panthera uncia'))
   it('takes a relative the credit names', () =>

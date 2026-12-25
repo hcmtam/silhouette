@@ -1,0 +1,78 @@
+{
+  "slug": "reindeer",
+  "commonName": "Reindeer",
+  "scientificName": "Rangifer tarandus",
+  "gbifKey": 5220114,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "arctic",
+    "europe",
+    "north-america",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      -30,
+      66
+    ],
+    "zoom": 1.6
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Reindeer, called caribou in North America, travel further than any other land mammal: over 5,000 km in a year. They are the only deer whose males and females both have antlers. Wide hooves hold them up on snow.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.5 to 2.3 m long, and up to 1.2 m tall at the shoulder.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Leaves, mushrooms, grasses and sedges in summer. Lichens matter most in winter.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Arctic tundra and northern forest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Northern North America, Europe and Asia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Rangifer tarandus (caribou)",
+      "url": "https://animaldiversity.org/accounts/Rangifer_tarandus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/reindeer/photo.jpg",
+    "alt": "A reindeer with large antlers walking on grass",
+    "author": "Are G Nilsen",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/reindeer/silhouette.svg",
+    "alt": "A reindeer walking",
+    "author": "Ando",
+    "licence": "Public domain",
+    "page": "https://www.phylopic.org/images/e60cd072-d9ce-4d13-a79c-aa3d8086d37a"
+  },
+  "sensitive": false,
+  "stories": []
+}

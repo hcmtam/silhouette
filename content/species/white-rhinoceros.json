@@ -1,0 +1,75 @@
+{
+  "slug": "white-rhinoceros",
+  "commonName": "White rhinoceros",
+  "scientificName": "Ceratotherium simum",
+  "gbifKey": 2440880,
+  "obisName": null,
+  "group": "large-herbivores",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      27,
+      -18
+    ],
+    "zoom": 2.8
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The white rhino is one of the largest land mammals. Its wide, square lips help it crop great amounts of short grass. It cools down in mud baths in summer and rolls in sand in winter.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "3.35 to 3.77 m long, and 1,000 to 3,600 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly short grass.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Savanna and woodland with grassy openings, near water.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Protected areas in southern Africa, plus Kenya and Uganda.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Ceratotherium simum (white rhinoceros)",
+      "url": "https://animaldiversity.org/accounts/Ceratotherium_simum/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/white-rhinoceros/photo.jpg",
+    "alt": "A white rhinoceros walking over dry ground",
+    "author": "Giles Laurent",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/white-rhinoceros/silhouette.svg",
+    "alt": "A white rhinoceros walking",
+    "author": "Christophe Mallet",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/55b24c01-3552-4c09-a485-087e4d2c4889"
+  },
+  "sensitive": true,
+  "stories": []
+}
