@@ -85,3 +85,13 @@ it('never shows one animal’s late answer under another', async () => {
   expect(screen.queryByText(/999/)).toBeNull()
   expect(screen.getByText('GBIF: 5 records')).toBeVisible()
 })
+it.each([
+  [0, 0, true],
+  [0, 3, false],
+])('with %i GBIF and %i OBIS records, tells the map whether it is empty', async (gbif, obis, empty) => {
+  const onEmpty = vi.fn()
+  render(<DetailsCard species={orca} filter={DEFAULT_FILTER} fetcher={both(gbif, obis)} onEmpty={onEmpty} />)
+  await screen.findByText(/^OBIS:/)
+  await screen.findByText(/^GBIF:/)
+  expect(onEmpty).toHaveBeenLastCalledWith(empty)
+})

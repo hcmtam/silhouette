@@ -6,7 +6,7 @@ import { DetailsCard } from './DetailsCard'
 
 /** One animal: its card, and word to the globe to show it. */
 export function AnimalPage({ species, home = false }: { species: Species; home?: boolean }) {
-  const { filter, retry, show } = useAtlas()
+  const { filter, retry, show, setEmpty } = useAtlas()
   useEffect(() => show({ species, home }), [show, species, home])
-  return <DetailsCard key={species.slug} species={species} filter={filter} retry={retry} />
+  return <DetailsCard key={species.slug} species={species} filter={filter} retry={retry} onEmpty={setEmpty} />
 }

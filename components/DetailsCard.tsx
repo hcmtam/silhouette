@@ -1,4 +1,5 @@
 'use client'
+import { useEffect } from 'react'
 import { asset } from '@/lib/asset'
 import { sightingDate } from '@/lib/date'
 import { sourcesToShow, type MapFilter } from '@/lib/filters'
@@ -38,12 +39,14 @@ const credit = (what: string, p: Picture) => (
   </>
 )
 
-type Props = { species: Species; filter: MapFilter; retry?: number; fetcher?: Fetcher }
+type Props = { species: Species; filter: MapFilter; retry?: number; fetcher?: Fetcher; onEmpty?: (empty: boolean) => void }
 
-export function DetailsCard({ species: s, filter, retry, fetcher }: Props) {
+export function DetailsCard({ species: s, filter, retry, fetcher, onEmpty }: Props) {
   const counts = useCounts(s, filter, fetcher, retry)
   const statusPage = s.sources.find((x) => x.id === s.status.source)?.url ?? `https://www.gbif.org/species/${s.gbifKey}`
   const show = sourcesToShow(s, filter)
+  const empty = (!show.gbif || counts.gbif === 0) && (!show.obis || counts.obis === 0)
+  useEffect(() => onEmpty?.(empty), [onEmpty, empty])
   /** A small number that opens the source; the same number is in the list below. */
   const cite = (id: string) => {
     const i = s.sources.findIndex((x) => x.id === id)

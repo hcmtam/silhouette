@@ -2,7 +2,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { DEFAULT_FILTER, readFilter, writeFilter, type ListItem } from '@/lib/filters'
+import { DEFAULT_FILTER, FIRST_YEAR, LAST_YEAR, readFilter, writeFilter, type ListItem } from '@/lib/filters'
 import type { Near } from '@/lib/sightings'
 import { AtlasContext, type Shown } from './atlasContext'
 import { Globe, type SourceStates } from './Globe'
@@ -21,6 +21,7 @@ export function Atlas({ list, children }: { list: ListItem[]; children: ReactNod
   const [linkRead, setLinkRead] = useState(false)
   const [states, setStates] = useState<SourceStates>({ gbif: 'loading', obis: 'loading' })
   const [retry, setRetry] = useState(0)
+  const [empty, setEmpty] = useState(false) // no records for this animal and filter
   const [picked, setPicked] = useState<{ slug: string; near: Near } | null>(null)
   const [listOpen, setListOpen] = useState(false)
   const [tallAt, setTallAt] = useState<string | null>(null) // the page whose card is pulled up, on a phone
@@ -43,7 +44,7 @@ export function Atlas({ list, children }: { list: ListItem[]; children: ReactNod
     setShown(next)
     setPicked(null)
   }, [])
-  const context = useMemo(() => ({ filter, retry, show }), [filter, retry, show])
+  const context = useMemo(() => ({ filter, retry, show, setEmpty }), [filter, retry, show])
   const near = picked && picked.slug === species?.slug ? picked.near : null
   useEscape(listOpen, () => setListOpen(false))
 
@@ -78,7 +79,14 @@ export function Atlas({ list, children }: { list: ListItem[]; children: ReactNod
         </main>
         {species && (
           <div className="dock">
-            <MapMessage species={species} filter={filter} states={states} onRetry={() => setRetry(retry + 1)} />
+            <MapMessage
+              species={species}
+              filter={filter}
+              states={states}
+              onRetry={() => setRetry(retry + 1)}
+              empty={empty}
+              onAllYears={() => setFilter({ ...filter, years: [FIRST_YEAR, LAST_YEAR] })}
+            />
             <MapControls filter={filter} hasObis={!!species.obisName} onChange={setFilter} />
           </div>
         )}

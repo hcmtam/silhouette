@@ -1,12 +1,19 @@
 'use client'
-import { sourcesToShow, type MapFilter } from '@/lib/filters'
+import { FIRST_YEAR, LAST_YEAR, sourcesToShow, type MapFilter } from '@/lib/filters'
 import type { Species } from '@/lib/types'
 import type { SourceStates } from './Globe'
 
-type Props = { species: Species; filter: MapFilter; states: SourceStates; onRetry: () => void }
+type Props = {
+  species: Species
+  filter: MapFilter
+  states: SourceStates
+  onRetry: () => void
+  empty?: boolean
+  onAllYears?: () => void
+}
 
-/** Says so when a service does not answer, and what the map still shows. */
-export function MapMessage({ species, filter, states, onRetry }: Props) {
+/** Says so when a service does not answer, or has nothing to show. */
+export function MapMessage({ species, filter, states, onRetry, empty, onAllYears }: Props) {
   const show = sourcesToShow(species, filter)
   const gbif = show.gbif && states.gbif === 'down'
   const obis = show.obis && states.obis === 'down'
@@ -19,15 +26,24 @@ export function MapMessage({ species, filter, states, onRetry }: Props) {
           ? "OBIS isn't answering. Showing GBIF only."
           : (show.gbif && states.gbif === 'loading') || (show.obis && states.obis === 'loading')
             ? 'Loading sightings…'
-            : null
+            : empty
+              ? 'No sightings for these dates.'
+              : null
+  const nothing = !!empty && !gbif && !obis
+  const allYears = filter.years[0] === FIRST_YEAR && filter.years[1] === LAST_YEAR
   return (
-    <div className={gbif || obis ? 'message' : 'message quiet'} role="status">
+    <div className={gbif || obis || nothing ? 'message' : 'message quiet'} role="status">
       {text && (
         <>
           <span>{text}</span>{' '}
           {(gbif || obis) && (
             <button type="button" onClick={onRetry}>
               Try again
+            </button>
+          )}
+          {nothing && !allYears && (
+            <button type="button" onClick={onAllYears}>
+              Show all years
             </button>
           )}
         </>

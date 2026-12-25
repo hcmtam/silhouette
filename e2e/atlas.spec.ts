@@ -110,3 +110,18 @@ test('the list opens at the animal on the page', async ({ page }) => {
   await openList(page)
   await expect(page.locator('.species [aria-current]')).toBeInViewport({ ratio: 1 })
 })
+
+test('an animal with no recent sightings says so, and can show all years', async ({ page }) => {
+  await standIn(page)
+  await page.route(/occurrence\/search/, (route) =>
+    route.fulfill({
+      json: { count: route.request().url().includes('2015') ? 0 : 111, results: [] },
+      headers: { 'access-control-allow-origin': '*' },
+    }),
+  )
+  await page.goto('/animals/panamanian-golden-frog/')
+  await expect(page.getByText('No sightings for these dates.')).toBeVisible()
+  await page.getByRole('button', { name: 'Show all years' }).click()
+  await expect(page).toHaveURL(/y=2000-2026/)
+  await expect(page.getByText('No sightings for these dates.')).toBeHidden()
+})

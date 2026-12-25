@@ -30,3 +30,15 @@ it('says nothing when all is well', () => {
   render(<MapMessage {...base} states={{ gbif: 'ready', obis: 'ready' }} />)
   expect(screen.getByRole('status')).toBeEmptyDOMElement()
 })
+it('says when no one recorded the animal in these years, and offers all years', () => {
+  const onAllYears = vi.fn()
+  const states = { gbif: 'ready', obis: 'ready' } as const
+  const { rerender } = render(<MapMessage {...base} states={states} empty onAllYears={onAllYears} />)
+  expect(screen.getByText('No sightings for these dates.')).toBeVisible()
+  fireEvent.click(screen.getByRole('button', { name: 'Show all years' }))
+  expect(onAllYears).toHaveBeenCalled()
+  const all = { ...DEFAULT_FILTER, years: [2000, 2026] as [number, number] }
+  rerender(<MapMessage {...base} filter={all} states={states} empty onAllYears={onAllYears} />)
+  expect(screen.getByText('No sightings for these dates.')).toBeVisible()
+  expect(screen.queryByRole('button')).toBeNull()
+})
