@@ -122,7 +122,7 @@ select {
   overflow-y: auto;
   margin-right: -8px;
 }
-/* rows off screen wait, so 135 silhouettes do not all load at once */
+/* rows off screen are not drawn */
 .species li {
   content-visibility: auto;
   contain-intrinsic-size: auto 72px;
@@ -141,6 +141,12 @@ select {
   height: 38px;
   color: #77838c;
   transition: color 0.25s;
+}
+/* a silhouette loads once its row comes near, so all 135 do not load at once */
+.species li:not([data-near]) .shape {
+  -webkit-mask-image: none;
+  mask-image: none;
+  background: none;
 }
 .species a:hover .shape {
   color: var(--ink);
@@ -172,7 +178,8 @@ select {
 .shape {
   display: block;
   background: currentcolor;
-  mask: center / contain no-repeat;
+  mask: var(--shape) center / contain no-repeat;
+  -webkit-mask-image: var(--shape);
   -webkit-mask-position: center;
   -webkit-mask-size: contain;
   -webkit-mask-repeat: no-repeat;

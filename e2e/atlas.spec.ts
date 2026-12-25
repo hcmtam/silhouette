@@ -97,9 +97,16 @@ test('the list does not load every silhouette at once', async ({ page }) => {
   await openList(page)
   await page.waitForTimeout(1500)
   expect(shapes.size).toBeGreaterThan(0)
-  // Chrome gets rows ready about 3,000 px ahead, at 72 px a row.
-  expect(shapes.size).toBeLessThan(60)
+  // At most two screens of rows: the top of the list, then around the home page's animal.
+  expect(shapes.size).toBeLessThan(40)
   await page.locator('.species').hover()
   await page.mouse.wheel(0, 100_000)
   await expect.poll(() => [...shapes].some((u) => u.includes('/tiger/'))).toBe(true)
+})
+
+test('the list opens at the animal on the page', async ({ page }) => {
+  const { asked } = await standIn(page)
+  await openAnimal(page, '/animals/tiger/', asked)
+  await openList(page)
+  await expect(page.locator('.species [aria-current]')).toBeInViewport({ ratio: 1 })
 })
