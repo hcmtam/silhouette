@@ -12,6 +12,7 @@ describe('speciesSchema', () => {
     ['a movement with no source', { ...sample, movement: { kind: 'local' } }],
     ['a movement with an unknown source', { ...sample, movement: { kind: 'local', source: 'missing' } }],
     ['a status with an unknown source', { ...sample, status: { ...sample.status, source: 'missing' } }],
+    ['a status with no date', { ...sample, status: { category: 'EN' } }],
     ['an unknown region', { ...sample, regions: ['moon'] }],
     ['a non-commercial photo', { ...sample, photo: { ...sample.photo, licence: 'CC BY-NC 4.0' } }],
     ['a no-derivatives photo', { ...sample, photo: { ...sample.photo, licence: 'CC BY-ND 4.0' } }],

@@ -9,9 +9,9 @@ export type Found = { state: 'idle' | 'loading' | 'done' | 'failed'; items: Sigh
 const IDLE: Found = { state: 'idle', items: [] }
 const LOADING: Found = { state: 'loading', items: [] }
 
-/** The records around a picked place, kept with the question they answer so a late answer is dropped. */
-export function useSightings(species: Species, filter: MapFilter, near: Near | null, fetcher?: Fetcher): Found {
-  const key = near ? JSON.stringify([species.gbifKey, filter, near]) : null
+/** The records around a picked place, kept with the question they answer so a late answer is dropped. Raise `attempt` to ask again. */
+export function useSightings(species: Species, filter: MapFilter, near: Near | null, fetcher?: Fetcher, attempt = 0): Found {
+  const key = near ? JSON.stringify([species.gbifKey, filter, near, attempt]) : null
   const [held, setHeld] = useState<{ key: string | null; found: Found }>({ key: null, found: IDLE })
 
   useEffect(() => {

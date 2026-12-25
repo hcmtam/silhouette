@@ -3,7 +3,7 @@ import { asset } from '@/lib/asset'
 import { sightingDate } from '@/lib/date'
 import { sourcesToShow, type MapFilter } from '@/lib/filters'
 import type { Fetcher } from '@/lib/sightings'
-import { MOVEMENTS, STATUSES, type Picture, type Species } from '@/lib/types'
+import { MOVEMENTS, STATUSES, licenceUrl, type Picture, type Species } from '@/lib/types'
 import { Shape } from './Shape'
 import { useCounts, type Count } from './useCounts'
 
@@ -27,7 +27,14 @@ const credit = (what: string, p: Picture) => (
     <a href={p.page} target="_blank" rel="noopener noreferrer">
       {p.author}
     </a>
-    , {p.licence}
+    ,{' '}
+    {licenceUrl(p.licence) ? (
+      <a href={licenceUrl(p.licence)!} target="_blank" rel="noopener noreferrer">
+        {p.licence}
+      </a>
+    ) : (
+      p.licence
+    )}
   </>
 )
 
@@ -72,7 +79,7 @@ export function DetailsCard({ species: s, filter, retry, fetcher }: Props) {
             <a href={statusPage} target="_blank" rel="noopener noreferrer">
               IUCN Red List
             </a>
-            , checked {sightingDate(s.status.checked)}
+            , as of {sightingDate(s.status.asOf.slice(0, 7))}
           </small>
         </p>
       </header>
@@ -124,7 +131,7 @@ export function DetailsCard({ species: s, filter, retry, fetcher }: Props) {
             </li>
           ))}
         </ol>
-        <p>{credit('Photo', s.photo)}</p>
+        <p>{credit('Photo', s.photo)}, cropped</p>
         <p>
           {credit('Silhouette', s.silhouette)}
           {s.silhouette.of && `. It shows a close relative: ${s.silhouette.of}`}

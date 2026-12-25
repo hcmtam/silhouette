@@ -7,6 +7,7 @@
     "dev": "bun run worker && next dev --turbopack -p 3300",
     "build": "bun run worker && next build --turbopack",
     "basemap": "bun scripts/basemap.ts",
+    "images": "bun scripts/images.ts",
     "check:species": "bun scripts/check-species.ts",
     "lint": "eslint",
     "typecheck": "tsc --noEmit -p .",

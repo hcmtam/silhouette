@@ -93,6 +93,33 @@ describe('gbifNear', () => {
       photo: null,
     })
   })
+  const one = async (row: object) => (await gbifNear(1, july, near, { fetcher: answer({ results: [{ key: 9, ...row }] }) }))[0]
+  it('takes the smaller copy of an iNaturalist photo, and leaves others alone', async () => {
+    const photo = async (identifier: string) => (await one({ media: [{ type: 'StillImage', identifier }] })).photo?.url
+    const inat = 'https://inaturalist-open-data.s3.amazonaws.com/photos/1/'
+    expect(await photo(`${inat}original.jpg`)).toBe(`${inat}medium.jpg`)
+    expect(await photo('https://x.org/photos/1/original.jpg')).toBe('https://x.org/photos/1/original.jpg')
+  })
+  it('hides an observer whose name is only a code', async () => {
+    expect((await one({ recordedBy: 'b9cb0bcf0f96'.repeat(4) })).observer).toBeNull()
+    expect((await one({ recordedBy: 'Sam' })).observer).toBe('Sam')
+  })
+  it('looks up a missing dataset name once, and does without it when that fails', async () => {
+    const rows = {
+      results: [
+        { key: 1, datasetKey: 'k' },
+        { key: 2, datasetKey: 'k' },
+      ],
+    }
+    const serve = (status: number) =>
+      vi.fn(async (u: string) =>
+        u.endsWith('/v1/dataset/k') ? new Response('{"title":"A survey"}', { status }) : new Response(JSON.stringify(rows)),
+      )
+    const works = serve(200)
+    expect((await gbifNear(1, july, near, { fetcher: works })).map((s) => s.dataset)).toEqual(['A survey', 'A survey'])
+    expect(works).toHaveBeenCalledTimes(2)
+    expect((await gbifNear(1, july, near, { fetcher: serve(500) })).map((s) => s.dataset)).toEqual([null, null])
+  })
   it('rejects when GBIF fails', () => expect(gbifNear(1, july, near, { fetcher: answer({}, 500) })).rejects.toThrow('500'))
 })
 

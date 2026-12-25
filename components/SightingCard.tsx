@@ -36,7 +36,7 @@ function Item({ s }: { s: Sighting }) {
   )
 }
 
-export function SightingCard({ state, items, onClose }: Found & { onClose: () => void }) {
+export function SightingCard({ state, items, onClose, onRetry }: Found & { onClose: () => void; onRetry: () => void }) {
   const open = state !== 'idle'
   const title = useRef<HTMLHeadingElement>(null)
   useEscape(open, onClose)
@@ -57,6 +57,11 @@ export function SightingCard({ state, items, onClose }: Found & { onClose: () =>
       <div role="status">
         {state === 'loading' && <p>Looking…</p>}
         {state === 'failed' && <p>These records can&apos;t load right now.</p>}
+        {state === 'failed' && (
+          <button type="button" onClick={onRetry}>
+            Try again
+          </button>
+        )}
         {state === 'done' && !items.length && <p>No records here. Try closer to a dot.</p>}
         {items.length > 0 && (
           <p className="hidden">

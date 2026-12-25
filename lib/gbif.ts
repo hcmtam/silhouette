@@ -1,5 +1,5 @@
 import type { MapFilter } from './filters'
-import { MOST, askJson, licenceLabel, wrapLng, type Ask, type Near, type Sighting } from './sightings'
+import { MOST, askJson, licenceLabel, observerName, wrapLng, type Ask, type Near, type Sighting } from './sightings'
 
 /** GBIF, the main source of sightings. Nothing else in the project knows its addresses. https://techdocs.gbif.org */
 const API = 'https://api.gbif.org'
@@ -39,10 +39,25 @@ type Row = {
   occurrenceID?: string
   eventDate?: string
   country?: string
+  datasetKey?: string
   datasetName?: string
   recordedBy?: string
   license?: string
   media?: Media[]
+}
+
+/** iNaturalist's originals are several megabytes; its medium copies are plenty for a card. */
+const smaller = (url: string) =>
+  url.replace(/^(https:\/\/inaturalist-open-data\.s3\.amazonaws\.com\/.*)\/original\./, '$1/medium.')
+
+/** The titles of the datasets whose records do not name them. */
+async function datasetTitles(rows: Row[], ask: Ask): Promise<Map<string, string>> {
+  const keys = new Set(rows.flatMap((r) => (!r.datasetName && r.datasetKey) || []))
+  const titles = new Map<string, string>()
+  await Promise.allSettled(
+    [...keys].map(async (k) => titles.set(k, (await askJson<{ title: string }>('GBIF', `${API}/v1/dataset/${k}`, ask)).title)),
+  )
+  return titles
 }
 
 export async function gbifNear(key: number, f: MapFilter, near: Near, ask: Ask = {}): Promise<Sighting[]> {
@@ -50,6 +65,7 @@ export async function gbifNear(key: number, f: MapFilter, near: Near, ask: Ask =
   p.set('geoDistance', `${near.lat},${wrapLng(near.lng)},${near.km}km`)
   p.set('limit', String(MOST))
   const { results } = await askJson<{ results: Row[] }>('GBIF', `${API}/v1/occurrence/search?${p}`, ask)
+  const titles = await datasetTitles(results, ask)
   return results.map((r) => {
     const image = r.media?.find((m) => m.type === 'StillImage' && m.identifier)
     return {
@@ -59,11 +75,15 @@ export async function gbifNear(key: number, f: MapFilter, near: Near, ask: Ask =
       occurrenceId: r.occurrenceID || null,
       date: r.eventDate || null,
       country: r.country || null,
-      dataset: r.datasetName || null,
-      observer: r.recordedBy || null,
+      dataset: r.datasetName || titles.get(r.datasetKey ?? '') || null,
+      observer: observerName(r.recordedBy),
       licence: licenceLabel(r.license),
       photo: image
-        ? { url: image.identifier!, author: image.rightsHolder || image.creator || null, licence: licenceLabel(image.license) }
+        ? {
+            url: smaller(image.identifier!),
+            author: image.rightsHolder || image.creator || null,
+            licence: licenceLabel(image.license),
+          }
         : null,
       url: `https://www.gbif.org/occurrence/${r.key}`,
     }

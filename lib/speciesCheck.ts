@@ -13,3 +13,9 @@ export function compareSpecies(saved: Species, live: Live): string[] {
     ...line('status', saved.status.gbif ?? saved.status.category, live.category),
   ]
 }
+
+/** GBIF keeps a dated copy of the Red List. One line when it is newer than every saved status, so all need a new look. */
+export function newerRedList(all: Species[], published: string): string[] {
+  const day = published.slice(0, 10)
+  return all.some((s) => s.status.asOf >= day) ? [] : [`GBIF has a newer Red List, from ${day}: check every status again`]
+}

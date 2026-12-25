@@ -122,6 +122,11 @@ select {
   overflow-y: auto;
   margin-right: -8px;
 }
+/* rows off screen wait, so 135 silhouettes do not all load at once */
+.species li {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 72px;
+}
 .species a {
   display: flex;
   align-items: center;

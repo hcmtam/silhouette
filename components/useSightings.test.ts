@@ -39,3 +39,15 @@ it('keeps this animal’s records when a late answer comes for the one before', 
   await act(async () => late(json({ results: [{ key: 77 }] })))
   expect(result.current.items.map((s) => s.id)).toEqual(['gbif-1', 'obis-o'])
 })
+it('asks again on another attempt', async () => {
+  let up = false
+  const fetcher = vi.fn(async (u: string) => (up ? serve(gbif, obis)(u) : down()))
+  const { result, rerender } = renderHook(({ n }) => useSightings(tiger, DEFAULT_FILTER, near, fetcher, n), {
+    initialProps: { n: 0 },
+  })
+  await waitFor(() => expect(result.current.state).toBe('failed'))
+  up = true
+  rerender({ n: 1 })
+  expect(result.current.state).toBe('loading')
+  await waitFor(() => expect(result.current.state).toBe('done'))
+})

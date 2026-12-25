@@ -42,11 +42,19 @@ Then open http://localhost:3300.
 | `bun run e2e` | Browser tests, with saved GBIF and OBIS answers |
 | `bun run check` | Format, lint and types |
 | `bun run check:species` | Compares saved names and status with GBIF |
+| `bun run images` | Fetches missing pictures and checks every credit |
 | `bun run basemap` | Fetches the land and borders again |
+
+To build for another address, set both of these:
+
+| Setting | Example | Used for |
+|---|---|---|
+| `NEXT_BASE_PATH` | `/silhouette` | The folder the site is served from |
+| `SITE_URL` | `https://example.org` | Share images, which need a full address |
 
 ## Add an animal
 
-Add `content/species/<slug>.json`, plus `photo.jpg` and `silhouette.svg` in `public/animals/<slug>/`. The build stops if a source, credit or open licence is missing.
+Add `content/species/<slug>.json`, then run `bun run images <slug>` to fetch its photo and silhouette and check their credits. The build stops if a source, credit or open licence is missing.
 
 ## Data limits
 

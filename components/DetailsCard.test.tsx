@@ -18,9 +18,19 @@ it('links every fact to its source, and leaves out a missing size', async () => 
   )
   expect(screen.getByRole('link', { name: 'IUCN Red List' })).toHaveAttribute('href', 'https://www.gbif.org/species/5219416')
   expect(screen.getByText('Endangered')).toBeVisible()
-  expect(screen.getByText(/checked 24 December 2026/i)).toBeVisible()
+  expect(screen.getByText(/as of July 2026/i)).toBeVisible()
   expect(screen.getByText('Locations may be blurred to protect this animal.')).toBeVisible()
   expect(screen.queryByText(/Fin/)).toBeNull()
+})
+it('links the licences, and says the photo is cropped', () => {
+  const photo = { ...tiger.photo, licence: 'CC BY-SA 4.0' as const }
+  render(<DetailsCard species={{ ...tiger, photo }} filter={DEFAULT_FILTER} fetcher={both(1, 1)} />)
+  expect(screen.getByRole('link', { name: 'CC BY-SA 4.0' })).toHaveAttribute(
+    'href',
+    'https://creativecommons.org/licenses/by-sa/4.0/',
+  )
+  expect(screen.getByRole('link', { name: 'CC0' })).toHaveAttribute('href', 'https://creativecommons.org/publicdomain/zero/1.0/')
+  expect(screen.getByText(/^Photo:/)).toHaveTextContent(/cropped/)
 })
 it('links a status to its own source when it has one', () => {
   const status = { ...tiger.status, source: 'one' }

@@ -42,6 +42,9 @@ export function licenceLabel(v: string | null | undefined): string | null {
   return cc ? `CC ${cc[1].toUpperCase()} ${cc[2]}` : v
 }
 
+/** Some records give a long code in place of a name. */
+export const observerName = (v: string | null | undefined) => (v && !/^[0-9a-f]{32,}$/i.test(v) ? v : null)
+
 export async function askJson<T>(service: string, url: string, { signal, fetcher = fetch }: Ask): Promise<T> {
   const ctrl = new AbortController()
   const stop = () => ctrl.abort()

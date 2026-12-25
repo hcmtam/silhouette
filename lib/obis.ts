@@ -1,5 +1,5 @@
 import type { MapFilter } from './filters'
-import { MOST, askJson, licenceLabel, wrapLng, type Ask, type Near, type Sighting } from './sightings'
+import { MOST, askJson, licenceLabel, observerName, wrapLng, type Ask, type Near, type Sighting } from './sightings'
 
 /** OBIS, for sea animals. It cannot filter by month. Nothing else in the project knows its addresses. https://api.obis.org */
 const API = 'https://api.obis.org/v3/occurrence'
@@ -15,15 +15,18 @@ export async function obisCount(name: string, f: MapFilter, ask: Ask = {}): Prom
   return (await askJson<{ total: number }>('OBIS', `${API}?${p}`, ask)).total
 }
 
-/** The square around a click, as closed WKT, cut off at the edges of the world. */
+/** The square around a click, as closed WKT: two of them where it crosses the date line. */
 function box({ lng, lat, km }: Near): string {
   const x = wrapLng(lng)
   const dy = km / 111.2
   const dx = Math.min(180, dy / Math.max(0.01, Math.cos((lat * Math.PI) / 180)))
   const n = (v: number) => Number(v.toFixed(4))
-  const [w, e] = [n(Math.max(-180, x - dx)), n(Math.min(180, x + dx))]
   const [s, t] = [n(Math.max(-90, lat - dy)), n(Math.min(90, lat + dy))]
-  return `POLYGON((${w} ${s},${e} ${s},${e} ${t},${w} ${t},${w} ${s}))`
+  const ring = (w: number, e: number) => `((${n(w)} ${s},${n(e)} ${s},${n(e)} ${t},${n(w)} ${t},${n(w)} ${s}))`
+  if (dx >= 180) return `POLYGON${ring(-180, 180)}`
+  if (x + dx > 180) return `MULTIPOLYGON(${ring(x - dx, 180)},${ring(-180, x + dx - 360)})`
+  if (x - dx < -180) return `MULTIPOLYGON(${ring(x - dx + 360, 180)},${ring(-180, x + dx)})`
+  return `POLYGON${ring(x - dx, x + dx)}`
 }
 
 type Row = {
@@ -50,7 +53,7 @@ export async function obisNear(name: string, f: MapFilter, near: Near, ask: Ask 
     date: r.eventDate || null,
     country: r.country || null,
     dataset: r.datasetName || null,
-    observer: r.recordedBy || null,
+    observer: observerName(r.recordedBy),
     licence: licenceLabel(r.license),
     photo: null,
     url: `https://obis.org/dataset/${r.dataset_id}`,

@@ -109,5 +109,7 @@ function Picked({
   near: Near | null
   onClose: () => void
 }) {
-  return <SightingCard {...useSightings(shown.species, filter, near)} onClose={onClose} />
+  const [attempt, setAttempt] = useState(0)
+  const found = useSightings(shown.species, filter, near, undefined, attempt)
+  return <SightingCard {...found} onClose={onClose} onRetry={() => setAttempt(attempt + 1)} />
 }

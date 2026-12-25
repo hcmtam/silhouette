@@ -88,3 +88,17 @@ test('nothing is wider than the screen', async ({ page }) => {
   await openAnimal(page, '/animals/orca/', asked)
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 })
+
+test('the list does not load every silhouette at once', async ({ page }) => {
+  const { asked } = await standIn(page)
+  const shapes = new Set<string>()
+  page.on('request', (r) => void (r.url().endsWith('silhouette.svg') && shapes.add(r.url())))
+  await openAnimal(page, '/', asked)
+  await openList(page)
+  await page.waitForTimeout(1500)
+  expect(shapes.size).toBeGreaterThan(0)
+  expect(shapes.size).toBeLessThan(40)
+  await page.locator('.species').hover()
+  await page.mouse.wheel(0, 100_000)
+  await expect.poll(() => [...shapes].some((u) => u.includes('/tiger/'))).toBe(true)
+})

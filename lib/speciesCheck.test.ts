@@ -1,5 +1,5 @@
 import { tiger } from './fixtures/species'
-import { compareSpecies } from './speciesCheck'
+import { compareSpecies, newerRedList } from './speciesCheck'
 
 const live = { acceptedKey: tiger.gbifKey, name: tiger.scientificName, category: 'EN' }
 
@@ -21,5 +21,12 @@ describe('compareSpecies', () => {
     const lines = compareSpecies(tiger, { ...live, ...change })
     expect(lines).toHaveLength(1)
     for (const w of words) expect(lines[0]).toContain(w)
+  })
+})
+
+describe('newerRedList', () => {
+  it('says when GBIF has a newer copy of the Red List than any saved status', () => {
+    expect(newerRedList([tiger], '2026-07-28T00:00:00.000+00:00')).toEqual([])
+    expect(newerRedList([tiger], '2026-12-03T00:00:00.000+00:00')[0]).toContain('2026-12-03')
   })
 })

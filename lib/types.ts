@@ -40,6 +40,13 @@ export const MOVEMENTS = { migrates: 'Migrates', seasonal: 'Moves with the seaso
 export type Movement = keyof typeof MOVEMENTS
 
 export type Licence = 'Public domain' | 'CC0' | `CC BY ${string}` | `CC BY-SA ${string}`
+/** The licence's own page; the public domain has none. */
+export function licenceUrl(l: Licence): string | null {
+  if (l === 'Public domain') return null
+  if (l === 'CC0') return 'https://creativecommons.org/publicdomain/zero/1.0/'
+  const [, kind, version] = l.split(' ')
+  return `https://creativecommons.org/licenses/${kind.toLowerCase()}/${version}/`
+}
 /** `source` is the id of one of the animal's sources. */
 export type Fact = { text: string; source: string }
 export type Source = { id: string; publisher: string; title: string; url: string; accessed: string }
@@ -58,8 +65,8 @@ export type Species = {
   regions: Region[]
   home: { center: [number, number]; zoom: number }
   movement: { kind: Movement; source: string }
-  /** From GBIF, unless it names its own source. `gbif` is what GBIF still says when it lags behind. */
-  status: { category: Status; checked: string; source?: string; gbif?: Status }
+  /** From GBIF, unless it names its own source. `asOf` is the date of the Red List copy or announcement used. `gbif` is what GBIF still says when it lags behind. */
+  status: { category: Status; asOf: string; source?: string; gbif?: Status }
   summary: { text: string; sources: string[] }
   facts: { size?: Fact; diet: Fact; habitat: Fact; range: Fact }
   sources: Source[]

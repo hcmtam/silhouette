@@ -13,7 +13,7 @@ export const sample: Species = {
   regions: ['asia'],
   home: { center: [80, 22], zoom: 3 },
   movement: { kind: 'local', source: 'one' },
-  status: { category: 'EN', checked: '2026-12-24' },
+  status: { category: 'EN', asOf: '2026-07-28' },
   summary: { text: 'A cat used in tests.', sources: ['one'] },
   facts: {
     diet: { text: 'Deer', source: 'one' },
@@ -46,7 +46,7 @@ export const orca: Species = {
   regions: ['pacific', 'arctic'],
   home: { center: [-124, 49], zoom: 3 },
   movement: { kind: 'seasonal', source: 'one' },
-  status: { category: 'DD', checked: '2026-12-24' },
+  status: { category: 'DD', asOf: '2026-07-28' },
   stories: [{ label: 'Follow orcas in Fin', url: 'https://hcmtam.github.io/fin/' }],
 }
 export const tortoise: Species = {

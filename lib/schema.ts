@@ -28,7 +28,7 @@ export const speciesSchema: z.ZodType<Species> = z
     movement: z.strictObject({ kind: keys(MOVEMENTS), source: text }),
     status: z.strictObject({
       category: keys(STATUSES),
-      checked: z.iso.date(),
+      asOf: z.iso.date(),
       source: text.optional(),
       gbif: keys(STATUSES).optional(),
     }),
