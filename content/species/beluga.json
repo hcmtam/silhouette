@@ -1,0 +1,77 @@
+{
+  "slug": "beluga",
+  "commonName": "Beluga",
+  "scientificName": "Delphinapterus leucas",
+  "gbifKey": 5220003,
+  "obisName": "Delphinapterus leucas",
+  "group": "marine-mammals",
+  "regions": [
+    "arctic",
+    "north-america",
+    "europe"
+  ],
+  "home": {
+    "center": [
+      -95,
+      66
+    ],
+    "zoom": 1.8
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Belugas are born grey and turn pure white as they grow up. They have no fin on their back, only a low ridge. In summer they gather in shallow river mouths, sometimes in groups of thousands.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "3 to 7 m long, and 400 to 1,600 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly fish such as salmon, herring and Arctic cod, plus squid, octopus and crustaceans.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Cold coastal water near pack ice, and shallow estuaries in summer.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Arctic and subarctic seas.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Delphinapterus leucas (beluga)",
+      "url": "https://animaldiversity.org/accounts/Delphinapterus_leucas/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/beluga/photo.jpg",
+    "alt": "A white beluga swimming in dark water",
+    "author": "Javier Yaya Tur / CIUDAD DE LAS ARTES Y LAS CIENCIAS from Valencia, España",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic_29102004.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/beluga/silhouette.svg",
+    "alt": "A beluga from the side",
+    "author": "Xavier Giroux-Bougard",
+    "licence": "Public domain",
+    "page": "https://www.phylopic.org/images/f1367ab1-40cf-4e9a-a84b-37508f11a7c7"
+  },
+  "sensitive": false,
+  "stories": []
+}

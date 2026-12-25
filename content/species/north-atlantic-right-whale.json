@@ -1,0 +1,76 @@
+{
+  "slug": "north-atlantic-right-whale",
+  "commonName": "North Atlantic right whale",
+  "scientificName": "Eubalaena glacialis",
+  "gbifKey": 2440339,
+  "obisName": "Eubalaena glacialis",
+  "group": "marine-mammals",
+  "regions": [
+    "north-america",
+    "atlantic-indian"
+  ],
+  "home": {
+    "center": [
+      -68,
+      40
+    ],
+    "zoom": 2.4
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "noaa-right"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Right whales feed by swimming slowly with their mouths open, straining tiny crustaceans from the sea. Each autumn some travel over 1,600 km from New England and Canada to give birth off the southeastern United States. Ships and fishing gear are great dangers.",
+    "sources": [
+      "noaa-right"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 16 m long and 64 tonnes.",
+      "source": "noaa-right"
+    },
+    "diet": {
+      "text": "Copepods and other tiny drifting animals.",
+      "source": "noaa-right"
+    },
+    "habitat": {
+      "text": "Mostly coastal water over the continental shelf, and sometimes far offshore.",
+      "source": "noaa-right"
+    },
+    "range": {
+      "text": "The Atlantic coast of North America, from Florida to Canada.",
+      "source": "noaa-right"
+    }
+  },
+  "sources": [
+    {
+      "id": "noaa-right",
+      "publisher": "NOAA Fisheries",
+      "title": "North Atlantic Right Whale",
+      "url": "https://www.fisheries.noaa.gov/species/north-atlantic-right-whale",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/north-atlantic-right-whale/photo.jpg",
+    "alt": "Two North Atlantic right whales seen from above",
+    "author": "National Marine Sanctuaries",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:GRNMS_-_Right_Whales_(31361234602).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/north-atlantic-right-whale/silhouette.svg",
+    "alt": "A right whale from the side",
+    "author": "Chris huh",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://www.phylopic.org/images/fb533874-aa63-4f76-baf0-e9ceacd7333c"
+  },
+  "sensitive": false,
+  "stories": []
+}

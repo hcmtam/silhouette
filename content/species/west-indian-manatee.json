@@ -1,0 +1,78 @@
+{
+  "slug": "west-indian-manatee",
+  "commonName": "West Indian manatee",
+  "scientificName": "Trichechus manatus",
+  "gbifKey": 2435296,
+  "obisName": "Trichechus manatus",
+  "group": "marine-mammals",
+  "regions": [
+    "north-america",
+    "central-south-america",
+    "atlantic-indian"
+  ],
+  "home": {
+    "center": [
+      -78,
+      22
+    ],
+    "zoom": 2.7
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Manatees move freely between rivers and the sea. With little fat to keep them warm, those in the United States gather in Florida in winter. In summer some travel as far as Virginia and Louisiana.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 3 m long and 200 to 600 kg. The largest reach 4.5 m and 1,500 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Seagrass and most other water plants, for 6 to 8 hours a day.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Shallow rivers, canals, estuaries and coasts.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The southeastern United States, the Caribbean, and coasts south to northeastern Brazil.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Trichechus manatus (West Indian manatee)",
+      "url": "https://animaldiversity.org/accounts/Trichechus_manatus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/west-indian-manatee/photo.jpg",
+    "alt": "A manatee swimming beside its calf",
+    "author": "Galen Rathbun",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/west-indian-manatee/silhouette.svg",
+    "alt": "A manatee from the side",
+    "author": "Flurin Leugger",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/3f69e1ee-08bc-40d1-b4fd-75246024e2c6",
+    "of": "another manatee"
+  },
+  "sensitive": false,
+  "stories": []
+}

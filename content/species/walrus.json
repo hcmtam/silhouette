@@ -1,0 +1,77 @@
+{
+  "slug": "walrus",
+  "commonName": "Walrus",
+  "scientificName": "Odobenus rosmarus",
+  "gbifKey": 5218819,
+  "obisName": "Odobenus rosmarus",
+  "group": "marine-mammals",
+  "regions": [
+    "arctic",
+    "europe",
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -170,
+      68
+    ],
+    "zoom": 1.8
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "A walrus uses its tusks to haul itself onto the ice, to defend itself and to show its rank. The tusks can break through 20 cm of ice. Walruses move north in summer and south in winter.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "2.7 to 3.2 m long, and 600 to 1,500 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly clams and other small animals from the sea floor.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Shallow Arctic water with ice, plus sandy and rocky beaches.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Arctic seas, in Pacific and Atlantic groups.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Odobenus rosmarus (walrus)",
+      "url": "https://animaldiversity.org/accounts/Odobenus_rosmarus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/walrus/photo.jpg",
+    "alt": "A walrus lying on a shore",
+    "author": "Nixette",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/walrus/silhouette.svg",
+    "alt": "A walrus sitting up",
+    "author": "Narimane Chatar",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/58214bec-f89b-4a03-8a32-f5de4303a54a"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "bearded-seal",
+  "commonName": "Bearded seal",
+  "scientificName": "Erignathus barbatus",
+  "gbifKey": 2434816,
+  "obisName": "Erignathus barbatus",
+  "group": "marine-mammals",
+  "regions": [
+    "arctic",
+    "europe",
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      20,
+      76
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The bearded seal lives alone, usually no more than one to an ice floe. It rides the drifting ice for long distances, so its journeys follow the season. When resting, it faces the water to watch for danger.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 2.3 m long, and 200 to 430 kg depending on the season.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Animals of the sea floor, such as molluscs and crustaceans, plus Arctic cod.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Shallow Arctic water, less than 200 m deep, with drifting ice.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Around the Arctic Ocean, south to the Gulf of Saint Lawrence.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Erignathus barbatus (bearded seal)",
+      "url": "https://animaldiversity.org/accounts/Erignathus_barbatus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/bearded-seal/photo.jpg",
+    "alt": "A bearded seal lying on ice",
+    "author": "Christopher Michel",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seal_by_Christopher_Michel.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/bearded-seal/silhouette.svg",
+    "alt": "A bearded seal lying down",
+    "author": "Mike Pennington, GoEThe",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/1681f1aa-070d-4ef8-ad82-fbfafbfcf0ba"
+  },
+  "sensitive": false,
+  "stories": [
+    {
+      "label": "Follow bearded seals in Paw",
+      "url": "https://hcmtam.github.io/paw/bearded-seal/"
+    }
+  ]
+}

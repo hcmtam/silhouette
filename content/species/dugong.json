@@ -1,0 +1,79 @@
+{
+  "slug": "dugong",
+  "commonName": "Dugong",
+  "scientificName": "Dugong dugon",
+  "gbifKey": 9729967,
+  "obisName": "Dugong dugon",
+  "group": "marine-mammals",
+  "regions": [
+    "australia-nz",
+    "asia",
+    "africa",
+    "pacific",
+    "atlantic-indian"
+  ],
+  "home": {
+    "center": [
+      125,
+      -12
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The dugong is the only sea mammal that eats nothing but plants. It grazes on seagrass in warm, shallow bays. It does not follow a yearly migration, but it may travel a long way to find a good meadow.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "2.4 to 4 m long, and 230 to 400 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Seagrass.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Shallow, sheltered bays and mangrove channels, usually about 10 m deep.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Tropical coasts from East Africa to Vanuatu. Most live off northern Australia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Dugong dugon (dugong)",
+      "url": "https://animaldiversity.org/accounts/Dugong_dugon/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/dugong/photo.jpg",
+    "alt": "A dugong swimming down through blue water",
+    "author": "Gejuni",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dugong.JPG"
+  },
+  "silhouette": {
+    "src": "/animals/dugong/silhouette.svg",
+    "alt": "A dugong from the side",
+    "author": "Matthew Speight",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/5584723d-1756-48a0-8a0d-9bdb703d62ce"
+  },
+  "sensitive": false,
+  "stories": []
+}

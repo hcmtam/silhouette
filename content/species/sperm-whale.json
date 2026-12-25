@@ -1,0 +1,78 @@
+{
+  "slug": "sperm-whale",
+  "commonName": "Sperm whale",
+  "scientificName": "Physeter macrocephalus",
+  "gbifKey": 8123917,
+  "obisName": "Physeter macrocephalus",
+  "group": "marine-mammals",
+  "regions": [
+    "pacific",
+    "atlantic-indian",
+    "antarctica",
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -30,
+      30
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "noaa-sperm"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Sperm whales often dive 600 m or more, and can stay down for 45 minutes. Between dives they rest at the surface for a few minutes. Females live in tropical water all their lives, while adult males travel far towards the poles.",
+    "sources": [
+      "noaa-sperm"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "12 m and 14 tonnes for females; 16 m and 41 tonnes for males.",
+      "source": "noaa-sperm"
+    },
+    "diet": {
+      "text": "Squid, sharks, skates and deep-sea fish.",
+      "source": "noaa-sperm"
+    },
+    "habitat": {
+      "text": "Deep water.",
+      "source": "noaa-sperm"
+    },
+    "range": {
+      "text": "All deep oceans, from the equator to the edge of the polar ice.",
+      "source": "noaa-sperm"
+    }
+  },
+  "sources": [
+    {
+      "id": "noaa-sperm",
+      "publisher": "NOAA Fisheries",
+      "title": "Sperm Whale",
+      "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/sperm-whale/photo.jpg",
+    "alt": "A sperm whale swimming beside a calf",
+    "author": "Gabriel Barathieu",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/sperm-whale/silhouette.svg",
+    "alt": "A sperm whale from the side",
+    "author": "T. Michael Keesey",
+    "licence": "Public domain",
+    "page": "https://www.phylopic.org/images/2756dc6c-79a4-4507-a486-3cc613671a54"
+  },
+  "sensitive": false,
+  "stories": []
+}

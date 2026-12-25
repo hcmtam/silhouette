@@ -1,0 +1,85 @@
+{
+  "slug": "humpback-whale",
+  "commonName": "Humpback whale",
+  "scientificName": "Megaptera novaeangliae",
+  "gbifKey": 5220086,
+  "obisName": "Megaptera novaeangliae",
+  "group": "marine-mammals",
+  "regions": [
+    "pacific",
+    "atlantic-indian",
+    "antarctica",
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -150,
+      15
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "noaa-humpback"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Humpbacks make one of the longest migrations of any mammal: some swim 8,000 km from tropical breeding waters to colder feeding grounds. They work to herd their prey, and may use bubbles and sound to confuse it.",
+    "sources": [
+      "noaa-humpback"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to about 18 m long and 36 tonnes.",
+      "source": "noaa-humpback"
+    },
+    "diet": {
+      "text": "Krill and small fish.",
+      "source": "noaa-humpback"
+    },
+    "habitat": {
+      "text": "Coasts and deep ocean, from tropical to polar water.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Every ocean.",
+      "source": "noaa-humpback"
+    }
+  },
+  "sources": [
+    {
+      "id": "noaa-humpback",
+      "publisher": "NOAA Fisheries",
+      "title": "Humpback Whale",
+      "url": "https://www.fisheries.noaa.gov/species/humpback-whale",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Megaptera novaeangliae (humpback whale)",
+      "url": "https://animaldiversity.org/accounts/Megaptera_novaeangliae/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/humpback-whale/photo.jpg",
+    "alt": "A humpback whale leaping out of the sea",
+    "author": "Juan Cruzado Cortés",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/humpback-whale/silhouette.svg",
+    "alt": "A humpback whale from the side",
+    "author": "Chris huh",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://www.phylopic.org/images/ce70490a-79a5-47fc-afb9-834e45803ab4"
+  },
+  "sensitive": false,
+  "stories": []
+}

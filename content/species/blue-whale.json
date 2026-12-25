@@ -1,0 +1,78 @@
+{
+  "slug": "blue-whale",
+  "commonName": "Blue whale",
+  "scientificName": "Balaenoptera musculus",
+  "gbifKey": 2440735,
+  "obisName": "Balaenoptera musculus",
+  "group": "marine-mammals",
+  "regions": [
+    "pacific",
+    "atlantic-indian",
+    "antarctica",
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -125,
+      30
+    ],
+    "zoom": 1.7
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The blue whale can weigh as much as 190 tonnes, yet it lives on krill only a few centimetres long. Most spend winter in warm waters and summer feeding near the poles. Some never migrate at all.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Usually 25 to 27 m long, and up to 190 tonnes.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly krill.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "The open ocean.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Every ocean, from the tropics to the edge of the polar ice.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Balaenoptera musculus (blue whale)",
+      "url": "https://animaldiversity.org/accounts/Balaenoptera_musculus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/blue-whale/photo.jpg",
+    "alt": "A blue whale just under the surface, seen from above",
+    "author": "NMFS Northeast Fisheries Science Center (NOAA)",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bluewhale877.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/blue-whale/silhouette.svg",
+    "alt": "A blue whale from the side",
+    "author": "Scott Hartman",
+    "licence": "CC BY 3.0",
+    "page": "https://www.phylopic.org/images/69855d40-36ce-445b-bd8f-90cc7d0cca96"
+  },
+  "sensitive": false,
+  "stories": []
+}

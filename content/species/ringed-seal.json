@@ -1,0 +1,83 @@
+{
+  "slug": "ringed-seal",
+  "commonName": "Ringed seal",
+  "scientificName": "Pusa hispida",
+  "gbifKey": 5219369,
+  "obisName": "Pusa hispida",
+  "group": "marine-mammals",
+  "regions": [
+    "arctic",
+    "europe",
+    "asia",
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      10,
+      72
+    ],
+    "zoom": 1.8
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The ringed seal is the smallest seal, named for the silver rings on its dark coat. Across most of its range it never comes ashore, and it rests and gives birth on the ice. Ice keeps it close to home in winter, but in summer it may roam far away.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.1 to 1.75 m long, and 32 to 124 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Many kinds of fish, shrimp and other crustaceans, and squid.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Seas that freeze over in winter, on and under large floes.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Around the Arctic, with separate groups in the Baltic Sea and near Japan.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Pusa hispida (ringed seal)",
+      "url": "https://animaldiversity.org/accounts/Pusa_hispida/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/ringed-seal/photo.jpg",
+    "alt": "A ringed seal looking up from calm water",
+    "author": "Кирилл Уютнов",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D1%80%D0%BF%D0%B8%D1%87%D0%B8%D0%B9_%D0%B2%D0%B7%D0%B3%D0%BB%D1%8F%D0%B4.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/ringed-seal/silhouette.svg",
+    "alt": "A ringed seal lying down",
+    "author": "Tracy A. Heath",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/157b50ce-b330-4315-b2cd-53a0fa681d10"
+  },
+  "sensitive": false,
+  "stories": [
+    {
+      "label": "Follow ringed seals in Paw",
+      "url": "https://hcmtam.github.io/paw/ringed-seal/"
+    }
+  ]
+}

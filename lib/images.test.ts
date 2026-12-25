@@ -27,6 +27,11 @@ describe('speciesShown', () => {
     expect(speciesShown(tiger, ['Panthera tigris'])).toBeNull()
     expect(speciesShown(tiger, ['Panthera tigris altaica'])).toBeNull()
   })
+  it('takes the same animal under the name PhyloPic uses', () => {
+    const humpback = { ...orca, scientificName: 'Megaptera novaeangliae' }
+    expect(speciesShown(humpback, ['Balaenoptera novaeangliae'])).toBeNull()
+    expect(speciesShown(humpback, ['Balaenoptera musculus'])).toContain('Balaenoptera musculus')
+  })
   it('names what else it shows', () => expect(speciesShown(tiger, ['Panthera uncia'])).toContain('Panthera uncia'))
   it('takes a relative the credit names', () =>
     expect(speciesShown({ ...orca, silhouette: { ...orca.silhouette, of: 'Pilot whale' } }, ['Globicephala'])).toBeNull())

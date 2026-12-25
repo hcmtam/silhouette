@@ -1,0 +1,78 @@
+{
+  "slug": "grey-whale",
+  "commonName": "Grey whale",
+  "scientificName": "Eschrichtius robustus",
+  "gbifKey": 2440704,
+  "obisName": "Eschrichtius robustus",
+  "group": "marine-mammals",
+  "regions": [
+    "north-america",
+    "pacific",
+    "arctic",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      -135,
+      45
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Every year grey whales swim between summer feeding grounds in the Arctic and warm winter lagoons in Mexico. They keep close to shore, so people often see them pass. They feed on the sea floor, scooping up mud and straining out the food.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "11 to 15 m long, and up to 36 tonnes.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Small animals strained from mud and sand on the sea floor.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Shallow coastal water, up to about 60 m deep in summer.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Eastern and western North Pacific.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Eschrichtius robustus (gray whale)",
+      "url": "https://animaldiversity.org/accounts/Eschrichtius_robustus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/grey-whale/photo.jpg",
+    "alt": "A grey whale lifting its head out of the sea",
+    "author": "José Eugenio Gómez Rodríguez",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ballena_gris_adulta_con_su_ballenato.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/grey-whale/silhouette.svg",
+    "alt": "A grey whale from the side",
+    "author": "Chris huh",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://www.phylopic.org/images/8b73f54f-15e8-41b8-8c9c-46c86a185104"
+  },
+  "sensitive": false,
+  "stories": []
+}

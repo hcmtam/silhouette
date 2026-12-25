@@ -1,0 +1,76 @@
+{
+  "slug": "northern-elephant-seal",
+  "commonName": "Northern elephant seal",
+  "scientificName": "Mirounga angustirostris",
+  "gbifKey": 2434813,
+  "obisName": "Mirounga angustirostris",
+  "group": "marine-mammals",
+  "regions": [
+    "north-america",
+    "pacific"
+  ],
+  "home": {
+    "center": [
+      -130,
+      38
+    ],
+    "zoom": 2.4
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Northern elephant seals spend about 90% of their lives at sea, diving for food again and again for months. They migrate twice a year, swimming up to 21,000 km in total. Males go north to Alaska, while females head west into open ocean.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "3 to 5 m long, and 600 to 2,300 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Males often eat sharks and skates from the sea floor. Females eat lighter prey, such as squid.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "The open sea, and sandy or rocky shores for breeding and moulting.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Pacific coast from the Gulf of Alaska to Baja California.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Mirounga angustirostris (northern elephant seal)",
+      "url": "https://animaldiversity.org/accounts/Mirounga_angustirostris/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/northern-elephant-seal/photo.jpg",
+    "alt": "A northern elephant seal rearing up on a beach",
+    "author": "Mike Baird",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/northern-elephant-seal/silhouette.svg",
+    "alt": "A northern elephant seal from the side",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/d5cb6d50-6d1e-4e9c-a9c2-4a4e6fe025a1"
+  },
+  "sensitive": false,
+  "stories": []
+}

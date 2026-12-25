@@ -27,9 +27,15 @@ export function creditProblems(saved: Picture, live: Credit): string[] {
   return lines
 }
 
+/** The same animal, under the name PhyloPic files it by. */
+const PHYLOPIC_NAMES: Record<string, string> = {
+  'Eschrichtius robustus': 'Balaenoptera robusta',
+  'Megaptera novaeangliae': 'Balaenoptera novaeangliae',
+}
+
 /** A line when a silhouette is filed under another animal and its credit does not say so. */
 export function speciesShown(s: Species, names: string[]): string | null {
-  const ours = [s.scientificName, s.gbifName ?? s.scientificName]
+  const ours = [s.scientificName, s.gbifName ?? s.scientificName, PHYLOPIC_NAMES[s.scientificName] ?? s.scientificName]
   if (s.silhouette.of || names.some((n) => ours.some((o) => n === o || n.startsWith(`${o} `)))) return null
   return `${s.silhouette.src}: shows ${names.join(', ')}`
 }

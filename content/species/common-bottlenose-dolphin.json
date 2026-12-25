@@ -1,0 +1,79 @@
+{
+  "slug": "common-bottlenose-dolphin",
+  "commonName": "Common bottlenose dolphin",
+  "scientificName": "Tursiops truncatus",
+  "gbifKey": 2440447,
+  "obisName": "Tursiops truncatus",
+  "group": "marine-mammals",
+  "regions": [
+    "atlantic-indian",
+    "pacific",
+    "north-america",
+    "europe",
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      -60,
+      30
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Bottlenose dolphins live in groups whose members come and go, from a few animals to over 100. They usually swim at 3 to 6 km/h but can reach 30. Some groups, such as those off the Atlantic coast, move with the seasons.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "2.3 to 3.8 m long, and 260 to 500 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "It varies: fish and invertebrates near shore, and squid and open-sea fish in deep water.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Warm and mild seas, both near shore and far out.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Every ocean except polar waters.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Tursiops truncatus (bottlenosed dolphin)",
+      "url": "https://animaldiversity.org/accounts/Tursiops_truncatus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/common-bottlenose-dolphin/photo.jpg",
+    "alt": "A bottlenose dolphin breaking the surface",
+    "author": "NASA",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/common-bottlenose-dolphin/silhouette.svg",
+    "alt": "A bottlenose dolphin from the side",
+    "author": "Kai Caspar",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/d529a97f-a912-4c74-ace8-d18f6eddf203"
+  },
+  "sensitive": false,
+  "stories": []
+}

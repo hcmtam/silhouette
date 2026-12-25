@@ -1,0 +1,84 @@
+{
+  "slug": "vaquita",
+  "commonName": "Vaquita",
+  "scientificName": "Phocoena sinus",
+  "gbifKey": 2440665,
+  "obisName": "Phocoena sinus",
+  "group": "marine-mammals",
+  "regions": [
+    "north-america",
+    "central-south-america",
+    "pacific"
+  ],
+  "home": {
+    "center": [
+      -114.2,
+      30.6
+    ],
+    "zoom": 5.6
+  },
+  "movement": {
+    "kind": "local",
+    "source": "noaa-vaquita"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The vaquita is a small porpoise with the smallest range of any marine mammal. Only about ten may be left. The one known threat is fishing nets, which catch and drown it by accident.",
+    "sources": [
+      "noaa-vaquita"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.2 to 1.5 m long, and 30 to 55 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Small fish, shrimp, squid and octopus.",
+      "source": "noaa-vaquita"
+    },
+    "habitat": {
+      "text": "Shallow, warm water close to shore.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Only the northern Gulf of California, in Mexico.",
+      "source": "noaa-vaquita"
+    }
+  },
+  "sources": [
+    {
+      "id": "noaa-vaquita",
+      "publisher": "NOAA Fisheries",
+      "title": "Vaquita",
+      "url": "https://www.fisheries.noaa.gov/species/vaquita",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Phocoena sinus (vaquita)",
+      "url": "https://animaldiversity.org/accounts/Phocoena_sinus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/vaquita/photo.jpg",
+    "alt": "A vaquita showing its back and fin at the surface",
+    "author": "Paula Olson , NOAA",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vaquita4_Olson_NOAA.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/vaquita/silhouette.svg",
+    "alt": "A vaquita from the side",
+    "author": "Olesja Bogomaz",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/4b2f3f8f-93f3-49e9-9a20-325e11602b7e"
+  },
+  "sensitive": false,
+  "stories": []
+}

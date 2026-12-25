@@ -1,0 +1,75 @@
+{
+  "slug": "narwhal",
+  "commonName": "Narwhal",
+  "scientificName": "Monodon monoceros",
+  "gbifKey": 5220008,
+  "obisName": "Monodon monoceros",
+  "group": "marine-mammals",
+  "regions": [
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -60,
+      72
+    ],
+    "zoom": 2.2
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The narwhal’s famous tusk is really a tooth. It grows out through the upper lip, usually only in males, and can reach 3 m. In autumn small pods join into herds of hundreds and swim south to Baffin Bay.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "4 to 5 m long, and 900 to 1,600 kg, without the tusk.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Halibut, cod and squid. It seems to eat little or nothing in summer.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Deep, open Arctic water and deep fjords.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The Arctic, mostly between 70° and 80° north, off Canada and Greenland.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Monodon monoceros (narwhal)",
+      "url": "https://animaldiversity.org/accounts/Monodon_monoceros/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/narwhal/photo.jpg",
+    "alt": "A narwhal with a long tusk seen from above",
+    "author": "пресс-служба ПАО \"Газпром нефть\"",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/narwhal/silhouette.svg",
+    "alt": "A narwhal from the side",
+    "author": "Olesja Bogomaz",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/d2616332-2584-4504-a463-2bf6f9fc6412"
+  },
+  "sensitive": false,
+  "stories": []
+}

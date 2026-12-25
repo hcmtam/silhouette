@@ -1,0 +1,75 @@
+{
+  "slug": "bowhead-whale",
+  "commonName": "Bowhead whale",
+  "scientificName": "Balaena mysticetus",
+  "gbifKey": 2440330,
+  "obisName": "Balaena mysticetus",
+  "group": "marine-mammals",
+  "regions": [
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -150,
+      70
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The bowhead spends its whole life in cold northern seas, following the edge of the ice as it melts and freezes. Its bow-shaped mouth holds the longest baleen of any whale, up to 4.5 m. In spring and autumn it migrates in groups sorted by age.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "14 to 18 m long, and 75 to 100 tonnes.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Small sea animals, strained from the water through baleen plates.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Cold northern waters near drifting ice. In summer, also bays, straits and estuaries.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Arctic and nearby seas, in five separate groups.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Balaena mysticetus (bowhead)",
+      "url": "https://animaldiversity.org/accounts/Balaena_mysticetus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/bowhead-whale/photo.jpg",
+    "alt": "A bowhead whale seen from above beside sea ice",
+    "author": "Vicki Beaver, Alaska Fisheries Science Center, NOAA FIsheries, Marine Mammal Permit#14245",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bowhead_Whale_NOAA.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/bowhead-whale/silhouette.svg",
+    "alt": "A bowhead whale from the side",
+    "author": "xgirouxb",
+    "licence": "Public domain",
+    "page": "https://www.phylopic.org/images/fdff3c1b-dd0a-44d5-9fd3-2ecda7939846"
+  },
+  "sensitive": false,
+  "stories": []
+}

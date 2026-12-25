@@ -1,0 +1,77 @@
+{
+  "slug": "sea-otter",
+  "commonName": "Sea otter",
+  "scientificName": "Enhydra lutris",
+  "gbifKey": 2433670,
+  "obisName": "Enhydra lutris",
+  "group": "marine-mammals",
+  "regions": [
+    "north-america",
+    "pacific",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      -140,
+      50
+    ],
+    "zoom": 2.1
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Sea otters eat, rest and clean their fur while floating on the surface, often in kelp forests. When they rest they gather in groups called rafts. They tend to stay in the same area for years.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1 to 1.5 m long, and 14 to 45 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Sea urchins, sea stars, limpets and nearly any other invertebrate or fish it can catch.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Cool coastal water with a rocky or soft bottom, often under giant kelp.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "North Pacific coasts: eastern Russia, Alaska to Vancouver Island, and central California.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Enhydra lutris (sea otter)",
+      "url": "https://animaldiversity.org/accounts/Enhydra_lutris/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/sea-otter/photo.jpg",
+    "alt": "A sea otter floating on its back",
+    "author": "Mike Baird from Morro Bay, USA ( bairdphotos.com )",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea-otter-morro-bay_13.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/sea-otter/silhouette.svg",
+    "alt": "A sea otter floating on its back",
+    "author": "Kiara Kattler",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/d1e9b847-ab06-4663-8095-c65c08bfe21e"
+  },
+  "sensitive": false,
+  "stories": []
+}

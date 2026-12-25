@@ -1,0 +1,77 @@
+{
+  "slug": "california-sea-lion",
+  "commonName": "California sea lion",
+  "scientificName": "Zalophus californianus",
+  "gbifKey": 2433458,
+  "obisName": "Zalophus californianus",
+  "group": "marine-mammals",
+  "regions": [
+    "north-america",
+    "pacific"
+  ],
+  "home": {
+    "center": [
+      -122,
+      38
+    ],
+    "zoom": 2.8
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "noaa-sealion"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Unlike true seals, sea lions have ears you can see. They rest on beaches, rocks and even marina docks. In winter many males swim north as far as Alaska, while mothers and pups stay near the breeding beaches.",
+    "sources": [
+      "noaa-sealion"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Females about 1.8 m and 110 kg; males 2.3 m and 320 kg.",
+      "source": "noaa-sealion"
+    },
+    "diet": {
+      "text": "Squid, anchovies, mackerel, rockfish and sardines.",
+      "source": "noaa-sealion"
+    },
+    "habitat": {
+      "text": "Shallow coastal water, sandy beaches and rocky coves.",
+      "source": "noaa-sealion"
+    },
+    "range": {
+      "text": "The Pacific coast of North America.",
+      "source": "noaa-sealion"
+    }
+  },
+  "sources": [
+    {
+      "id": "noaa-sealion",
+      "publisher": "NOAA Fisheries",
+      "title": "California Sea Lion",
+      "url": "https://www.fisheries.noaa.gov/species/california-sea-lion",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/california-sea-lion/photo.jpg",
+    "alt": "A California sea lion sitting on a dock",
+    "author": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:California_Sea_Lion,_Monterey,_California,_United_States_imported_from_iNaturalist_photo_203598492.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/california-sea-lion/silhouette.svg",
+    "alt": "A sea lion sitting up",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/04302cd3-cbba-42e9-8c9b-f54938840b05",
+    "of": "another sea lion"
+  },
+  "sensitive": false,
+  "stories": []
+}
