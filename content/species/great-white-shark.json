@@ -1,0 +1,80 @@
+{
+  "slug": "great-white-shark",
+  "commonName": "Great white shark",
+  "scientificName": "Carcharodon carcharias",
+  "gbifKey": 2420694,
+  "obisName": "Carcharodon carcharias",
+  "group": "fish",
+  "regions": [
+    "pacific",
+    "atlantic-indian",
+    "north-america",
+    "africa",
+    "australia-nz",
+    "europe"
+  ],
+  "home": {
+    "center": [
+      -95,
+      30
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Great white sharks are known for short, fast chases and for leaping clear of the water. They usually live alone but sometimes gather in small groups. They range widely, and have been found almost 1,900 m deep.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Females can reach 6 m long and 3,000 kg. Males are smaller, about 4 m.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Adults eat mainly seals, sea lions, dolphins and dead whales. Young sharks eat squid, rays and smaller sharks.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Coastal and offshore water, mostly at 15 to 22 °C.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Cool, warm and tropical seas between 60° north and 60° south.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Carcharodon carcharias (Great white shark)",
+      "url": "https://animaldiversity.org/accounts/Carcharodon_carcharias/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/great-white-shark/photo.jpg",
+    "alt": "A great white shark swimming among small fish",
+    "author": "Pterantula (Terry Goss) at en.wikipedia",
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:White_shark.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/great-white-shark/silhouette.svg",
+    "alt": "A great white shark from the side",
+    "author": "Russell Engelman",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/c50d0750-bd34-4c16-a6d9-d4e46d2b1d48"
+  },
+  "sensitive": false,
+  "stories": []
+}

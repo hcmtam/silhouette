@@ -1,0 +1,79 @@
+{
+  "slug": "blue-shark",
+  "commonName": "Blue shark",
+  "scientificName": "Prionace glauca",
+  "gbifKey": 2417940,
+  "obisName": "Prionace glauca",
+  "group": "fish",
+  "regions": [
+    "atlantic-indian",
+    "pacific",
+    "europe",
+    "north-america",
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      -40,
+      38
+    ],
+    "zoom": 1.5
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The blue shark is deep blue above and pale below, which hides it from animals above and beneath. In the Atlantic it follows the currents in a great clockwise loop, from the Caribbean to Europe, Africa and back.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 4 m long and 240 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly squid and octopus, plus fish.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open ocean, from the surface to about 350 m deep.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Every ocean except the Arctic.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Prionace glauca (Blue Shark)",
+      "url": "https://animaldiversity.org/accounts/Prionace_glauca/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/blue-shark/photo.jpg",
+    "alt": "A blue shark swimming under the surface",
+    "author": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tibur%C3%B3n_azul_(Prionace_glauca),_canal_Fayal-Pico,_islas_Azores,_Portugal,_2020-07-27,_DD_31.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/blue-shark/silhouette.svg",
+    "alt": "A blue shark from the side",
+    "author": "Fidji Berio",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/1df40b67-6182-4938-8940-6d33f0b0db27"
+  },
+  "sensitive": false,
+  "stories": []
+}

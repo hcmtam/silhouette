@@ -1,0 +1,78 @@
+{
+  "slug": "ocean-sunfish",
+  "commonName": "Ocean sunfish",
+  "scientificName": "Mola mola",
+  "gbifKey": 5213725,
+  "obisName": "Mola mola",
+  "group": "fish",
+  "regions": [
+    "atlantic-indian",
+    "pacific",
+    "europe",
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -30,
+      35
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The ocean sunfish is one of the heaviest bony fish, and it has no real tail. It swims by flapping its top and bottom fins, and can even swim on its side. In spring and summer it is thought to follow its food towards cooler seas.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 3.1 m long and 2,235 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly jellyfish and other soft drifting animals.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open ocean. It sometimes visits kelp and reefs, where other fish clean it.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Mild and tropical seas around the world.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Mola mola (Ocean Sunfish)",
+      "url": "https://animaldiversity.org/accounts/Mola_mola/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/ocean-sunfish/photo.jpg",
+    "alt": "An ocean sunfish swimming in blue water",
+    "author": "U.S. National Oceanic and Atmospheric Administration",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/ocean-sunfish/silhouette.svg",
+    "alt": "An ocean sunfish from the side",
+    "author": "Christopher Kenaley",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/3e072993-d4fd-440a-8929-07bb19391542"
+  },
+  "sensitive": false,
+  "stories": []
+}

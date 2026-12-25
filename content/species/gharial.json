@@ -1,0 +1,75 @@
+{
+  "slug": "gharial",
+  "commonName": "Gharial",
+  "scientificName": "Gavialis gangeticus",
+  "gbifKey": 2441360,
+  "obisName": null,
+  "group": "reptiles",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      82,
+      26.5
+    ],
+    "zoom": 4.0
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The gharial has a long, thin snout lined with over 100 sharp teeth, ideal for catching fish. It is not built for walking, so it leaves the river only to bask and nest. It often goes back to the same basking spot.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males usually reach 5 to 6 m. Females reach just over 4 m.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Almost only fish. Young ones also eat insects, crustaceans and frogs.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Clear, fast rivers with deep bends and sandbanks.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Rivers in the north of the Indian subcontinent. It has died out in many of them.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Gavialis gangeticus (Gharial)",
+      "url": "https://animaldiversity.org/accounts/Gavialis_gangeticus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/gharial/photo.jpg",
+    "alt": "A gharial in a river with its long jaws open",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_male.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/gharial/silhouette.svg",
+    "alt": "A gharial from the side",
+    "author": "Jagged Fang Designs",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/f963f388-8297-4ceb-91f6-493b38dccba5"
+  },
+  "sensitive": true,
+  "stories": []
+}

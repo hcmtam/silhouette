@@ -1,0 +1,79 @@
+{
+  "slug": "whale-shark",
+  "commonName": "Whale shark",
+  "scientificName": "Rhincodon typus",
+  "gbifKey": 2417522,
+  "obisName": "Rhincodon typus",
+  "group": "fish",
+  "regions": [
+    "pacific",
+    "atlantic-indian",
+    "asia",
+    "australia-nz",
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      100,
+      0
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The whale shark is the largest fish in the world. It filters small animals from the water through a mouth up to 1.5 m wide. It usually swims alone, but more than 400 have been counted feeding together off Mexico.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "The largest recorded was 20 m long.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Krill, crab larvae, jellyfish, small fish and squid.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Warm surface water, often near food-rich coasts. It can dive below 1,700 m.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Tropical seas around the world.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Rhincodon typus (whale shark)",
+      "url": "https://animaldiversity.org/accounts/Rhincodon_typus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/whale-shark/photo.jpg",
+    "alt": "A whale shark with small fish swimming below it",
+    "author": "Abe Khao Lak",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/whale-shark/silhouette.svg",
+    "alt": "A whale shark from the side",
+    "author": "Christoph Schomburg",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/07a435aa-0db6-4054-8854-2db3010c8162"
+  },
+  "sensitive": false,
+  "stories": []
+}

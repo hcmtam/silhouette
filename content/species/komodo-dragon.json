@@ -1,0 +1,75 @@
+{
+  "slug": "komodo-dragon",
+  "commonName": "Komodo dragon",
+  "scientificName": "Varanus komodoensis",
+  "gbifKey": 2470854,
+  "obisName": null,
+  "group": "reptiles",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      119.8,
+      -8.6
+    ],
+    "zoom": 6.6
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The Komodo dragon is the largest lizard in the world. It ambushes large prey, bites it, then follows until it dies. Young dragons live in trees until they are about eight months old.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Over 3 m long, and up to 165 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly dead animals, plus deer, wild boar, goats, water buffalo and smaller dragons.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Dry tropical savanna and forest, and also beaches and dry riverbeds.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Komodo, Flores, Rinca and Padar, in Indonesia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Varanus komodoensis (Komodo Dragon)",
+      "url": "https://animaldiversity.org/accounts/Varanus_komodoensis/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/komodo-dragon/photo.jpg",
+    "alt": "A Komodo dragon walking over dry ground",
+    "author": "James Jolokia ( james1203 )",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/komodo-dragon/silhouette.svg",
+    "alt": "A Komodo dragon from above",
+    "author": "Steven Traver",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/ce6a78bc-3ef1-4d60-ab40-113eb84c7802"
+  },
+  "sensitive": true,
+  "stories": []
+}

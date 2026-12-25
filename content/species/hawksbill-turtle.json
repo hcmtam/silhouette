@@ -1,0 +1,79 @@
+{
+  "slug": "hawksbill-turtle",
+  "commonName": "Hawksbill turtle",
+  "scientificName": "Eretmochelys imbricata",
+  "gbifKey": 8841716,
+  "obisName": "Eretmochelys imbricata",
+  "group": "reptiles",
+  "regions": [
+    "pacific",
+    "atlantic-indian",
+    "central-south-america",
+    "asia",
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      -75,
+      18
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The hawksbill has a narrow, beak-like mouth and feeds mostly on sponges, some of them poisonous to other animals. People once thought it stayed in one place. Studies now show that it migrates a very long way in its lifetime.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "62 to 114 cm long, and about 80 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly sponges, plus jellyfish, molluscs, fish and algae.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Coral reefs and rocky seabeds, usually less than 18 m deep.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Tropical parts of the Atlantic and Pacific.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Eretmochelys imbricata (Hawksbill)",
+      "url": "https://animaldiversity.org/accounts/Eretmochelys_imbricata/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/hawksbill-turtle/photo.jpg",
+    "alt": "A hawksbill turtle swimming near rocks",
+    "author": "Thierry Caro",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-K%C3%A9lonia-2.JPG"
+  },
+  "silhouette": {
+    "src": "/animals/hawksbill-turtle/silhouette.svg",
+    "alt": "A hawksbill turtle swimming",
+    "author": "James R. Spotila and Ray Chatterji",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/f38583f2-b978-4bfe-afba-7bcd18efac60"
+  },
+  "sensitive": false,
+  "stories": []
+}

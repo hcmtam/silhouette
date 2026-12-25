@@ -1,0 +1,78 @@
+{
+  "slug": "sockeye-salmon",
+  "commonName": "Sockeye salmon",
+  "scientificName": "Oncorhynchus nerka",
+  "gbifKey": 5204039,
+  "obisName": "Oncorhynchus nerka",
+  "group": "fish",
+  "regions": [
+    "north-america",
+    "pacific",
+    "arctic",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      -140,
+      55
+    ],
+    "zoom": 2.3
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Sockeye salmon hatch in rivers and lakes, spend most of their lives in the Pacific, then swim back inland to breed. For that last journey their bodies turn from blue to red and their heads turn green.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1 to 4 kg when ready to breed.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Tiny drifting animals at sea, and insects in fresh water.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Rivers, streams and lakes when young, then the ocean, mostly 15 to 33 m deep.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The Pacific coast of North America from Alaska to California, and inland as far as Idaho.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Oncorhynchus nerka (Kickininee)",
+      "url": "https://animaldiversity.org/accounts/Oncorhynchus_nerka/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/sockeye-salmon/photo.jpg",
+    "alt": "A red and green sockeye salmon in a river",
+    "author": "Milton Love, Marine Science Institute, University of California, Santa Barbara, CA 93106",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sockeye_salmon_swimming_right.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/sockeye-salmon/silhouette.svg",
+    "alt": "A sockeye salmon from the side",
+    "author": "xgirouxb",
+    "licence": "Public domain",
+    "page": "https://www.phylopic.org/images/3c098bb8-4158-4777-b567-80e48049409c"
+  },
+  "sensitive": false,
+  "stories": []
+}

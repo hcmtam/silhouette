@@ -1,0 +1,78 @@
+{
+  "slug": "giant-manta-ray",
+  "commonName": "Giant manta ray",
+  "scientificName": "Mobula birostris",
+  "gbifKey": 9548142,
+  "obisName": "Mobula birostris",
+  "group": "fish",
+  "regions": [
+    "pacific",
+    "atlantic-indian",
+    "asia",
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      -85,
+      8
+    ],
+    "zoom": 1.8
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "noaa-manta"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The giant manta ray is the largest ray in the world, up to 8 m across, yet it filters tiny plankton from the sea. It usually lives alone, but gathers with others to feed, mate and be cleaned. Fishing is its main threat.",
+    "sources": [
+      "noaa-manta"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 8 m wide and 2,400 kg.",
+      "source": "noaa-manta"
+    },
+    "diet": {
+      "text": "Mainly plankton, and sometimes small fish.",
+      "source": "noaa-manta"
+    },
+    "habitat": {
+      "text": "Coasts with rising, food-rich water, oceanic islands and underwater mountains.",
+      "source": "noaa-manta"
+    },
+    "range": {
+      "text": "Warm and mild seas around the world, in small, scattered groups.",
+      "source": "noaa-manta"
+    }
+  },
+  "sources": [
+    {
+      "id": "noaa-manta",
+      "publisher": "NOAA Fisheries",
+      "title": "Giant Manta Ray",
+      "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/giant-manta-ray/photo.jpg",
+    "alt": "A giant manta ray feeding, seen from the front",
+    "author": "Arturo de Frias Marques",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giant_Manta_AdF.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/giant-manta-ray/silhouette.svg",
+    "alt": "A giant manta ray from above",
+    "author": "Guillaume Dera",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/0c459848-4b59-46ce-b5aa-ff0aa265c07f"
+  },
+  "sensitive": false,
+  "stories": []
+}

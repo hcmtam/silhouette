@@ -1,0 +1,85 @@
+{
+  "slug": "saltwater-crocodile",
+  "commonName": "Saltwater crocodile",
+  "scientificName": "Crocodylus porosus",
+  "gbifKey": 2441333,
+  "obisName": "Crocodylus porosus",
+  "group": "reptiles",
+  "regions": [
+    "australia-nz",
+    "asia",
+    "pacific"
+  ],
+  "home": {
+    "center": [
+      133,
+      -10
+    ],
+    "zoom": 2.7
+  },
+  "movement": {
+    "kind": "local",
+    "source": "croc-tracks"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The saltwater crocodile is the largest living reptile. In a tracking study, big males that had been moved far away swam along the coast back to where they were caught. Males that cannot win a territory in a river are forced out to sea.",
+    "sources": [
+      "adw",
+      "croc-tracks"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males reach 6 to 7 m and over 1,000 kg. Females rarely pass 3 m.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Crabs, turtles, snakes, birds, buffalo, wild boar and monkeys. Young ones eat insects, frogs and small fish.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Coasts, river mouths, rivers and swamps.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Eastern India and Sri Lanka to northern Australia, New Guinea and islands of the western Pacific.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "croc-tracks",
+      "publisher": "PLOS ONE",
+      "title": "Satellite tracking reveals long distance coastal travel and homing by translocated estuarine crocodiles",
+      "url": "https://doi.org/10.1371/journal.pone.0000949",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Crocodylus porosus (Saltwater crocodile)",
+      "url": "https://animaldiversity.org/accounts/Crocodylus_porosus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/saltwater-crocodile/photo.jpg",
+    "alt": "A saltwater crocodile lying on a muddy bank",
+    "author": "Obtained from Molly Ebersold of the St. Augustine Alligator Farm",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:SaltwaterCrocodile('Maximo').jpg"
+  },
+  "silhouette": {
+    "src": "/animals/saltwater-crocodile/silhouette.svg",
+    "alt": "A saltwater crocodile from the side",
+    "author": "Steven Traver",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/a796420f-5158-4e96-acbe-e30ef36b26d6"
+  },
+  "sensitive": false,
+  "stories": []
+}

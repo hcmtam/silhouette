@@ -1,0 +1,77 @@
+{
+  "slug": "atlantic-bluefin-tuna",
+  "commonName": "Atlantic bluefin tuna",
+  "scientificName": "Thunnus thynnus",
+  "gbifKey": 2373980,
+  "obisName": "Thunnus thynnus",
+  "group": "fish",
+  "regions": [
+    "atlantic-indian",
+    "europe",
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -35,
+      40
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The bluefin is the largest tuna, and a powerful swimmer that can cross the Atlantic in 60 days. Some cross and come back several times in one year. To breed, they gather in the Gulf of Mexico or the Mediterranean.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 4.5 m long and 680 kg. The average is about 250 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Smaller fish, squid, eels and crustaceans.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Coastal and open sea, from the surface to 1,000 m deep.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The Atlantic, from Canada to Brazil and from Norway to the Canary Islands.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Thunnus thynnus (horse mackerel)",
+      "url": "https://animaldiversity.org/accounts/Thunnus_thynnus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/atlantic-bluefin-tuna/photo.jpg",
+    "alt": "A group of Atlantic bluefin tuna underwater",
+    "author": "Danilo Cedrone (United Nations Food and Agriculture Organization)",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Group_of_tuna.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/atlantic-bluefin-tuna/silhouette.svg",
+    "alt": "An Atlantic bluefin tuna from the side",
+    "author": "Russell Engelman",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/2f5a51b3-fc80-4fe4-be36-549cb36c97a7"
+  },
+  "sensitive": false,
+  "stories": []
+}

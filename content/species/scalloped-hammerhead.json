@@ -1,0 +1,79 @@
+{
+  "slug": "scalloped-hammerhead",
+  "commonName": "Scalloped hammerhead",
+  "scientificName": "Sphyrna lewini",
+  "gbifKey": 2418789,
+  "obisName": "Sphyrna lewini",
+  "group": "fish",
+  "regions": [
+    "pacific",
+    "atlantic-indian",
+    "central-south-america",
+    "asia",
+    "africa"
+  ],
+  "home": {
+    "center": [
+      -100,
+      10
+    ],
+    "zoom": 1.5
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The scalloped hammerhead is named for the notch in the middle of its wide head. By day, females gather in schools around reefs and underwater mountains. The sharks are also thought to make longer journeys with the seasons.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 4.3 m long and 152 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Fish, squid, octopus, lobsters, crabs, and smaller sharks and rays.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open sea and the edges of islands and continents. It often enters bays.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Warm seas around the world.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Sphyrna lewini (scalloped hammerhead shark)",
+      "url": "https://animaldiversity.org/accounts/Sphyrna_lewini/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/scalloped-hammerhead/photo.jpg",
+    "alt": "A scalloped hammerhead seen from below",
+    "author": "Kris-Mikael Krister",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_shark_(Sphyrna_lewini)_Costa_Rica_(cropped).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/scalloped-hammerhead/silhouette.svg",
+    "alt": "A scalloped hammerhead from above",
+    "author": "Guillaume Dera",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/5d6f65dd-4c32-47c1-ba2e-5ae5c62958dd"
+  },
+  "sensitive": false,
+  "stories": []
+}

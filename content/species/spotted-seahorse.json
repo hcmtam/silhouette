@@ -1,0 +1,79 @@
+{
+  "slug": "spotted-seahorse",
+  "commonName": "Spotted seahorse",
+  "scientificName": "Hippocampus kuda",
+  "gbifKey": 5201037,
+  "obisName": "Hippocampus kuda",
+  "group": "fish",
+  "regions": [
+    "asia",
+    "australia-nz",
+    "pacific",
+    "atlantic-indian"
+  ],
+  "home": {
+    "center": [
+      125,
+      0
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The spotted seahorse is a poor swimmer, so it holds on to plants with its tail and stays in a small area. It waits for food to drift close, then sucks it in through its snout. Pairs stay close to each other.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "7 to 17 cm long.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Small drifting animals, small crustaceans and baby fish.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Seagrass, mangroves, estuaries and calm bays, usually less than 8 m deep.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The Indian Ocean and the western and central Pacific.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Hippocampus kuda (Common seahorse)",
+      "url": "https://animaldiversity.org/accounts/Hippocampus_kuda/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/spotted-seahorse/photo.jpg",
+    "alt": "A spotted seahorse on the sandy sea floor",
+    "author": "Nhobgood Nick Hobgood",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hippocampus_kuda_(Yellow_estuary_seahorse).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/spotted-seahorse/silhouette.svg",
+    "alt": "A seahorse from the side",
+    "author": "Matthew Speight",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/47badac3-c4be-407c-93f7-e7218f81321a",
+    "of": "the short-snouted seahorse"
+  },
+  "sensitive": false,
+  "stories": []
+}

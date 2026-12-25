@@ -1,0 +1,83 @@
+{
+  "slug": "marine-iguana",
+  "commonName": "Marine iguana",
+  "scientificName": "Amblyrhynchus cristatus",
+  "gbifKey": 5224602,
+  "obisName": "Amblyrhynchus cristatus",
+  "group": "reptiles",
+  "regions": [
+    "central-south-america",
+    "pacific"
+  ],
+  "home": {
+    "center": [
+      -90.6,
+      -0.6
+    ],
+    "zoom": 6.2
+  },
+  "movement": {
+    "kind": "local",
+    "source": "wiki-iguana"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The marine iguana feeds on algae in the cold sea around the Galápagos. Large ones dive for it, while smaller ones graze the rocks at low tide. Afterwards they lie in the sun to warm up again.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males weigh from 1 kg to 12 kg, depending on the island.",
+      "source": "wiki-iguana"
+    },
+    "diet": {
+      "text": "Almost only marine algae.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Rocky volcanic shores, with sandy ground for laying eggs.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Only the Galápagos Islands.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "wiki-iguana",
+      "publisher": "Wikipedia",
+      "title": "Marine iguana",
+      "url": "https://en.wikipedia.org/wiki/Marine_iguana",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Amblyrhynchus cristatus (Marine Iguana)",
+      "url": "https://animaldiversity.org/accounts/Amblyrhynchus_cristatus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/marine-iguana/photo.jpg",
+    "alt": "A marine iguana on a rock beside the sea",
+    "author": "RAF-YYC from Calgary, Canada",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amblyrhynchus_cristatus_(3838137696).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/marine-iguana/silhouette.svg",
+    "alt": "A marine iguana from the side",
+    "author": "Matthew Speight",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/0da59be7-20cc-4bbe-ae22-41f169350adb"
+  },
+  "sensitive": false,
+  "stories": []
+}

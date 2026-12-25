@@ -1,0 +1,78 @@
+{
+  "slug": "basking-shark",
+  "commonName": "Basking shark",
+  "scientificName": "Cetorhinus maximus",
+  "gbifKey": 2420726,
+  "obisName": "Cetorhinus maximus",
+  "group": "fish",
+  "regions": [
+    "atlantic-indian",
+    "europe",
+    "north-america",
+    "pacific"
+  ],
+  "home": {
+    "center": [
+      -10,
+      50
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The basking shark is the second largest shark, but it eats only tiny plankton. It swims with its mouth open and filters the food out through its huge gills. It spends summer in shallow coastal seas and moves offshore or south in winter.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Usually 7 to 8 m long and about 3,900 kg. The largest reach 11 m.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Tiny drifting animals, filtered from the water.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Cool seas, often near the surface.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Cool and mild parts of the Atlantic and Pacific.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Cetorhinus maximus (basking shark)",
+      "url": "https://animaldiversity.org/accounts/Cetorhinus_maximus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/basking-shark/photo.jpg",
+    "alt": "A basking shark swimming with its mouth wide open",
+    "author": "Greg Skomal / NOAA Fisheries Service",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cetorhinus_maximus_by_greg_skomal.JPG"
+  },
+  "silhouette": {
+    "src": "/animals/basking-shark/silhouette.svg",
+    "alt": "A basking shark from the side",
+    "author": "Stephen O'Connor",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/dcfc87c8-1fb6-4b1c-b068-c58620d3eeaf"
+  },
+  "sensitive": false,
+  "stories": []
+}

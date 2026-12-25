@@ -1,0 +1,82 @@
+{
+  "slug": "king-cobra",
+  "commonName": "King cobra",
+  "scientificName": "Ophiophagus hannah",
+  "gbifKey": 2469850,
+  "obisName": null,
+  "group": "reptiles",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      98,
+      16
+    ],
+    "zoom": 2.9
+  },
+  "movement": {
+    "kind": "local",
+    "source": "cobra-tracks"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The king cobra hunts mainly other snakes. When it feels threatened it lifts the front of its body off the ground. It would rather escape than fight, but a mother guarding her nest may attack without warning.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Usually 3 to 3.7 m long, and up to 5.5 m.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly other snakes, such as rat snakes and pythons.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Forest near streams, bamboo, farmland and mangrove swamps.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Northern India to southern China, and south to Indonesia and the Philippines.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "cobra-tracks",
+      "publisher": "Movement Ecology",
+      "title": "No room to roam: King Cobras reduce movement in agriculture",
+      "url": "https://doi.org/10.1186/s40462-020-00219-5",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Ophiophagus hannah (Hamadryad, King Cobra)",
+      "url": "https://animaldiversity.org/accounts/Ophiophagus_hannah/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/king-cobra/photo.jpg",
+    "alt": "A king cobra with its head raised",
+    "author": "Michael Allen Smith from Seattle, USA",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/king-cobra/silhouette.svg",
+    "alt": "A king cobra with its head raised",
+    "author": "V. Deepak",
+    "licence": "CC BY 3.0",
+    "page": "https://www.phylopic.org/images/7d7ef734-8a79-4dcf-ad8e-f2cbcd1bf43e"
+  },
+  "sensitive": false,
+  "stories": []
+}

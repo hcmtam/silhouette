@@ -1,0 +1,85 @@
+{
+  "slug": "atlantic-salmon",
+  "commonName": "Atlantic salmon",
+  "scientificName": "Salmo salar",
+  "gbifKey": 7595433,
+  "obisName": "Salmo salar",
+  "group": "fish",
+  "regions": [
+    "europe",
+    "north-america",
+    "atlantic-indian",
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -25,
+      57
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Atlantic salmon spend their first two or three years in a river, then swim out to sea to grow. They later return to the river where they hatched, guided by its smell. They stop eating once they are back in fresh water.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to about 76 cm long, and usually 3.6 to 5.4 kg.",
+      "source": "noaa-salmon"
+    },
+    "diet": {
+      "text": "Insect larvae in rivers. At sea, drifting animals and fish such as herring and capelin.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Cool rivers with gravel beds, and the ocean.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The North Atlantic and its rivers, from the Arctic Circle to Portugal, and from Quebec to Connecticut.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Salmo salar (Atlantic salmon)",
+      "url": "https://animaldiversity.org/accounts/Salmo_salar/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "noaa-salmon",
+      "publisher": "NOAA Fisheries",
+      "title": "Atlantic Salmon (Protected)",
+      "url": "https://www.fisheries.noaa.gov/species/atlantic-salmon-protected",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/atlantic-salmon/photo.jpg",
+    "alt": "An Atlantic salmon underwater",
+    "author": "Hartley, William W.",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlantischer_Lachs.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/atlantic-salmon/silhouette.svg",
+    "alt": "An Atlantic salmon from the side",
+    "author": "Domino Joyce",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/f6c6590d-8aa1-4d08-a25f-e6c90727c071"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "loggerhead-turtle",
+  "commonName": "Loggerhead turtle",
+  "scientificName": "Caretta caretta",
+  "gbifKey": 8894817,
+  "obisName": "Caretta caretta",
+  "group": "reptiles",
+  "regions": [
+    "atlantic-indian",
+    "pacific",
+    "north-america",
+    "europe",
+    "australia-nz",
+    "africa"
+  ],
+  "home": {
+    "center": [
+      -60,
+      32
+    ],
+    "zoom": 1.7
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The loggerhead has a huge head and strong jaws for crushing shelled prey. Young turtles drift among floating seaweed in warm currents. Nesting mothers seem to cry, but they are only getting rid of extra salt.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Usually 85 to 100 cm long, and about 135 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly animals with hard shells, such as horseshoe crabs, plus some algae and plants.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open ocean when young, then coasts, reefs, lagoons and river mouths.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Mild and tropical oceans, and the Mediterranean.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Caretta caretta (Loggerhead)",
+      "url": "https://animaldiversity.org/accounts/Caretta_caretta/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/loggerhead-turtle/photo.jpg",
+    "alt": "A loggerhead turtle swimming",
+    "author": "ukanda",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/loggerhead-turtle/silhouette.svg",
+    "alt": "A loggerhead turtle swimming",
+    "author": "Caleb M. Gordon",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/d3c269f4-05cf-4c22-9a71-8d6912fe50ec"
+  },
+  "sensitive": false,
+  "stories": []
+}

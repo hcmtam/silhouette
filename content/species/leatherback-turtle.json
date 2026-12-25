@@ -1,0 +1,79 @@
+{
+  "slug": "leatherback-turtle",
+  "commonName": "Leatherback turtle",
+  "scientificName": "Dermochelys coriacea",
+  "gbifKey": 9789983,
+  "obisName": "Dermochelys coriacea",
+  "group": "reptiles",
+  "regions": [
+    "atlantic-indian",
+    "pacific",
+    "central-south-america",
+    "africa",
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -55,
+      25
+    ],
+    "zoom": 1.6
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The leatherback is the largest living turtle and swims further north than any other. In place of a hard shell it has dark skin with ridges, over small bones. It crosses oceans between its nesting beaches and its feeding grounds.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Usually 1.45 to 1.6 m long, and 250 to 900 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly jellyfish.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open ocean, and sometimes coasts. It can dive below 1,200 m.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Tropical and mild oceans, to the edge of colder seas.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Dermochelys coriacea (Leatherback Sea Turtle)",
+      "url": "https://animaldiversity.org/accounts/Dermochelys_coriacea/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/leatherback-turtle/photo.jpg",
+    "alt": "A leatherback turtle on a beach",
+    "author": "U.S. Fish and Wildlife Service Southeast Region",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Leatherback_sea_turtle_Tinglar,_USVI_(5839996547).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/leatherback-turtle/silhouette.svg",
+    "alt": "A leatherback turtle swimming",
+    "author": "James R. Spotila and Ray Chatterji",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/1c65c811-4caa-4be3-9936-7a16e6905131"
+  },
+  "sensitive": false,
+  "stories": []
+}
