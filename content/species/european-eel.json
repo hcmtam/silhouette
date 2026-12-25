@@ -1,0 +1,77 @@
+{
+  "slug": "european-eel",
+  "commonName": "European eel",
+  "scientificName": "Anguilla anguilla",
+  "gbifKey": 5212973,
+  "obisName": "Anguilla anguilla",
+  "group": "fish",
+  "regions": [
+    "europe",
+    "africa",
+    "atlantic-indian"
+  ],
+  "home": {
+    "center": [
+      2,
+      48
+    ],
+    "zoom": 2.5
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw-eel"
+  },
+  "status": {
+    "category": "CR",
+    "checked": "2026-12-24"
+  },
+  "summary": {
+    "text": "The European eel hatches in the Sargasso Sea and drifts to Europe on ocean currents, which can take up to a year. It grows up in rivers and along coasts. Years later it swims back to the Sargasso Sea to breed, and then dies.",
+    "sources": [
+      "adw-eel"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 1.33 m long and 6.6 kg.",
+      "source": "adw-eel"
+    },
+    "diet": {
+      "text": "It changes with age. Young glass eels eat insect larvae, dead fish and small crustaceans.",
+      "source": "adw-eel"
+    },
+    "habitat": {
+      "text": "Fresh, brackish and salt water, usually near the bottom.",
+      "source": "adw-eel"
+    },
+    "range": {
+      "text": "Atlantic coasts from Iceland to Mauritania, plus the Mediterranean, Baltic and North Seas.",
+      "source": "adw-eel"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw-eel",
+      "publisher": "Animal Diversity Web",
+      "title": "Anguilla anguilla (European eel)",
+      "url": "https://animaldiversity.org/accounts/Anguilla_anguilla/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/european-eel/photo.jpg",
+    "alt": "A European eel on a river bed in Corsica",
+    "author": "jujurenoult",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_Corse.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/european-eel/silhouette.svg",
+    "alt": "An eel curving through water",
+    "author": "Ingo Braasch",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/9ce911e2-a8fa-47a2-afe9-ca18d71be30f"
+  },
+  "sensitive": false,
+  "stories": []
+}

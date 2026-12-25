@@ -1,0 +1,91 @@
+{
+  "slug": "orca",
+  "commonName": "Orca",
+  "scientificName": "Orcinus orca",
+  "gbifKey": 2440483,
+  "obisName": "Orcinus orca",
+  "group": "marine-mammals",
+  "regions": [
+    "arctic",
+    "north-america",
+    "pacific",
+    "atlantic-indian",
+    "antarctica"
+  ],
+  "home": {
+    "center": [
+      -128,
+      50
+    ],
+    "zoom": 2.4
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw-orca"
+  },
+  "status": {
+    "category": "DD",
+    "checked": "2026-12-24"
+  },
+  "summary": {
+    "text": "The orca, or killer whale, is the largest member of the dolphin family and lives in every ocean. Most orcas live in close family groups called pods. Each population has its own hunting habits, which the young learn from the group.",
+    "sources": [
+      "noaa"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 9.8 m long and about 10 tonnes.",
+      "source": "noaa"
+    },
+    "diet": {
+      "text": "It depends on the population: some eat only fish, mainly salmon, while others hunt marine mammals and squid.",
+      "source": "noaa"
+    },
+    "habitat": {
+      "text": "Open sea and coastal waters, most often where it is cold.",
+      "source": "noaa"
+    },
+    "range": {
+      "text": "Every ocean, from the tropics to Antarctica.",
+      "source": "noaa"
+    }
+  },
+  "sources": [
+    {
+      "id": "noaa",
+      "publisher": "NOAA Fisheries",
+      "title": "Killer Whale",
+      "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw-orca",
+      "publisher": "Animal Diversity Web",
+      "title": "Orcinus orca",
+      "url": "https://animaldiversity.org/accounts/Orcinus_orca/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/orca/photo.jpg",
+    "alt": "Two orcas leaping out of the sea",
+    "author": "Robert Pittman",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/orca/silhouette.svg",
+    "alt": "An orca from the side",
+    "author": "Chris huh",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://www.phylopic.org/images/880129b5-b78b-40a9-88ad-55f7d1dc823f"
+  },
+  "sensitive": false,
+  "stories": [
+    {
+      "label": "Follow orcas in Fin",
+      "url": "https://hcmtam.github.io/fin/"
+    }
+  ]
+}

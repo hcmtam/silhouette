@@ -1,0 +1,75 @@
+{
+  "slug": "axolotl",
+  "commonName": "Axolotl",
+  "scientificName": "Ambystoma mexicanum",
+  "gbifKey": 2431950,
+  "obisName": null,
+  "group": "insects-and-amphibians",
+  "regions": [
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -99.1,
+      19.28
+    ],
+    "zoom": 5.4
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw-axolotl"
+  },
+  "status": {
+    "category": "CR",
+    "checked": "2026-12-24"
+  },
+  "summary": {
+    "text": "The axolotl is a salamander that never fully grows up: it keeps its feathery gills and stays in the water all its life. It comes from just two lakes near Mexico City. One is gone, and the other is now a scattering of canals and swamps.",
+    "sources": [
+      "adw-axolotl"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 23 cm long, and 60 to 110 g.",
+      "source": "adw-axolotl"
+    },
+    "diet": {
+      "text": "Anything it can catch, including snails, fish and insects.",
+      "source": "adw-axolotl"
+    },
+    "habitat": {
+      "text": "Fresh water at about 2,290 m above sea level.",
+      "source": "adw-axolotl"
+    },
+    "range": {
+      "text": "Xochimilco, near Mexico City.",
+      "source": "adw-axolotl"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw-axolotl",
+      "publisher": "Animal Diversity Web",
+      "title": "Ambystoma mexicanum (axolotl)",
+      "url": "https://animaldiversity.org/accounts/Ambystoma_mexicanum/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/axolotl/photo.jpg",
+    "alt": "A dark axolotl in an aquarium, showing its gills",
+    "author": "LoKiLeCh",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/axolotl/silhouette.svg",
+    "alt": "An axolotl from above",
+    "author": "Jake Warner",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/575eaa51-6c9b-4d36-9881-b8463c68ebbc"
+  },
+  "sensitive": true,
+  "stories": []
+}

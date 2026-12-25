@@ -1,0 +1,80 @@
+{
+  "slug": "galapagos-tortoise",
+  "commonName": "Galápagos tortoise",
+  "scientificName": "Chelonoidis porteri",
+  "gbifKey": 8305340,
+  "obisName": null,
+  "group": "reptiles",
+  "regions": [
+    "central-south-america",
+    "pacific"
+  ],
+  "home": {
+    "center": [
+      -90.38,
+      -0.66
+    ],
+    "zoom": 7.6
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "darwin"
+  },
+  "status": {
+    "category": "CR",
+    "checked": "2026-12-24"
+  },
+  "summary": {
+    "text": "This giant tortoise lives only on Santa Cruz, one of the Galápagos Islands. In the dry season many climb into the green highlands to feed. Researchers have followed these journeys by GPS for 12 years.",
+    "sources": [
+      "darwin"
+    ]
+  },
+  "facts": {
+    "diet": {
+      "text": "Many plants: one study counted 64 kinds, almost half of them brought in by people.",
+      "source": "natgeo"
+    },
+    "habitat": {
+      "text": "Dry lowlands, and lush highlands in the dry season.",
+      "source": "darwin"
+    },
+    "range": {
+      "text": "Santa Cruz Island, Galápagos.",
+      "source": "darwin"
+    }
+  },
+  "sources": [
+    {
+      "id": "darwin",
+      "publisher": "Charles Darwin Foundation",
+      "title": "New studies on the conservation of Santa Cruz tortoises",
+      "url": "https://www.darwinfoundation.org/en/news/newsroom/new-studies-on-the-conservation-of-santa-cruz-tortoises/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "natgeo",
+      "publisher": "National Geographic",
+      "title": "Galápagos tortoises and invasive plants",
+      "url": "https://www.nationalgeographic.com/animals/article/150505-galapagos-tortoises-invasive-species-animals-science",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/galapagos-tortoise/photo.jpg",
+    "alt": "A giant tortoise resting on green grass",
+    "author": "Pandanus at German Wikipedia",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Galapagos_Geochelone_nigra_porteri.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/galapagos-tortoise/silhouette.svg",
+    "alt": "A giant tortoise raising its head",
+    "author": "Roberto Díaz Sibaja",
+    "licence": "CC BY 3.0",
+    "page": "https://www.phylopic.org/images/07842f70-820e-43ec-91d9-f9d09d0df987",
+    "of": "Pinta tortoise (Chelonoidis abingdonii)"
+  },
+  "sensitive": true,
+  "stories": []
+}

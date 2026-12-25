@@ -1,0 +1,75 @@
+{
+  "slug": "chinese-giant-salamander",
+  "commonName": "Chinese giant salamander",
+  "scientificName": "Andrias davidianus",
+  "gbifKey": 2432037,
+  "obisName": null,
+  "group": "insects-and-amphibians",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      108,
+      31
+    ],
+    "zoom": 3.6
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw-salamander"
+  },
+  "status": {
+    "category": "CR",
+    "checked": "2026-12-24"
+  },
+  "summary": {
+    "text": "This is one of the largest amphibians alive. It hides in fast mountain streams and has poor eyesight, so it finds prey by sensing movement in the water. It is a top hunter in the rivers where it lives.",
+    "sources": [
+      "adw-salamander"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 1 m long and 11 kg, though some have reached 1.8 m.",
+      "source": "adw-salamander"
+    },
+    "diet": {
+      "text": "Fish, frogs, crabs, water shrews and other small animals.",
+      "source": "adw-salamander"
+    },
+    "habitat": {
+      "text": "Cool, fast mountain streams, usually 300 to 800 m high.",
+      "source": "adw-salamander"
+    },
+    "range": {
+      "text": "Rivers in China.",
+      "source": "adw-salamander"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw-salamander",
+      "publisher": "Animal Diversity Web",
+      "title": "Andrias davidianus (Chinese giant salamander)",
+      "url": "https://animaldiversity.org/accounts/Andrias_davidianus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/chinese-giant-salamander/photo.jpg",
+    "alt": "A Chinese giant salamander at Prague Zoo",
+    "author": "Petr Hamerník",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Velemlok_%C4%8D%C3%ADnsk%C3%BD_zoo_praha_1.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/chinese-giant-salamander/silhouette.svg",
+    "alt": "A giant salamander from above",
+    "author": "Chuanixn Yu",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/dd44eb4f-f4d1-4557-939e-44f35694b615"
+  },
+  "sensitive": true,
+  "stories": []
+}

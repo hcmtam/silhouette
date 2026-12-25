@@ -1,0 +1,89 @@
+{
+  "slug": "arctic-tern",
+  "commonName": "Arctic tern",
+  "scientificName": "Sterna paradisaea",
+  "gbifKey": 5229230,
+  "obisName": "Sterna paradisaea",
+  "group": "birds",
+  "regions": [
+    "arctic",
+    "north-america",
+    "europe",
+    "asia",
+    "atlantic-indian",
+    "antarctica"
+  ],
+  "home": {
+    "center": [
+      -20,
+      58
+    ],
+    "zoom": 1.7
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "audubon"
+  },
+  "status": {
+    "category": "LC",
+    "checked": "2026-12-24"
+  },
+  "summary": {
+    "text": "Some Arctic terns may migrate farther than any other bird, flying from the high Arctic to the Antarctic. They reach every ocean on the way. With a summer at each end of the world, they may see more sunlight than any other animal.",
+    "sources": [
+      "audubon",
+      "adw-tern"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "35 to 42 cm long, 85 to 125 g, with wings 76 to 85 cm across.",
+      "source": "audubon"
+    },
+    "diet": {
+      "text": "Mostly small fish and crustaceans, plus insects in summer.",
+      "source": "audubon"
+    },
+    "habitat": {
+      "text": "Open ocean, rocky coasts and islands, and tundra lakes in summer.",
+      "source": "audubon"
+    },
+    "range": {
+      "text": "Nests around the far north, then flies to Antarctic waters.",
+      "source": "adw-tern"
+    }
+  },
+  "sources": [
+    {
+      "id": "audubon",
+      "publisher": "Audubon",
+      "title": "Arctic Tern",
+      "url": "https://www.audubon.org/field-guide/bird/arctic-tern",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw-tern",
+      "publisher": "Animal Diversity Web",
+      "title": "Sterna paradisaea (Arctic tern)",
+      "url": "https://animaldiversity.org/accounts/Sterna_paradisaea/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/arctic-tern/photo.jpg",
+    "alt": "An Arctic tern standing on a post",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arctic_tern_%28Sterna_paradisaea%29_Flatey_3.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/arctic-tern/silhouette.svg",
+    "alt": "A tern in flight",
+    "author": "terngirl",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/06ae006e-1ad5-4f3d-ab40-f6d91ea24a7f",
+    "of": "Roseate tern (Sterna dougallii)"
+  },
+  "sensitive": false,
+  "stories": []
+}

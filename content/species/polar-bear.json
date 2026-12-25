@@ -1,0 +1,90 @@
+{
+  "slug": "polar-bear",
+  "commonName": "Polar bear",
+  "scientificName": "Ursus maritimus",
+  "gbifKey": 2433451,
+  "obisName": "Ursus maritimus",
+  "group": "marine-mammals",
+  "regions": [
+    "arctic",
+    "north-america",
+    "europe",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      -60,
+      76
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw-bear"
+  },
+  "status": {
+    "category": "VU",
+    "checked": "2026-12-24"
+  },
+  "summary": {
+    "text": "The polar bear is the biggest land-based meat eater, yet it spends most of its life on or near the sea ice. It needs the ice to hunt, travel and breed, so melting ice is its greatest danger.",
+    "sources": [
+      "wwf"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males weigh 300 to 800 kg and reach 2.5 m. Females weigh 150 to 300 kg.",
+      "source": "adw-bear"
+    },
+    "diet": {
+      "text": "Mainly ringed seals, and also other seals, walruses, seabirds and dead whales.",
+      "source": "adw-bear"
+    },
+    "habitat": {
+      "text": "Pack ice and Arctic coasts.",
+      "source": "adw-bear"
+    },
+    "range": {
+      "text": "The Arctic.",
+      "source": "wwf"
+    }
+  },
+  "sources": [
+    {
+      "id": "wwf",
+      "publisher": "WWF-UK",
+      "title": "Polar bear",
+      "url": "https://www.wwf.org.uk/node/51031",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw-bear",
+      "publisher": "Animal Diversity Web",
+      "title": "Ursus maritimus (polar bear)",
+      "url": "https://animaldiversity.org/accounts/Ursus_maritimus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/polar-bear/photo.jpg",
+    "alt": "A polar bear jumping between pieces of sea ice",
+    "author": "Arturo de Frias Marques",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polar_Bear_AdF.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/polar-bear/silhouette.svg",
+    "alt": "A polar bear from the side",
+    "author": "Tracy A. Heath",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/c11b4873-aa21-4394-9f5e-6996033c379f"
+  },
+  "sensitive": false,
+  "stories": [
+    {
+      "label": "Follow polar bears in Paw",
+      "url": "https://hcmtam.github.io/paw/polar-bear/"
+    }
+  ]
+}

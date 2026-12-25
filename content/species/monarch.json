@@ -1,0 +1,94 @@
+{
+  "slug": "monarch",
+  "commonName": "Monarch butterfly",
+  "scientificName": "Danaus plexippus",
+  "gbifKey": 5133088,
+  "obisName": null,
+  "group": "insects-and-amphibians",
+  "regions": [
+    "north-america",
+    "central-south-america",
+    "australia-nz",
+    "pacific",
+    "europe"
+  ],
+  "home": {
+    "center": [
+      -98,
+      34
+    ],
+    "zoom": 2.5
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "mjv-migration"
+  },
+  "status": {
+    "category": "LC",
+    "checked": "2026-12-24"
+  },
+  "summary": {
+    "text": "Each autumn, North American monarchs fly to a few winter homes in Mexico and California. Those from the east can travel up to 4,800 km. The journey back takes several generations, so no single butterfly makes the whole trip.",
+    "sources": [
+      "mjv",
+      "mjv-migration"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Wings 8.6 to 12.4 cm across.",
+      "source": "adw-monarch"
+    },
+    "diet": {
+      "text": "Caterpillars eat milkweed, which makes them poisonous. Adults drink nectar.",
+      "source": "adw-monarch"
+    },
+    "habitat": {
+      "text": "Open country with milkweed in summer, and dense trees in winter.",
+      "source": "adw-monarch"
+    },
+    "range": {
+      "text": "North and South America, Australia, New Zealand, many Pacific islands and western Europe.",
+      "source": "adw-monarch"
+    }
+  },
+  "sources": [
+    {
+      "id": "mjv",
+      "publisher": "Monarch Joint Venture",
+      "title": "Monarch Biology",
+      "url": "https://monarchjointventure.org/monarch-biology",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "mjv-migration",
+      "publisher": "Monarch Joint Venture",
+      "title": "Migration",
+      "url": "https://monarchjointventure.org/monarch-biology/monarch-migration",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw-monarch",
+      "publisher": "Animal Diversity Web",
+      "title": "Danaus plexippus (monarch butterfly)",
+      "url": "https://animaldiversity.org/accounts/Danaus_plexippus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/monarch/photo.jpg",
+    "alt": "A male monarch butterfly on a flower",
+    "author": "Paul Harrison",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_Danaus_plexippus_Male_3941.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/monarch/silhouette.svg",
+    "alt": "A monarch butterfly with its wings closed",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/e6705593-91ba-4b6e-9dfd-515005e35fc6"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "emperor-penguin",
+  "commonName": "Emperor penguin",
+  "scientificName": "Aptenodytes forsteri",
+  "gbifKey": 2481661,
+  "obisName": "Aptenodytes forsteri",
+  "group": "birds",
+  "regions": [
+    "antarctica"
+  ],
+  "home": {
+    "center": [
+      40,
+      -72
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw-penguin"
+  },
+  "status": {
+    "category": "EN",
+    "checked": "2026-12-24",
+    "source": "iucn",
+    "gbif": "NT"
+  },
+  "summary": {
+    "text": "The emperor is the largest penguin, and it breeds in some of the worst weather on Earth. Emperors crowd together to keep warm through blizzards. They are also remarkable divers: the deepest dive recorded reached 565 m.",
+    "sources": [
+      "aad",
+      "aad-all"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 40 kg at the start of the breeding season.",
+      "source": "aad"
+    },
+    "diet": {
+      "text": "Fish, especially Antarctic silverfish, plus krill and squid.",
+      "source": "aad"
+    },
+    "habitat": {
+      "text": "Sea ice held between islands or grounded icebergs, and the sea around it.",
+      "source": "aad"
+    },
+    "range": {
+      "text": "Colonies all around Antarctica.",
+      "source": "aad"
+    }
+  },
+  "sources": [
+    {
+      "id": "aad",
+      "publisher": "Australian Antarctic Program",
+      "title": "Emperor penguin",
+      "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "aad-all",
+      "publisher": "Australian Antarctic Program",
+      "title": "Penguins",
+      "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw-penguin",
+      "publisher": "Animal Diversity Web",
+      "title": "Aptenodytes forsteri",
+      "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "iucn",
+      "publisher": "IUCN",
+      "title": "Emperor penguin now Endangered",
+      "url": "https://iucn.org/press-release/202604/emperor-penguin-and-antarctic-fur-seal-now-endangered-due-climate-change-iucn",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/emperor-penguin/photo.jpg",
+    "alt": "Two adult emperor penguins with a chick between them",
+    "author": "Ian Duffy",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/emperor-penguin/silhouette.svg",
+    "alt": "An emperor penguin standing",
+    "author": "Edwin Price",
+    "licence": "CC BY 4.0",
+    "page": "https://www.phylopic.org/images/9e11df09-bd24-463a-9020-bdce4111537f"
+  },
+  "sensitive": false,
+  "stories": []
+}
