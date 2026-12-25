@@ -32,15 +32,15 @@
   "facts": {
     "size": {
       "text": "Females are 4.5 to 6.3 cm long and males 3.5 to 4.8 cm.",
-      "source": "wiki-frog"
+      "source": "zoo-frog"
     },
     "diet": {
-      "text": "The tadpoles eat algae.",
-      "source": "wiki-frog"
+      "text": "Mostly insects and other small invertebrates.",
+      "source": "zoo-frog"
     },
     "habitat": {
-      "text": "Streams on the slopes of mountain cloud forest.",
-      "source": "wiki-frog"
+      "text": "Streams on the slopes of rainforest and cloud forest, 335 to 1,315 m up.",
+      "source": "zoo-frog"
     },
     "range": {
       "text": "Only west-central Panama, where it may no longer live in the wild.",
@@ -53,6 +53,13 @@
       "publisher": "Wikipedia",
       "title": "Panamanian golden frog",
       "url": "https://en.wikipedia.org/wiki/Atelopus_zeteki",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "zoo-frog",
+      "publisher": "Smithsonian’s National Zoo",
+      "title": "Panamanian golden frog",
+      "url": "https://nationalzoo.si.edu/animals/panamanian-golden-frog",
       "accessed": "2026-12-24"
     }
   ],

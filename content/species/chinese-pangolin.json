@@ -17,7 +17,7 @@
   },
   "movement": {
     "kind": "local",
-    "source": "pangolin-gps"
+    "source": "pangolin-home"
   },
   "status": {
     "category": "CR",
@@ -49,17 +49,17 @@
   },
   "sources": [
     {
-      "id": "pangolin-gps",
-      "publisher": "Research Square (preprint)",
-      "title": "Spatial ecology of the fossorial Chinese pangolin: Addressing methodological barriers to fundamental and conservation research",
-      "url": "https://doi.org/10.21203/rs.3.rs-9556585/v1",
-      "accessed": "2026-12-24"
-    },
-    {
       "id": "adw",
       "publisher": "Animal Diversity Web",
       "title": "Manis pentadactyla (Chinese pangolin)",
       "url": "https://animaldiversity.org/accounts/Manis_pentadactyla/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pangolin-home",
+      "publisher": "Scientific Reports",
+      "title": "Long term monitoring of the reproductive behavior of wild Chinese pangolin (Manis pentadactyla)",
+      "url": "https://doi.org/10.1038/s41598-021-97618-4",
       "accessed": "2026-12-24"
     }
   ],

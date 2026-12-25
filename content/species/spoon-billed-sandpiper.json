@@ -18,16 +18,16 @@
   },
   "movement": {
     "kind": "migrates",
-    "source": "wiki-spoon"
+    "source": "bow-spoon"
   },
   "status": {
     "category": "CR",
     "asOf": "2026-07-28"
   },
   "summary": {
-    "text": "This tiny wader has a bill shaped like a spoon. It nests on Russia’s far eastern coast, then flies 8,000 km to southern Asia. Many of the mudflats where it stops to rest and feed have been turned into land.",
+    "text": "This tiny wader has a spoon-shaped bill for sifting food from mud and shallow water. It nests in far northeastern Russia, then flies thousands of kilometres to southern Asia. Only about 440 adults may be left, and the number is still falling.",
     "sources": [
-      "wiki-spoon"
+      "bow-spoon"
     ]
   },
   "facts": {
@@ -40,12 +40,12 @@
       "source": "wiki-spoon"
     },
     "habitat": {
-      "text": "Coastal tundra for nesting, then tidal mudflats.",
-      "source": "wiki-spoon"
+      "text": "Coastal tundra for nesting, then tidal mudflats and estuaries.",
+      "source": "bow-spoon"
     },
     "range": {
-      "text": "Breeds around the Bering Sea. Winters in south and southeast Asia.",
-      "source": "wiki-spoon"
+      "text": "Breeds in northeastern Russia. Winters from Bangladesh and Myanmar to southern China and Vietnam.",
+      "source": "bow-spoon"
     }
   },
   "sources": [
@@ -54,6 +54,13 @@
       "publisher": "Wikipedia",
       "title": "Spoon-billed sandpiper",
       "url": "https://en.wikipedia.org/wiki/Spoon-billed_sandpiper",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "bow-spoon",
+      "publisher": "Birds of the World",
+      "title": "Spoon-billed Sandpiper (Calidris pygmaea)",
+      "url": "https://birdsoftheworld.org/bow/species/spbsan1/cur/introduction",
       "accessed": "2026-12-24"
     }
   ],

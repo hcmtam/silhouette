@@ -17,38 +17,38 @@
   },
   "movement": {
     "kind": "migrates",
-    "source": "wiki-spoonbill"
+    "source": "bow-spoonbill"
   },
   "status": {
     "category": "VU",
     "asOf": "2026-07-28"
   },
   "summary": {
-    "text": "The black-faced spoonbill sweeps its flat bill from side to side to feel for prey in the water. It is the rarest of the six spoonbills, but it is recovering: a 2022 count found 6,162 birds, up from 2,693 in 2012.",
+    "text": "The black-faced spoonbill swings its flat bill from side to side to catch prey in shallow water. By 1990 fewer than 300 were thought to be left. It is recovering: a count in January 2025 found 7,081.",
     "sources": [
-      "wiki-spoonbill"
+      "bow-spoonbill"
     ]
   },
   "facts": {
     "diet": {
-      "text": "Prey that it finds by touch in shallow water.",
-      "source": "wiki-spoonbill"
+      "text": "Mainly fish and shrimp, stirred up from shallow water.",
+      "source": "bow-spoonbill"
     },
     "habitat": {
-      "text": "Tidal mudflats, and small rocky islands for nesting.",
-      "source": "wiki-spoonbill"
+      "text": "Estuaries, mudflats, fishponds and wet fields. It nests on small rocky islands.",
+      "source": "bow-spoonbill"
     },
     "range": {
-      "text": "Breeds off Korea and northeastern China. Winters in Taiwan, Hong Kong, Macau, Japan and Vietnam.",
-      "source": "wiki-spoonbill"
+      "text": "Breeds mostly off western Korea. Winters from South Korea and Japan to Taiwan, Vietnam and the Philippines.",
+      "source": "bow-spoonbill"
     }
   },
   "sources": [
     {
-      "id": "wiki-spoonbill",
-      "publisher": "Wikipedia",
-      "title": "Black-faced spoonbill",
-      "url": "https://en.wikipedia.org/wiki/Black-faced_spoonbill",
+      "id": "bow-spoonbill",
+      "publisher": "Birds of the World",
+      "title": "Black-faced Spoonbill (Platalea minor)",
+      "url": "https://birdsoftheworld.org/bow/species/blfspo1/cur/introduction",
       "accessed": "2026-12-24"
     }
   ],

@@ -22,16 +22,16 @@
   },
   "movement": {
     "kind": "migrates",
-    "source": "wiki-glider"
+    "source": "glider-isotopes"
   },
   "status": {
     "category": "LC",
     "asOf": "2026-07-28"
   },
   "summary": {
-    "text": "This dragonfly makes one of the longest migrations of any insect. The full journey is about 18,000 km and takes several generations. A single dragonfly may fly more than 6,000 km of it.",
+    "text": "This dragonfly makes one of the longest migrations of any insect. The full journey may cover 14,000 to 18,000 km and takes several generations. A single dragonfly may fly more than 6,000 km of it.",
     "sources": [
-      "wiki-glider"
+      "glider-isotopes"
     ]
   },
   "facts": {
@@ -58,6 +58,13 @@
       "publisher": "Wikipedia",
       "title": "Pantala flavescens",
       "url": "https://en.wikipedia.org/wiki/Pantala_flavescens",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "glider-isotopes",
+      "publisher": "PLOS ONE",
+      "title": "Isotopic evidence that dragonflies (Pantala flavescens) migrating through the Maldives come from the northern Indian subcontinent",
+      "url": "https://doi.org/10.1371/journal.pone.0052594",
       "accessed": "2026-12-24"
     }
   ],
