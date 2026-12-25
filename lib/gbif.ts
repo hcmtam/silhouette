@@ -50,12 +50,13 @@ type Row = {
 const smaller = (url: string) =>
   url.replace(/^(https:\/\/inaturalist-open-data\.s3\.amazonaws\.com\/.*)\/original\./, '$1/medium.')
 
-/** The titles of the datasets whose records do not name them. */
+/** The titles of the datasets whose records do not name them. The records wait for these, so not for long. */
 async function datasetTitles(rows: Row[], ask: Ask): Promise<Map<string, string>> {
+  const quick = { ...ask, patience: 2000 }
   const keys = new Set(rows.flatMap((r) => (!r.datasetName && r.datasetKey) || []))
   const titles = new Map<string, string>()
   await Promise.allSettled(
-    [...keys].map(async (k) => titles.set(k, (await askJson<{ title: string }>('GBIF', `${API}/v1/dataset/${k}`, ask)).title)),
+    [...keys].map(async (k) => titles.set(k, (await askJson<{ title: string }>('GBIF', `${API}/v1/dataset/${k}`, quick)).title)),
   )
   return titles
 }

@@ -15,7 +15,7 @@ export type Sighting = {
 export type Near = { lng: number; lat: number; km: number }
 /** The part of fetch used here, so tests can stand in for it. */
 export type Fetcher = (url: string, init?: { signal?: AbortSignal }) => Promise<Response>
-export type Ask = { signal?: AbortSignal; fetcher?: Fetcher }
+export type Ask = { signal?: AbortSignal; fetcher?: Fetcher; patience?: number }
 
 export const MOST = 5
 /** How long to wait for a service before calling it down, in milliseconds. */
@@ -45,12 +45,16 @@ export function licenceLabel(v: string | null | undefined): string | null {
 /** Some records give a long code in place of a name. */
 export const observerName = (v: string | null | undefined) => (v && !/^[0-9a-f]{32,}$/i.test(v) ? v : null)
 
-export async function askJson<T>(service: string, url: string, { signal, fetcher = fetch }: Ask): Promise<T> {
+export async function askJson<T>(
+  service: string,
+  url: string,
+  { signal, fetcher = fetch, patience = PATIENCE }: Ask,
+): Promise<T> {
   const ctrl = new AbortController()
   const stop = () => ctrl.abort()
   if (signal?.aborted) stop()
   signal?.addEventListener('abort', stop)
-  const timer = setTimeout(stop, PATIENCE)
+  const timer = setTimeout(stop, patience)
   try {
     const res = await fetcher(url, { signal: ctrl.signal })
     if (!res.ok) throw new Error(`${service} answered ${res.status}`)

@@ -26,6 +26,7 @@ export function Atlas({ list, children }: { list: ListItem[]; children: ReactNod
   const [listOpen, setListOpen] = useState(false)
   const [tallAt, setTallAt] = useState<string | null>(null) // the page whose card is pulled up, on a phone
   const mapRef = useRef<HTMLDivElement>(null)
+  const dockRef = useRef<HTMLDivElement>(null)
 
   // the page is built without a link's filter, so read it once here, then keep the link up to date
   useEffect(() => {
@@ -78,14 +79,20 @@ export function Atlas({ list, children }: { list: ListItem[]; children: ReactNod
           {children}
         </main>
         {species && (
-          <div className="dock">
+          <div className="dock" ref={dockRef}>
             <MapMessage
               species={species}
               filter={filter}
               states={states}
-              onRetry={() => setRetry(retry + 1)}
+              onRetry={() => {
+                focusControls()
+                setRetry(retry + 1)
+              }}
               empty={empty}
-              onAllYears={() => setFilter({ ...filter, years: [FIRST_YEAR, LAST_YEAR] })}
+              onAllYears={() => {
+                focusControls()
+                setFilter({ ...filter, years: [FIRST_YEAR, LAST_YEAR] })
+              }}
             />
             <MapControls filter={filter} hasObis={!!species.obisName} onChange={setFilter} />
           </div>
@@ -98,6 +105,11 @@ export function Atlas({ list, children }: { list: ListItem[]; children: ReactNod
   function toggleList() {
     setListOpen(!listOpen)
     setPicked(null) // on a phone it would cover the list
+  }
+
+  /** The message's button is about to go, so its focus moves to the map filters below it. */
+  function focusControls() {
+    dockRef.current?.querySelector('select')?.focus()
   }
 
   function close() {

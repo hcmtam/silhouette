@@ -54,6 +54,7 @@ it('says when it cannot load, and offers another try', () => {
   render(<SightingCard state="failed" items={[]} onClose={vi.fn()} onRetry={onRetry} />)
   fireEvent.click(screen.getByRole('button', { name: 'Try again' }))
   expect(onRetry).toHaveBeenCalled()
+  expect(screen.getByRole('heading', { name: 'Records here' })).toHaveFocus()
   expect(screen.getByText("These records can't load right now.")).toBeVisible()
 })
 it('takes the focus when it opens, and says how many records it lists', () => {

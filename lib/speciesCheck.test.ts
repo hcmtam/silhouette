@@ -29,4 +29,8 @@ describe('newerRedList', () => {
     expect(newerRedList([tiger], '2026-07-28T00:00:00.000+00:00')).toEqual([])
     expect(newerRedList([tiger], '2026-12-03T00:00:00.000+00:00')[0]).toContain('2026-12-03')
   })
+  it('does not count an animal whose status has its own source', () => {
+    const own = { ...tiger, status: { ...tiger.status, asOf: '2026-12-03', source: 'one' } }
+    expect(newerRedList([tiger, own], '2026-12-01T00:00:00.000+00:00')).toHaveLength(1)
+  })
 })

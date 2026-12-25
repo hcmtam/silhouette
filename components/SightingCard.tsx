@@ -44,6 +44,10 @@ export function SightingCard({ state, items, onClose, onRetry }: Found & { onClo
     if (open) title.current?.focus({ preventScroll: true })
   }, [open])
   if (state === 'idle') return null
+  const again = () => {
+    title.current?.focus({ preventScroll: true }) // the button is about to go
+    onRetry()
+  }
   return (
     <section className="sighting" role="dialog" aria-label="Records here">
       <header>
@@ -58,7 +62,7 @@ export function SightingCard({ state, items, onClose, onRetry }: Found & { onClo
         {state === 'loading' && <p>Looking…</p>}
         {state === 'failed' && <p>These records can&apos;t load right now.</p>}
         {state === 'failed' && (
-          <button type="button" onClick={onRetry}>
+          <button type="button" onClick={again}>
             Try again
           </button>
         )}

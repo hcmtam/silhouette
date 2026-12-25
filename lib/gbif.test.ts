@@ -120,6 +120,19 @@ describe('gbifNear', () => {
     expect(works).toHaveBeenCalledTimes(2)
     expect((await gbifNear(1, july, near, { fetcher: serve(500) })).map((s) => s.dataset)).toEqual([null, null])
   })
+  it('shows the records without a dataset name that takes too long', async () => {
+    vi.useFakeTimers()
+    const fetcher = vi.fn((u: string, init?: { signal?: AbortSignal }) =>
+      u.includes('/v1/dataset/')
+        ? new Promise<Response>((_, no) => init?.signal?.addEventListener('abort', () => no(new Error('stopped'))))
+        : Promise.resolve(new Response('{"results":[{"key":1,"datasetKey":"k"}]}')),
+    )
+    const got = vi.fn()
+    void gbifNear(1, july, near, { fetcher }).then(got)
+    await vi.advanceTimersByTimeAsync(2500)
+    vi.useRealTimers()
+    expect(got).toHaveBeenCalledWith([expect.objectContaining({ id: 'gbif-1', dataset: null })])
+  })
   it('rejects when GBIF fails', () => expect(gbifNear(1, july, near, { fetcher: answer({}, 500) })).rejects.toThrow('500'))
 })
 
