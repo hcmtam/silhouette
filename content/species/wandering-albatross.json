@@ -1,0 +1,79 @@
+{
+  "slug": "wandering-albatross",
+  "commonName": "Wandering albatross",
+  "scientificName": "Diomedea exulans",
+  "gbifKey": 5229302,
+  "obisName": "Diomedea exulans",
+  "group": "birds",
+  "regions": [
+    "antarctica",
+    "atlantic-indian",
+    "pacific",
+    "australia-nz",
+    "africa"
+  ],
+  "home": {
+    "center": [
+      60,
+      -45
+    ],
+    "zoom": 1.5
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The wandering albatross has wings that stretch over 3 m from tip to tip. It may travel thousands of kilometres from its breeding island to find food. Pairs stay together for life and breed every second year.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.1 to 1.35 m long, with a wingspan of 2.5 to 3.5 m. It weighs about 8 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly fish and squid, and sometimes crustaceans.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open ocean. It nests on islands with grass and moss.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The southern oceans. It breeds on islands such as South Georgia, Crozet and Kerguelen.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Diomedea exulans (wandering albatross)",
+      "url": "https://animaldiversity.org/accounts/Diomedea_exulans/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/wandering-albatross/photo.jpg",
+    "alt": "A wandering albatross floating on the sea",
+    "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/wandering-albatross/silhouette.svg",
+    "alt": "A wandering albatross in flight",
+    "author": "Alexandre Vong",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/d1e7e88d-20fb-4d4c-8a3e-b3417c392291"
+  },
+  "sensitive": false,
+  "stories": []
+}

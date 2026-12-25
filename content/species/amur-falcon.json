@@ -1,0 +1,77 @@
+{
+  "slug": "amur-falcon",
+  "commonName": "Amur falcon",
+  "scientificName": "Falco amurensis",
+  "gbifKey": 2480998,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "asia",
+    "africa"
+  ],
+  "home": {
+    "center": [
+      80,
+      10
+    ],
+    "zoom": 1.8
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "pf-amur"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This small falcon crosses the open Indian Ocean on its way from India to Africa, a flight of more than 4,000 km. No other bird of prey regularly makes a longer sea crossing. It travels in flocks that can number thousands.",
+    "sources": [
+      "pf-amur"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "28 to 30 cm long, with a wingspan of 63 to 71 cm. It weighs 97 to 188 g.",
+      "source": "pf-amur"
+    },
+    "diet": {
+      "text": "In Africa, swarms of termites, ants and locusts.",
+      "source": "pf-amur"
+    },
+    "habitat": {
+      "text": "In winter, moist grassland and open woodland.",
+      "source": "pf-amur"
+    },
+    "range": {
+      "text": "Breeds in eastern Asia and winters in southern Africa.",
+      "source": "pf-amur"
+    }
+  },
+  "sources": [
+    {
+      "id": "pf-amur",
+      "publisher": "The Peregrine Fund",
+      "title": "Amur Falcon",
+      "url": "https://peregrinefund.org/explore-raptors-species/falcons/amur-falcon",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/amur-falcon/photo.jpg",
+    "alt": "An Amur falcon perched on a rock",
+    "author": "Sumeet Moghe",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amur_Falcon_(male)_(vagrant).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/amur-falcon/silhouette.svg",
+    "alt": "A small falcon flying, from below",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/0bb80a57-d918-428f-a874-8c54f1bc403d",
+    "of": "the common kestrel"
+  },
+  "sensitive": false,
+  "stories": []
+}

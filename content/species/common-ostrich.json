@@ -1,0 +1,75 @@
+{
+  "slug": "common-ostrich",
+  "commonName": "Common ostrich",
+  "scientificName": "Struthio camelus",
+  "gbifKey": 2495150,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      22,
+      -8
+    ],
+    "zoom": 2.3
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The ostrich is a huge bird, about 2 m tall, that lives on the ground. Flocks of 5 to 50 often mix with zebras and antelope. It can live for a long time without water, but it loves water when it finds some.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 2 m tall, and 90 to 130 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly plants, especially grass seeds and flowers. Sometimes locusts or animal remains.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Dry and sandy country.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Africa south of the Sahara.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Struthio camelus (ostrich)",
+      "url": "https://animaldiversity.org/accounts/Struthio_camelus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/common-ostrich/photo.jpg",
+    "alt": "A black male ostrich with two brown females",
+    "author": "Yathin S Krishnappa",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/common-ostrich/silhouette.svg",
+    "alt": "A common ostrich walking",
+    "author": "Marie Attard",
+    "licence": "Public domain",
+    "page": "https://www.phylopic.org/images/31789d9c-30e0-4f40-8c21-6f76cd5d339b"
+  },
+  "sensitive": false,
+  "stories": []
+}

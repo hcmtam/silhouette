@@ -1,0 +1,82 @@
+{
+  "slug": "california-condor",
+  "commonName": "California condor",
+  "scientificName": "Gymnogyps californianus",
+  "gbifKey": 2481920,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -116,
+      36
+    ],
+    "zoom": 4.2
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "In 1982 only 22 California condors were left. They now number over 500, and more than half fly free. They travel far to find dead animals to eat, then return to the same place to rest, and lead poisoning is their main threat.",
+    "sources": [
+      "pf-condor"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.2 to 1.4 m long, with a wingspan of up to 3 m. It weighs 9 to 11 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Large dead animals such as deer, cattle and sheep, and sometimes rabbits.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Dry, open country with rocky cliffs for nesting.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Parts of California, Arizona, Utah and Baja California in Mexico, where it has been released back into the wild.",
+      "source": "pf-condor"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Gymnogyps californianus (California condor)",
+      "url": "https://animaldiversity.org/accounts/Gymnogyps_californianus/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pf-condor",
+      "publisher": "The Peregrine Fund",
+      "title": "California Condor",
+      "url": "https://peregrinefund.org/explore-raptors-species/vultures/california-condor",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/california-condor/photo.jpg",
+    "alt": "A California condor soaring",
+    "author": "Don Graham from Redlands, CA, USA - God bless it!",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:California-condor-gymnogyps-californianus-078_(21196759264).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/california-condor/silhouette.svg",
+    "alt": "A California condor flying, from below",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/4d8c62f3-f57e-45e7-85e2-8cb9265e62d8"
+  },
+  "sensitive": true,
+  "stories": []
+}

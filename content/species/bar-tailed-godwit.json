@@ -1,0 +1,80 @@
+{
+  "slug": "bar-tailed-godwit",
+  "commonName": "Bar-tailed godwit",
+  "scientificName": "Limosa lapponica",
+  "gbifKey": 2481681,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "australia-nz",
+    "pacific",
+    "arctic",
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "home": {
+    "center": [
+      170,
+      15
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "wiki-godwit"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The bar-tailed godwit makes the longest known non-stop flight of any bird. One flew at least 13,560 km in 11 days without landing. Before the journey, it stores a great deal of fat and its gut shrinks to save weight.",
+    "sources": [
+      "wiki-godwit"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "In the smallest group, up to 360 g for males and 450 g for females.",
+      "source": "wiki-godwit"
+    },
+    "diet": {
+      "text": "Mainly bristle worms, plus small shellfish and crustaceans.",
+      "source": "wiki-godwit"
+    },
+    "habitat": {
+      "text": "Arctic coasts and tundra for breeding, then mild and tropical coasts.",
+      "source": "wiki-godwit"
+    },
+    "range": {
+      "text": "Breeds from Scandinavia to Alaska. Winters in Europe, Africa, southern Asia, Australia and New Zealand.",
+      "source": "wiki-godwit"
+    }
+  },
+  "sources": [
+    {
+      "id": "wiki-godwit",
+      "publisher": "Wikipedia",
+      "title": "Bar-tailed godwit",
+      "url": "https://en.wikipedia.org/wiki/Bar-tailed_godwit",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/bar-tailed-godwit/photo.jpg",
+    "alt": "A bar-tailed godwit on the tundra",
+    "author": "Andreas Trepte",
+    "licence": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Bar-tailed_Godwit.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/bar-tailed-godwit/silhouette.svg",
+    "alt": "A bar-tailed godwit from the side",
+    "author": "Alexandre Vong",
+    "licence": "CC BY 3.0",
+    "page": "https://www.phylopic.org/images/a6a38d55-71be-43f2-b781-9a845662de20"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "ruby-throated-hummingbird",
+  "commonName": "Ruby-throated hummingbird",
+  "scientificName": "Archilochus colubris",
+  "gbifKey": 5228514,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america",
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -85,
+      33
+    ],
+    "zoom": 2.4
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This tiny bird often doubles its weight before it migrates. Then many fly without a stop across the Gulf of Mexico. Only the males have the bright red throat, and they defend their feeding areas against rivals.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "7.5 to 9 cm long, and about 3.4 to 3.8 g.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Nectar and small insects, and tree sap when nectar is short.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Forests, forest edges, orchards and gardens.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Breeds in the eastern United States and southern Canada. Winters in Mexico and Central America.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Archilochus colubris (ruby-throated hummingbird)",
+      "url": "https://animaldiversity.org/accounts/Archilochus_colubris/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/ruby-throated-hummingbird/photo.jpg",
+    "alt": "A male ruby-throated hummingbird on a wire",
+    "author": "Paul Danese",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20240707_ruby_throated_hummingbird_bafflin_sanctuary_PD204642_19.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/ruby-throated-hummingbird/silhouette.svg",
+    "alt": "A ruby-throated hummingbird hovering",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/618b6a9d-6aa6-4316-bf25-2a7a3f788e88"
+  },
+  "sensitive": false,
+  "stories": []
+}

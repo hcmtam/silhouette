@@ -1,0 +1,72 @@
+{
+  "slug": "black-faced-spoonbill",
+  "commonName": "Black-faced spoonbill",
+  "scientificName": "Platalea minor",
+  "gbifKey": 2480805,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      121,
+      30
+    ],
+    "zoom": 3.0
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "wiki-spoonbill"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The black-faced spoonbill sweeps its flat bill from side to side to feel for prey in the water. It is the rarest of the six spoonbills, but it is recovering: a 2022 count found 6,162 birds, up from 2,693 in 2012.",
+    "sources": [
+      "wiki-spoonbill"
+    ]
+  },
+  "facts": {
+    "diet": {
+      "text": "Prey that it finds by touch in shallow water.",
+      "source": "wiki-spoonbill"
+    },
+    "habitat": {
+      "text": "Tidal mudflats, and small rocky islands for nesting.",
+      "source": "wiki-spoonbill"
+    },
+    "range": {
+      "text": "Breeds off Korea and northeastern China. Winters in Taiwan, Hong Kong, Macau, Japan and Vietnam.",
+      "source": "wiki-spoonbill"
+    }
+  },
+  "sources": [
+    {
+      "id": "wiki-spoonbill",
+      "publisher": "Wikipedia",
+      "title": "Black-faced spoonbill",
+      "url": "https://en.wikipedia.org/wiki/Black-faced_spoonbill",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/black-faced-spoonbill/photo.jpg",
+    "alt": "A black-faced spoonbill wading",
+    "author": "Cp9asngf",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_faced_spoonbill_at_Niigata.JPG"
+  },
+  "silhouette": {
+    "src": "/animals/black-faced-spoonbill/silhouette.svg",
+    "alt": "A spoonbill standing",
+    "author": "Jamie Whitehouse",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/9e02fc99-4938-424e-98f8-ef8d42612fad",
+    "of": "the Eurasian spoonbill"
+  },
+  "sensitive": false,
+  "stories": []
+}

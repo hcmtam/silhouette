@@ -1,0 +1,76 @@
+{
+  "slug": "whooping-crane",
+  "commonName": "Whooping crane",
+  "scientificName": "Grus americana",
+  "gbifKey": 2474941,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -98,
+      42
+    ],
+    "zoom": 2.5
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Few groups of whooping cranes live in the wild today. The main one nests in a national park in northern Canada and flies to the coast of Texas for winter. Pairs guard large areas of marsh around their nests.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1.3 to 1.6 m long, with a wingspan of 2 to 2.3 m. It weighs 4.5 to 8.5 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Blue crabs, clams, wolfberries, acorns and other plants and animals.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Marshes and shallow lakes. On migration, also farmland and sandbars.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Western Canada in summer and the Texas coast in winter, with smaller groups elsewhere.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Grus americana (whooping crane)",
+      "url": "https://animaldiversity.org/accounts/Grus_americana/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/whooping-crane/photo.jpg",
+    "alt": "A whooping crane walking through grass",
+    "author": "Sasata",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grus_americana_Sasata.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/whooping-crane/silhouette.svg",
+    "alt": "A crane standing",
+    "author": "Kai Caspar",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/82b7a983-7e1c-4c4a-b1d6-307e00e75fa1",
+    "of": "the red-crowned crane"
+  },
+  "sensitive": true,
+  "stories": []
+}

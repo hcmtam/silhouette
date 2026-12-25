@@ -1,0 +1,75 @@
+{
+  "slug": "adelie-penguin",
+  "commonName": "Adélie penguin",
+  "scientificName": "Pygoscelis adeliae",
+  "gbifKey": 2481663,
+  "obisName": "Pygoscelis adeliae",
+  "group": "birds",
+  "regions": [
+    "antarctica"
+  ],
+  "home": {
+    "center": [
+      90,
+      -78
+    ],
+    "zoom": 1.2
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Adélie penguins spend winter on the sea ice, where food is close, and return to the coast to nest in spring. They walk with a waddle, hop with both feet, or slide over the snow on their bellies.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 70 cm long, and 3.6 to 5 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly krill, plus fish and squid.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Sea ice in winter, and ice-free coasts for nesting.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Only the Antarctic. The largest numbers are around the Ross Sea.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Pygoscelis adeliae (Adelie penguin)",
+      "url": "https://animaldiversity.org/accounts/Pygoscelis_adeliae/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/adelie-penguin/photo.jpg",
+    "alt": "An Adélie penguin standing on rocks",
+    "author": "Godot13",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hope_Bay-2016-Trinity_Peninsula%E2%80%93Ad%C3%A9lie_penguin_(Pygoscelis_adeliae)_04.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/adelie-penguin/silhouette.svg",
+    "alt": "An Adélie penguin standing",
+    "author": "Fabian",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/8bcb272d-05d9-4fa2-82ed-8c00f87d9924"
+  },
+  "sensitive": false,
+  "stories": []
+}

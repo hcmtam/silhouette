@@ -1,0 +1,80 @@
+{
+  "slug": "peregrine-falcon",
+  "commonName": "Peregrine falcon",
+  "scientificName": "Falco peregrinus",
+  "gbifKey": 2481047,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america",
+    "europe",
+    "asia",
+    "africa",
+    "central-south-america",
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      -40,
+      40
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The peregrine is one of the most widespread land animals with a backbone. It hunts other birds by diving on them from above, and does best when it starts high. Some fly far south for winter, while others never leave home.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "36 to 58 cm long, with a wingspan of 91 to 112 cm.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Almost only birds, such as pigeons, doves, ducks and shorebirds.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open land such as tundra, grassland and coasts. It nests on cliffs, and now in cities too.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Worldwide, except rainforests and the coldest, driest parts of the Arctic.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Falco peregrinus (peregrine falcon)",
+      "url": "https://animaldiversity.org/accounts/Falco_peregrinus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/peregrine-falcon/photo.jpg",
+    "alt": "A peregrine falcon perched on a branch",
+    "author": "Mykola Swarnyk",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/peregrine-falcon/silhouette.svg",
+    "alt": "A peregrine falcon in flight",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/b961c530-3960-4b4c-89d8-33b48ffaeb9b"
+  },
+  "sensitive": false,
+  "stories": []
+}

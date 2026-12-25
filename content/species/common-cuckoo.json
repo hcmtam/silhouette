@@ -1,0 +1,78 @@
+{
+  "slug": "common-cuckoo",
+  "commonName": "Common cuckoo",
+  "scientificName": "Cuculus canorus",
+  "gbifKey": 5231918,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "home": {
+    "center": [
+      25,
+      35
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The cuckoo lays its eggs in the nests of other birds, which then raise its chicks. The adults leave for Africa before the chicks do. Each young cuckoo must find its own way there, with no one to follow.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "32 to 34 cm long, with a wingspan of 55 to 60 cm.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Insects, including hairy caterpillars that most birds avoid.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Fields, marshes, farmland and forest, up to 3,800 m.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Breeds across Europe and Asia. Winters in central and southern Africa and southern Asia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Cuculus canorus (common cuckoo)",
+      "url": "https://animaldiversity.org/accounts/Cuculus_canorus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/common-cuckoo/photo.jpg",
+    "alt": "A common cuckoo perched on a post",
+    "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cuckoo_(51169010335).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/common-cuckoo/silhouette.svg",
+    "alt": "A cuckoo perched",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/ec8aefb9-d35f-4fe2-9fec-b3b38d253853",
+    "of": "the yellow-billed cuckoo"
+  },
+  "sensitive": false,
+  "stories": []
+}

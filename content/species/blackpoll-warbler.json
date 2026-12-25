@@ -1,0 +1,77 @@
+{
+  "slug": "blackpoll-warbler",
+  "commonName": "Blackpoll warbler",
+  "scientificName": "Setophaga striata",
+  "gbifKey": 6092935,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america",
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -75,
+      38
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "audubon-blackpoll"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This small songbird weighs less than 20 g. Every autumn, most fly over the open Atlantic from northeastern North America to South America. Some seem to stay in the air for more than 72 hours without a rest.",
+    "sources": [
+      "audubon-blackpoll"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "13 to 15 cm long, with a wingspan of 23 to 25 cm. It weighs 12 to 17 g.",
+      "source": "audubon-blackpoll"
+    },
+    "diet": {
+      "text": "Insects such as caterpillars, beetles and mosquitoes, plus spiders.",
+      "source": "audubon-blackpoll"
+    },
+    "habitat": {
+      "text": "Low northern spruce forest and thickets. In winter, tropical woodland.",
+      "source": "audubon-blackpoll"
+    },
+    "range": {
+      "text": "Breeds in northern North America and winters in northern South America.",
+      "source": "audubon-blackpoll"
+    }
+  },
+  "sources": [
+    {
+      "id": "audubon-blackpoll",
+      "publisher": "Audubon",
+      "title": "Blackpoll Warbler",
+      "url": "https://www.audubon.org/field-guide/bird/blackpoll-warbler",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/blackpoll-warbler/photo.jpg",
+    "alt": "A blackpoll warbler perched among green leaves",
+    "author": "Cephas",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dendroica_striata_MN.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/blackpoll-warbler/silhouette.svg",
+    "alt": "A warbler perched on a twig",
+    "author": "Dylan GE Gomes",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/6310e004-20ed-4cca-a436-99280568f7e1",
+    "of": "the magnolia warbler"
+  },
+  "sensitive": false,
+  "stories": []
+}

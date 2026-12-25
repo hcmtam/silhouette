@@ -1,0 +1,76 @@
+{
+  "slug": "indian-peafowl",
+  "commonName": "Indian peafowl",
+  "scientificName": "Pavo cristatus",
+  "gbifKey": 9451184,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      79,
+      20
+    ],
+    "zoom": 3.0
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The male, called a peacock, is famous for his long train of bright feathers. In the breeding season he defends an area and females come to him. Peafowl eat young cobras, so many people value them.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "86 cm to 2.1 m long, with a wingspan of 1.4 to 1.6 m. It weighs 2.7 to 6 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Insects, worms, lizards, frogs and snakes. Termites are a favourite.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open forest that drops its leaves.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "India, Sri Lanka and nearby countries. People keep it all over the world.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Pavo cristatus (Indian peafowl)",
+      "url": "https://animaldiversity.org/accounts/Pavo_cristatus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/indian-peafowl/photo.jpg",
+    "alt": "A male Indian peafowl perched, with a long green train",
+    "author": "Kandukuru Nagarjun from Bangalore, India",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/indian-peafowl/silhouette.svg",
+    "alt": "A peafowl from the side",
+    "author": "Holly Marshall",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/2928641d-32f3-4543-889e-dd891c1a7783",
+    "of": "the green peafowl"
+  },
+  "sensitive": false,
+  "stories": []
+}

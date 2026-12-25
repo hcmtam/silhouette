@@ -1,0 +1,75 @@
+{
+  "slug": "andean-condor",
+  "commonName": "Andean condor",
+  "scientificName": "Vultur gryphus",
+  "gbifKey": 2481907,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -70,
+      -25
+    ],
+    "zoom": 2.3
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The Andean condor spends most of the day soaring on wings about 3.2 m across. It can travel over 300 km in a day in search of food. Many rest together on the same ledges, with 196 once counted in one place.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 1 to 1.3 m long, with a wingspan of 3.2 m. It weighs 7.7 to 15 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Dead animals, including whales on the coast. It sometimes chases live prey.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open mountains and coasts, up to 5,500 m.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The Andes, from western Venezuela to Tierra del Fuego.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Vultur gryphus (Andean condor)",
+      "url": "https://animaldiversity.org/accounts/Vultur_gryphus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/andean-condor/photo.jpg",
+    "alt": "An Andean condor standing on a rock",
+    "author": "Greg Hume",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AndeanCondorMale.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/andean-condor/silhouette.svg",
+    "alt": "An Andean condor flying, from below",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/688f6667-961e-4903-bde2-220b3b2b898e"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "osprey",
+  "commonName": "Osprey",
+  "scientificName": "Pandion haliaetus",
+  "gbifKey": 2480726,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america",
+    "europe",
+    "africa",
+    "asia",
+    "australia-nz",
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -60,
+      35
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The osprey lives almost entirely on fish. It flies 10 to 40 m above the water, hovers when it spots one, then dives. Birds in the north migrate, while those further south often stay all year.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "55 to 58 cm long, with a wingspan of 1.45 to 1.7 m. It weighs 1.2 to 2 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "At least 99% fish.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Near shallow water with plenty of fish. It often nests on poles and platforms.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Every continent except Antarctica.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Pandion haliaetus (osprey)",
+      "url": "https://animaldiversity.org/accounts/Pandion_haliaetus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/osprey/photo.jpg",
+    "alt": "An osprey perched on a branch",
+    "author": "Chuck Homler / Focus On Wildlife",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Osprey_Perched_Snag_Heislerville.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/osprey/silhouette.svg",
+    "alt": "An osprey flying, from below",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/8715491e-668a-4850-84fc-7156852acfac"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "red-crowned-crane",
+  "commonName": "Red-crowned crane",
+  "scientificName": "Grus japonensis",
+  "gbifKey": 2474944,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      130,
+      42
+    ],
+    "zoom": 3.2
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The red crown on this crane is not made of feathers: it is bare skin. It feeds in deeper water than most cranes and uses its bill like a spear. Most fly south for winter, but those on Hokkaido in Japan stay all year.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 1.6 m long, with a wingspan of 2.4 m. It weighs about 9 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Insects, fish, frogs, rodents, reeds, grasses and grain.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Marshes with deep water and standing dead plants.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Eastern Russia, China and Japan.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Grus japonensis (red-crowned crane)",
+      "url": "https://animaldiversity.org/accounts/Grus_japonensis/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/red-crowned-crane/photo.jpg",
+    "alt": "Red-crowned cranes feeding on snowy ground",
+    "author": "Alastair Rae from London, United Kingdom",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grus_japonensis_-Hokkaido,_Japan_-several-8_(1).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/red-crowned-crane/silhouette.svg",
+    "alt": "A red-crowned crane standing",
+    "author": "Kai Caspar",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/82b7a983-7e1c-4c4a-b1d6-307e00e75fa1"
+  },
+  "sensitive": false,
+  "stories": []
+}

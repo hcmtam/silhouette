@@ -1,0 +1,77 @@
+{
+  "slug": "spoon-billed-sandpiper",
+  "commonName": "Spoon-billed sandpiper",
+  "scientificName": "Calidris pygmaea",
+  "gbifKey": 10658506,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "asia",
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      125,
+      35
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "wiki-spoon"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This tiny wader has a bill shaped like a spoon. It nests on Russia’s far eastern coast, then flies 8,000 km to southern Asia. Many of the mudflats where it stops to rest and feed have been turned into land.",
+    "sources": [
+      "wiki-spoon"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "14 to 16 cm long.",
+      "source": "wiki-spoon"
+    },
+    "diet": {
+      "text": "Insects and spiders on the tundra, and shrimp and worms on the shore.",
+      "source": "wiki-spoon"
+    },
+    "habitat": {
+      "text": "Coastal tundra for nesting, then tidal mudflats.",
+      "source": "wiki-spoon"
+    },
+    "range": {
+      "text": "Breeds around the Bering Sea. Winters in south and southeast Asia.",
+      "source": "wiki-spoon"
+    }
+  },
+  "sources": [
+    {
+      "id": "wiki-spoon",
+      "publisher": "Wikipedia",
+      "title": "Spoon-billed sandpiper",
+      "url": "https://en.wikipedia.org/wiki/Spoon-billed_sandpiper",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/spoon-billed-sandpiper/photo.jpg",
+    "alt": "A spoon-billed sandpiper standing in shallow water",
+    "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eurynorhynchus_pygmeus_2_-_Pak_Thale.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/spoon-billed-sandpiper/silhouette.svg",
+    "alt": "A red knot from the side",
+    "author": "Richard Rich",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/8df99626-e447-4b1b-928f-fe5dc3b7bd1f",
+    "of": "the red knot, which has no spoon-shaped bill"
+  },
+  "sensitive": true,
+  "stories": []
+}

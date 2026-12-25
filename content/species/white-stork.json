@@ -1,0 +1,77 @@
+{
+  "slug": "white-stork",
+  "commonName": "White stork",
+  "scientificName": "Ciconia ciconia",
+  "gbifKey": 2481912,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "europe",
+    "africa",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      15,
+      30
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "White storks often build their nests on rooftops and tall trees, close to people. On migration they gather in hundreds or thousands. They glide on rising warm air, which carries them to Africa with less effort.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1 to 1.15 m tall, and 5 to 10 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Insects, frogs, fish, lizards, snakes, worms and small mammals.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Meadows, wetlands, farmland and grassland with shallow water.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Breeds in Europe, North Africa and the Middle East. Winters in tropical Africa and South Asia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Ciconia ciconia (European white stork)",
+      "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/white-stork/photo.jpg",
+    "alt": "A white stork walking through grass",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/white-stork/silhouette.svg",
+    "alt": "A white stork in flight",
+    "author": "Bruno Maggia",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/7b0a6f36-ffe9-45b7-a095-a5f7a09b9104"
+  },
+  "sensitive": false,
+  "stories": []
+}

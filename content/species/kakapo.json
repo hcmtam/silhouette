@@ -1,0 +1,83 @@
+{
+  "slug": "kakapo",
+  "commonName": "Kākāpō",
+  "scientificName": "Strigops habroptila",
+  "gbifKey": 2479236,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      169,
+      -45
+    ],
+    "zoom": 4.4
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The kākāpō is a flightless parrot that is active at night. It climbs trees well and uses its wings like a parachute to jump down. Once found across New Zealand, it now lives only where predators cannot reach it.",
+    "sources": [
+      "adw",
+      "doc-kakapo"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 64 cm long, and 3 to 4 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Only plants: fruit, seeds, shoots, roots, pollen and even moss.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Forest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Protected New Zealand islands, and one fenced area on the mainland.",
+      "source": "doc-kakapo"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Strigops habroptila (kakapo)",
+      "url": "https://animaldiversity.org/accounts/Strigops_habroptila/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "doc-kakapo",
+      "publisher": "Department of Conservation, New Zealand",
+      "title": "Kākāpō",
+      "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/kakapo/photo.jpg",
+    "alt": "A green kākāpō among leaves on the ground",
+    "author": "Department of Conservation",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kakapo_Sirocco_1.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/kakapo/silhouette.svg",
+    "alt": "A kākāpō standing",
+    "author": "Matthew Speight",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/68367902-fd43-4a9d-9e07-4a64ac73cfac"
+  },
+  "sensitive": true,
+  "stories": []
+}

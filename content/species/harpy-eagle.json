@@ -1,0 +1,76 @@
+{
+  "slug": "harpy-eagle",
+  "commonName": "Harpy eagle",
+  "scientificName": "Harpia harpyja",
+  "gbifKey": 2480516,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -65,
+      -3
+    ],
+    "zoom": 2.6
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The harpy eagle is one of the largest eagles, with talons up to 12.5 cm long. It hunts sloths and monkeys among the treetops, and can sit still for up to 23 hours waiting for prey. A pair needs about 30 square km of forest.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "89 to 102 cm long, with a wingspan of 2 m. Females weigh 7 to 9 kg and males 5 to 8 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly sloths and monkeys.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "The upper levels of untouched lowland rainforest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Southern Mexico to northern Argentina.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Harpia harpyja (harpy eagle)",
+      "url": "https://animaldiversity.org/accounts/Harpia_harpyja/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/harpy-eagle/photo.jpg",
+    "alt": "A harpy eagle in flight with its wings raised",
+    "author": "Jiang Chunsheng",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harpia_chega_ao_ninho_com_um_macaco-prego.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/harpy-eagle/silhouette.svg",
+    "alt": "An eagle in flight",
+    "author": "Vijay Karthick",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/1bab47d8-d907-48aa-9750-01f8a7e7a077",
+    "of": "the booted eagle"
+  },
+  "sensitive": false,
+  "stories": []
+}

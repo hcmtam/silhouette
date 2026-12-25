@@ -1,0 +1,85 @@
+{
+  "slug": "atlantic-puffin",
+  "commonName": "Atlantic puffin",
+  "scientificName": "Fratercula arctica",
+  "gbifKey": 2481353,
+  "obisName": "Fratercula arctica",
+  "group": "birds",
+  "regions": [
+    "europe",
+    "north-america",
+    "atlantic-indian",
+    "arctic"
+  ],
+  "home": {
+    "center": [
+      -25,
+      60
+    ],
+    "zoom": 2.3
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Puffins spend most of their time far out on the Atlantic, and come to land only to breed. About 60% of them nest around Iceland. A puffin can carry about 12 small fish in its beak at once.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "25 to 33 cm long, with a wingspan of 47 to 63 cm. It weighs 310 to 550 g.",
+      "source": "audubon-puffin"
+    },
+    "diet": {
+      "text": "Small fish such as capelin, sand eels and herring.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open ocean, and rocky coasts and cliffs in summer.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The North Atlantic, from Newfoundland to Iceland and northern Europe.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Fratercula arctica (Atlantic puffin)",
+      "url": "https://animaldiversity.org/accounts/Fratercula_arctica/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "audubon-puffin",
+      "publisher": "Audubon",
+      "title": "Atlantic Puffin",
+      "url": "https://www.audubon.org/field-guide/bird/atlantic-puffin",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/atlantic-puffin/photo.jpg",
+    "alt": "An Atlantic puffin standing on a mossy rock",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/atlantic-puffin/silhouette.svg",
+    "alt": "An Atlantic puffin standing",
+    "author": "Ferran Sayol",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/18ff6244-3ec9-4750-a29a-aaad7e2f14ad"
+  },
+  "sensitive": false,
+  "stories": []
+}

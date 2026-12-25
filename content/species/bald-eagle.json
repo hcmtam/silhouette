@@ -1,0 +1,75 @@
+{
+  "slug": "bald-eagle",
+  "commonName": "Bald eagle",
+  "scientificName": "Haliaeetus leucocephalus",
+  "gbifKey": 2480446,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -100,
+      46
+    ],
+    "zoom": 2.2
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The bald eagle grows its white head only as an adult. Before that it goes through four stages, each lasting a year. Many from Canada fly south in winter to find open water, while many in the south never leave.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "79 to 94 cm long, with a wingspan of 1.8 to 2.3 m. It weighs about 3 to 4.3 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly fish, plus whatever else it can find.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Near coasts, large lakes and rivers.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Canada, the United States and parts of Mexico.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Haliaeetus leucocephalus (bald eagle)",
+      "url": "https://animaldiversity.org/accounts/Haliaeetus_leucocephalus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/bald-eagle/photo.jpg",
+    "alt": "A bald eagle perched with its wings raised",
+    "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/bald-eagle/silhouette.svg",
+    "alt": "A bald eagle in flight",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/80064052-3255-4b19-9125-5a0c79dec5bf"
+  },
+  "sensitive": false,
+  "stories": []
+}

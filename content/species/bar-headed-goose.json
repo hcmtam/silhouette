@@ -1,0 +1,75 @@
+{
+  "slug": "bar-headed-goose",
+  "commonName": "Bar-headed goose",
+  "scientificName": "Anser indicus",
+  "gbifKey": 2498035,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      88,
+      34
+    ],
+    "zoom": 2.9
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The bar-headed goose is named for the two dark bars across its white head. Twice a year it crosses the Himalayas, the highest mountains on Earth. Families fly together, often in a V shape.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "68 to 78 cm long, with a wingspan of 1.4 to 1.6 m. It weighs 2 to 3 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Highland grasses. Away from the nest, also corn, wheat, barley and rice.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "High marshes, lakes and grassland, mostly 4,000 to 6,000 m up.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Breeds from Mongolia and western China to Tibet and Kyrgyzstan. Winters in Tibet, India and Bangladesh.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Anser indicus (bar-headed goose)",
+      "url": "https://animaldiversity.org/accounts/Anser_indicus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/bar-headed-goose/photo.jpg",
+    "alt": "A bar-headed goose standing on wet ground",
+    "author": "Tisha Mukherjee",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_02.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/bar-headed-goose/silhouette.svg",
+    "alt": "A bar-headed goose standing",
+    "author": "Rebecca Groom",
+    "licence": "CC BY 3.0",
+    "page": "https://www.phylopic.org/images/0c03eac4-f4ac-4df7-86f2-6653634de0b4"
+  },
+  "sensitive": false,
+  "stories": []
+}

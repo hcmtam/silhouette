@@ -1,0 +1,77 @@
+{
+  "slug": "rufous-hummingbird",
+  "commonName": "Rufous hummingbird",
+  "scientificName": "Selasphorus rufus",
+  "gbifKey": 2476855,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america",
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -112,
+      42
+    ],
+    "zoom": 2.5
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The rufous hummingbird weighs about 3.4 g, yet migrates up to 4,000 km. It flies in a loop: north along the Pacific coast, then south by an inland route. It needs to eat about half its own weight every day.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 9.5 cm long, with a wingspan of 11.4 cm. It weighs 2.6 to 5.7 g.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly nectar, plus small insects.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Meadows, conifer forest, scrub, parks and gardens.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Breeds in northwestern North America. Winters in southern California and Mexico.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Selasphorus rufus (rufous hummingbird)",
+      "url": "https://animaldiversity.org/accounts/Selasphorus_rufus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/rufous-hummingbird/photo.jpg",
+    "alt": "A male rufous hummingbird hovering",
+    "author": "VJAnderson",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rufous_Hummingbird,_male_01.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/rufous-hummingbird/silhouette.svg",
+    "alt": "A hummingbird hovering",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/618b6a9d-6aa6-4316-bf25-2a7a3f788e88",
+    "of": "the ruby-throated hummingbird"
+  },
+  "sensitive": false,
+  "stories": []
+}

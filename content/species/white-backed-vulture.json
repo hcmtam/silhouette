@@ -1,0 +1,82 @@
+{
+  "slug": "white-backed-vulture",
+  "commonName": "White-backed vulture",
+  "scientificName": "Gyps africanus",
+  "gbifKey": 9487001,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      25,
+      -8
+    ],
+    "zoom": 2.3
+  },
+  "movement": {
+    "kind": "local",
+    "source": "vulture-gps"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "White-backed vultures soar high and watch for other vultures coming down to eat. About 100 of them can strip a 45 kg carcass in around three minutes. Poison is their biggest danger.",
+    "sources": [
+      "pf-vulture"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "78 to 99 cm long, with a wingspan of 1.8 to 2 m. It weighs 4 to 7.2 kg.",
+      "source": "pf-vulture"
+    },
+    "diet": {
+      "text": "Large dead animals, such as zebra, wildebeest and buffalo.",
+      "source": "pf-vulture"
+    },
+    "habitat": {
+      "text": "Open savanna and dry woodland with large trees.",
+      "source": "pf-vulture"
+    },
+    "range": {
+      "text": "Africa south of the Sahara, from Mauritania to Ethiopia and South Africa.",
+      "source": "pf-vulture"
+    }
+  },
+  "sources": [
+    {
+      "id": "vulture-gps",
+      "publisher": "Ecology and Evolution",
+      "title": "Application of GPS occurrence data to understand African white-backed vultures Gyps africanus spatial home range overlaps",
+      "url": "https://doi.org/10.1002/ece3.8778",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pf-vulture",
+      "publisher": "The Peregrine Fund",
+      "title": "White-backed Vulture",
+      "url": "https://peregrinefund.org/explore-raptors-species/vultures/white-backed-vulture",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/white-backed-vulture/photo.jpg",
+    "alt": "A white-backed vulture perched on a bare branch",
+    "author": "William Stephens",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gyps_africanus_446386885.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/white-backed-vulture/silhouette.svg",
+    "alt": "A white-backed vulture standing",
+    "author": "Matthew Speight",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/a10a6fc7-27b2-4a29-a999-86303c67f3db"
+  },
+  "sensitive": true,
+  "stories": []
+}

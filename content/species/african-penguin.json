@@ -1,0 +1,76 @@
+{
+  "slug": "african-penguin",
+  "commonName": "African penguin",
+  "scientificName": "Spheniscus demersus",
+  "gbifKey": 5229384,
+  "obisName": "Spheniscus demersus",
+  "group": "birds",
+  "regions": [
+    "africa",
+    "atlantic-indian"
+  ],
+  "home": {
+    "center": [
+      20,
+      -31
+    ],
+    "zoom": 4.2
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The African penguin is the only penguin that lives in Africa. By day it hunts at sea, travelling 30 to 70 km on each trip. At night the birds gather on shore, where they often clean each other’s heads and necks.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 45 cm tall and 3.1 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Small schooling fish such as anchovies and sardines, plus squid.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Rocky coasts and islands.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The coasts of Namibia and South Africa.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Spheniscus demersus (jackass penguin)",
+      "url": "https://animaldiversity.org/accounts/Spheniscus_demersus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/african-penguin/photo.jpg",
+    "alt": "An African penguin standing on sand",
+    "author": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wikimania_2018,_Cape_Town_(_1050602),_crop.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/african-penguin/silhouette.svg",
+    "alt": "An African penguin swimming",
+    "author": "Ferran Sayol",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/5be07a14-a575-4de5-8624-2aa3c6cebb4c"
+  },
+  "sensitive": false,
+  "stories": []
+}

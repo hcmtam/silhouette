@@ -1,0 +1,78 @@
+{
+  "slug": "golden-eagle",
+  "commonName": "Golden eagle",
+  "scientificName": "Aquila chrysaetos",
+  "gbifKey": 2480506,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america",
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "home": {
+    "center": [
+      -60,
+      50
+    ],
+    "zoom": 1.5
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The golden eagle is a powerful hunter that can reach over 300 km/h in a dive. Many northern birds fly south in autumn when food runs short. Pairs further south often stay in one place all year.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "70 to 84 cm long, with a wingspan of 1.85 to 2.2 m. It weighs 3 to 6 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly rabbits, hares, ground squirrels and marmots, plus birds, reptiles and fish.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open country, mostly in mountains, from sea level to 3,600 m.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "North America, Europe, Asia and northern Africa.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Aquila chrysaetos (golden eagle)",
+      "url": "https://animaldiversity.org/accounts/Aquila_chrysaetos/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/golden-eagle/photo.jpg",
+    "alt": "A golden eagle flying past snowy mountains",
+    "author": "Giles Laurent",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/golden-eagle/silhouette.svg",
+    "alt": "A golden eagle flying, from below",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/7779e472-9159-4219-8e8e-68197bb73557"
+  },
+  "sensitive": false,
+  "stories": []
+}

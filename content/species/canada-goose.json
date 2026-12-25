@@ -1,0 +1,76 @@
+{
+  "slug": "canada-goose",
+  "commonName": "Canada goose",
+  "scientificName": "Branta canadensis",
+  "gbifKey": 5232437,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america",
+    "europe"
+  ],
+  "home": {
+    "center": [
+      -60,
+      46
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Canada geese take turns at the tiring front place of their V-shaped flock. Flying this way, with the wind behind them, they can cover up to 2,400 km in one day. Some geese in towns no longer migrate.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "76 to 110 cm long, with a wingspan of 1.3 to 1.7 m. It weighs 3 to 10.9 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly leaves, grass, seeds, berries, algae and roots.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open grass near ponds, marshes, rivers and coasts.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "North America. People have also brought it to Europe, Australia and parts of Asia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Branta canadensis (Canada goose)",
+      "url": "https://animaldiversity.org/accounts/Branta_canadensis/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/canada-goose/photo.jpg",
+    "alt": "A Canada goose in flight",
+    "author": "USFWS Mountain-Prairie",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Canada_goose_on_Seedskadee_NWR_(27826185489).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/canada-goose/silhouette.svg",
+    "alt": "A Canada goose in flight",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/7c3654ef-65f9-4a63-a879-4d48e8268831"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "barn-swallow",
+  "commonName": "Barn swallow",
+  "scientificName": "Hirundo rustica",
+  "gbifKey": 9515886,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "north-america",
+    "europe",
+    "asia",
+    "africa",
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      10,
+      25
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Barn swallows often nest in barns and other buildings. They catch flying insects in the air, and can even feed their chicks without landing. After breeding, they fly far south for the winter.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "15 to 20 cm long, with a wingspan of 32 to 34 cm. It weighs 17 to 20 g.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Almost only flying insects.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open land near water, with a sheltered ledge for a nest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Breeds across North America, Europe, northern Africa and Asia. Winters in South America and South Asia, among others.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Hirundo rustica (barn swallow)",
+      "url": "https://animaldiversity.org/accounts/Hirundo_rustica/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/barn-swallow/photo.jpg",
+    "alt": "A barn swallow resting on sand",
+    "author": "Andreas Trepte",
+    "licence": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/barn-swallow/silhouette.svg",
+    "alt": "A barn swallow flying, from below",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/26c55043-54c5-4d88-9478-1f2073fe5e71"
+  },
+  "sensitive": false,
+  "stories": []
+}

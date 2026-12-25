@@ -1,0 +1,78 @@
+{
+  "slug": "snowy-owl",
+  "commonName": "Snowy owl",
+  "scientificName": "Bubo scandiacus",
+  "gbifKey": 5959143,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "arctic",
+    "north-america",
+    "europe",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      -85,
+      56
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "audubon-owl"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The snowy owl’s pale feathers hide it in winter snow on the Arctic tundra. In some winters, large numbers appear much further south, even in towns. How many come probably depends on how much prey there is in the north.",
+    "sources": [
+      "audubon-owl"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 61 cm long.",
+      "source": "audubon-owl"
+    },
+    "diet": {
+      "text": "Lemmings, plus other mammals and birds.",
+      "source": "audubon-owl"
+    },
+    "habitat": {
+      "text": "Arctic tundra in summer. In winter, open land such as fields, marshes and beaches.",
+      "source": "audubon-owl"
+    },
+    "range": {
+      "text": "The high Arctic, and further south in winter.",
+      "source": "audubon-owl"
+    }
+  },
+  "sources": [
+    {
+      "id": "audubon-owl",
+      "publisher": "Audubon",
+      "title": "Snowy Owl",
+      "url": "https://www.audubon.org/field-guide/bird/snowy-owl",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/snowy-owl/photo.jpg",
+    "alt": "A snowy owl flying low over water with its prey",
+    "author": "Chuck Homler d/b/a Focus On Wildlife",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/snowy-owl/silhouette.svg",
+    "alt": "A snowy owl perched",
+    "author": "xgirouxb",
+    "licence": "Public domain",
+    "page": "https://www.phylopic.org/images/ea71ef37-b1ce-428b-84d0-438d0d954f32"
+  },
+  "sensitive": false,
+  "stories": []
+}

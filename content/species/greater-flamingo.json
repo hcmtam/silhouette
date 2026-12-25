@@ -1,0 +1,85 @@
+{
+  "slug": "greater-flamingo",
+  "commonName": "Greater flamingo",
+  "scientificName": "Phoenicopterus roseus",
+  "gbifKey": 4352332,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "africa",
+    "europe",
+    "asia"
+  ],
+  "home": {
+    "center": [
+      35,
+      20
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The greater flamingo feeds with its head down, sucking in water and filtering out its food. It lives in flocks of up to thousands, and they keep moving to find enough to eat. The chicks are looked after together in one group.",
+    "sources": [
+      "adw",
+      "wiki-flamingo"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "80 cm to 1.5 m tall, with a wingspan of 1.4 to 1.7 m. It weighs 1.9 to 3 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Small shrimp, seeds, algae and water insects.",
+      "source": "wiki-flamingo"
+    },
+    "habitat": {
+      "text": "Shallow salty lagoons, lakes, estuaries and muddy beaches.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Africa, the Middle East, southern Europe and southern Asia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Phoenicopterus roseus (greater flamingo)",
+      "url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wiki-flamingo",
+      "publisher": "Wikipedia",
+      "title": "Greater flamingo",
+      "url": "https://en.wikipedia.org/wiki/Greater_flamingo",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/greater-flamingo/photo.jpg",
+    "alt": "Two greater flamingos standing in blue water",
+    "author": "Giles Laurent",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/greater-flamingo/silhouette.svg",
+    "alt": "A greater flamingo standing on one leg",
+    "author": "Ferran Sayol",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/a1244226-f2c2-41dc-b113-f1c6545958ce"
+  },
+  "sensitive": false,
+  "stories": []
+}

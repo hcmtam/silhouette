@@ -1,0 +1,77 @@
+{
+  "slug": "common-swift",
+  "commonName": "Common swift",
+  "scientificName": "Apus apus",
+  "gbifKey": 5228676,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "home": {
+    "center": [
+      20,
+      30
+    ],
+    "zoom": 1.9
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The common swift can spend a whole day in the air, landing only to feed its young or to sleep. It catches insects in its open mouth as it glides. After breeding, it flies to Africa for the winter.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "16 to 17 cm long, with a wingspan of 42 to 48 cm. It weighs about 45 g.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Only flying insects and spiders.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open sky for feeding, near places to nest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Breeds from western Europe to eastern Asia and North Africa. Winters in southern Africa.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Apus apus (common swift)",
+      "url": "https://animaldiversity.org/accounts/Apus_apus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/common-swift/photo.jpg",
+    "alt": "A common swift in flight",
+    "author": "Alexis Lours",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Common_Swift_2025_07_18_02_(cropped).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/common-swift/silhouette.svg",
+    "alt": "A common swift in flight",
+    "author": "Ferran Sayol",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/3e6b9118-7aff-4b64-8c95-38b2ee49d922"
+  },
+  "sensitive": false,
+  "stories": []
+}

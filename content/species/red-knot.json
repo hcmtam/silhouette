@@ -1,0 +1,80 @@
+{
+  "slug": "red-knot",
+  "commonName": "Red knot",
+  "scientificName": "Calidris canutus",
+  "gbifKey": 2481765,
+  "obisName": null,
+  "group": "birds",
+  "regions": [
+    "arctic",
+    "north-america",
+    "europe",
+    "central-south-america",
+    "australia-nz",
+    "africa"
+  ],
+  "home": {
+    "center": [
+      -40,
+      40
+    ],
+    "zoom": 1.4
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "fws-knot"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Some red knots fly 15,000 km each spring from the tip of South America to the Canadian Arctic, then fly back in autumn. On the way they stop at Delaware Bay to fill up on horseshoe crab eggs.",
+    "sources": [
+      "fws-knot"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "23 to 28 cm long, with a wingspan of up to 51 cm.",
+      "source": "fws-knot"
+    },
+    "diet": {
+      "text": "Mostly small shellfish, which it swallows whole, and horseshoe crab eggs in spring.",
+      "source": "fws-knot"
+    },
+    "habitat": {
+      "text": "Arctic tundra near fresh water for nesting, then coasts.",
+      "source": "fws-knot"
+    },
+    "range": {
+      "text": "In the Americas, from the Canadian Arctic to Tierra del Fuego. Other groups live elsewhere.",
+      "source": "fws-knot"
+    }
+  },
+  "sources": [
+    {
+      "id": "fws-knot",
+      "publisher": "U.S. Fish & Wildlife Service",
+      "title": "Rufa Red Knot (Calidris canutus rufa)",
+      "url": "https://www.fws.gov/species/rufa-red-knot-calidris-canutus-rufa",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/red-knot/photo.jpg",
+    "alt": "A red knot in rust-red feathers at the edge of the sea",
+    "author": "Chuck Homler d/b/a Focus On Wildlife",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rufa_red_knot_(Calidris_canutus_rufa)_in_Delaware_Bay,_New_Jersey.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/red-knot/silhouette.svg",
+    "alt": "A red knot from the side",
+    "author": "Richard Rich",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/8df99626-e447-4b1b-928f-fe5dc3b7bd1f"
+  },
+  "sensitive": false,
+  "stories": []
+}
