@@ -30,6 +30,10 @@
     ]
   },
   "facts": {
+    "size": {
+      "text": "70 cm to 1.1 m long, and 20 to 35 kg.",
+      "source": "adw"
+    },
     "diet": {
       "text": "Grass, sedges and moss, and sometimes roots, shrubs and bark.",
       "source": "adw"
@@ -55,7 +59,7 @@
   "photo": {
     "src": "/animals/common-wombat/photo.jpg",
     "alt": "A common wombat standing on bare ground",
-    "author": "JJ Harrison ( jjharrison89@facebook.com )",
+    "author": "JJ Harrison",
     "licence": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg"
   },

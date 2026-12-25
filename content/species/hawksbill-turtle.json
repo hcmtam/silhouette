@@ -47,8 +47,8 @@
       "source": "adw"
     },
     "range": {
-      "text": "Tropical parts of the Atlantic and Pacific.",
-      "source": "adw"
+      "text": "Tropical parts of the Indian, Pacific and Atlantic oceans.",
+      "source": "wiki-hawksbill"
     }
   },
   "sources": [
@@ -57,6 +57,13 @@
       "publisher": "Animal Diversity Web",
       "title": "Eretmochelys imbricata (Hawksbill)",
       "url": "https://animaldiversity.org/accounts/Eretmochelys_imbricata/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wiki-hawksbill",
+      "publisher": "Wikipedia",
+      "title": "Hawksbill sea turtle",
+      "url": "https://en.wikipedia.org/wiki/Hawksbill_sea_turtle",
       "accessed": "2026-12-24"
     }
   ],

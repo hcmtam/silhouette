@@ -20,7 +20,7 @@
     "zoom": 1.5
   },
   "movement": {
-    "kind": "seasonal",
+    "kind": "ranges",
     "source": "adw"
   },
   "status": {

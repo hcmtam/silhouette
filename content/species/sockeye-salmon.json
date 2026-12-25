@@ -46,8 +46,8 @@
       "source": "adw"
     },
     "range": {
-      "text": "The Pacific coast of North America from Alaska to California, and inland as far as Idaho.",
-      "source": "adw"
+      "text": "The North Pacific and its rivers, from northern Japan and Siberia to Alaska and the Columbia River.",
+      "source": "wiki-sockeye"
     }
   },
   "sources": [
@@ -56,6 +56,13 @@
       "publisher": "Animal Diversity Web",
       "title": "Oncorhynchus nerka (Kickininee)",
       "url": "https://animaldiversity.org/accounts/Oncorhynchus_nerka/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wiki-sockeye",
+      "publisher": "Wikipedia",
+      "title": "Sockeye salmon",
+      "url": "https://en.wikipedia.org/wiki/Sockeye_salmon",
       "accessed": "2026-12-24"
     }
   ],

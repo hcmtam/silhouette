@@ -16,7 +16,7 @@
     "zoom": 2.8
   },
   "movement": {
-    "kind": "seasonal",
+    "kind": "ranges",
     "source": "adw"
   },
   "status": {

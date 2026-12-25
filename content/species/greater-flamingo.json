@@ -18,7 +18,7 @@
     "zoom": 1.9
   },
   "movement": {
-    "kind": "seasonal",
+    "kind": "ranges",
     "source": "adw"
   },
   "status": {
@@ -26,7 +26,7 @@
     "asOf": "2026-07-28"
   },
   "summary": {
-    "text": "The greater flamingo feeds with its head down, sucking in water and filtering out its food. It lives in flocks of up to thousands, and they keep moving to find enough to eat. The chicks are looked after together in one group.",
+    "text": "To eat, the greater flamingo dips its bill, draws in water and strains out the food. It lives in flocks of up to thousands, and they keep moving to find enough to eat. The chicks are looked after together in one group.",
     "sources": [
       "adw",
       "wiki-flamingo"
@@ -34,8 +34,8 @@
   },
   "facts": {
     "size": {
-      "text": "80 cm to 1.5 m tall, with a wingspan of 1.4 to 1.7 m. It weighs 1.9 to 3 kg.",
-      "source": "adw"
+      "text": "1.1 to 1.5 m tall, and 2 to 4 kg.",
+      "source": "wiki-flamingo"
     },
     "diet": {
       "text": "Small shrimp, seeds, algae and water insects.",

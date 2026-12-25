@@ -33,8 +33,8 @@
   },
   "facts": {
     "size": {
-      "text": "1 to 1.15 m tall, and 5 to 10 kg.",
-      "source": "adw"
+      "text": "Weighs 2.3 to 4.5 kg, with a wingspan of 1.55 to 2.15 m.",
+      "source": "wiki-stork"
     },
     "diet": {
       "text": "Insects, frogs, fish, lizards, snakes, worms and small mammals.",
@@ -55,6 +55,13 @@
       "publisher": "Animal Diversity Web",
       "title": "Ciconia ciconia (European white stork)",
       "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wiki-stork",
+      "publisher": "Wikipedia",
+      "title": "White stork",
+      "url": "https://en.wikipedia.org/wiki/White_stork",
       "accessed": "2026-12-24"
     }
   ],

@@ -36,7 +36,12 @@ export const STATUSES = {
 } as const
 export type Status = keyof typeof STATUSES
 
-export const MOVEMENTS = { migrates: 'Migrates', seasonal: 'Moves with the seasons', local: 'Stays local' } as const
+export const MOVEMENTS = {
+  migrates: 'Migrates',
+  seasonal: 'Moves with the seasons',
+  ranges: 'Ranges widely',
+  local: 'Stays local',
+} as const
 export type Movement = keyof typeof MOVEMENTS
 
 export type Licence = 'Public domain' | 'CC0' | `CC BY ${string}` | `CC BY-SA ${string}`

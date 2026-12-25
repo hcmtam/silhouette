@@ -16,8 +16,8 @@
     "zoom": 2.3
   },
   "movement": {
-    "kind": "local",
-    "source": "vulture-gps"
+    "kind": "ranges",
+    "source": "pf-vulture"
   },
   "status": {
     "category": "CR",
@@ -48,13 +48,6 @@
     }
   },
   "sources": [
-    {
-      "id": "vulture-gps",
-      "publisher": "Ecology and Evolution",
-      "title": "Application of GPS occurrence data to understand African white-backed vultures Gyps africanus spatial home range overlaps",
-      "url": "https://doi.org/10.1002/ece3.8778",
-      "accessed": "2026-12-24"
-    },
     {
       "id": "pf-vulture",
       "publisher": "The Peregrine Fund",

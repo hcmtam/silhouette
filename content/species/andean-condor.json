@@ -16,7 +16,7 @@
     "zoom": 2.3
   },
   "movement": {
-    "kind": "local",
+    "kind": "ranges",
     "source": "adw"
   },
   "status": {

@@ -26,7 +26,7 @@
     "asOf": "2026-07-28"
   },
   "summary": {
-    "text": "The saltwater crocodile is the largest living reptile. In a tracking study, big males that had been moved far away swam along the coast back to where they were caught. Males that cannot win a territory in a river are forced out to sea.",
+    "text": "The saltwater crocodile is the largest living reptile. In a tracking study, big males that had been moved far away swam along the coast back to where they were caught. Males that cannot win a territory in a river are killed or forced out to sea.",
     "sources": [
       "adw",
       "croc-tracks"
@@ -34,11 +34,11 @@
   },
   "facts": {
     "size": {
-      "text": "Males reach 6 to 7 m and over 1,000 kg. Females rarely pass 3 m.",
+      "text": "The largest males can reach 6 to 7 m and over 1,000 kg. Females rarely pass 3 m.",
       "source": "adw"
     },
     "diet": {
-      "text": "Crabs, turtles, snakes, birds, buffalo, wild boar and monkeys. Young ones eat insects, frogs and small fish.",
+      "text": "Animals from crabs and snakes to wild boar and buffalo. Young ones eat insects, frogs and small fish.",
       "source": "adw"
     },
     "habitat": {

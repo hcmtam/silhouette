@@ -43,8 +43,8 @@
       "source": "adw"
     },
     "range": {
-      "text": "From the eastern Himalayas and southern China to the Malay Peninsula.",
-      "source": "adw"
+      "text": "Southeast Asia, from northeast India to Sumatra and Borneo.",
+      "source": "wiki-sunbear"
     }
   },
   "sources": [
@@ -53,6 +53,13 @@
       "publisher": "Animal Diversity Web",
       "title": "Helarctos malayanus (sun bear)",
       "url": "https://animaldiversity.org/accounts/Helarctos_malayanus/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wiki-sunbear",
+      "publisher": "Wikipedia",
+      "title": "Sun bear",
+      "url": "https://en.wikipedia.org/wiki/Sun_bear",
       "accessed": "2026-12-24"
     }
   ],
