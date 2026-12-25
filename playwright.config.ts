@@ -8,9 +8,11 @@ const site = base
 
 export default defineConfig({
   testDir: './e2e',
-  timeout: 40_000,
+  // GitHub's machines draw the globe without a graphics chip, which is slow
+  timeout: 120_000,
+  expect: { timeout: 30_000 },
   fullyParallel: true,
-  workers: 4,
+  workers: process.env.CI ? 2 : 4,
   forbidOnly: !!process.env.CI,
   reporter: 'list',
   use: { baseURL: 'http://localhost:3311', channel: 'chrome' },
