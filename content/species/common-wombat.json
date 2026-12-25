@@ -1,0 +1,71 @@
+{
+  "slug": "common-wombat",
+  "commonName": "Common wombat",
+  "scientificName": "Vombatus ursinus",
+  "gbifKey": 2440301,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      147.5,
+      -37.5
+    ],
+    "zoom": 4.4
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Wombats dig with their strong claws, then push the soil out backwards with their rumps. They come out at dusk to eat, often at the same spots, which leaves patches of short grass. On cold days they may sunbathe.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "diet": {
+      "text": "Grass, sedges and moss, and sometimes roots, shrubs and bark.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open forest, heath and hilly coastal scrub where they can dig.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Southeastern Australia and Tasmania.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Vombatus ursinus (coarse-haired wombat)",
+      "url": "https://animaldiversity.org/accounts/Vombatus_ursinus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/common-wombat/photo.jpg",
+    "alt": "A common wombat standing on bare ground",
+    "author": "JJ Harrison ( jjharrison89@facebook.com )",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/common-wombat/silhouette.svg",
+    "alt": "A common wombat walking",
+    "author": "Rachel T Mason",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/ee5c20bd-f70e-44be-a5f4-675592eb2694"
+  },
+  "sensitive": false,
+  "stories": []
+}

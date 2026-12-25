@@ -1,0 +1,75 @@
+{
+  "slug": "golden-snub-nosed-monkey",
+  "commonName": "Golden snub-nosed monkey",
+  "scientificName": "Rhinopithecus roxellana",
+  "gbifKey": 7262005,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      106,
+      32.5
+    ],
+    "zoom": 4.8
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This monkey is one of the few primates that live where winters are cold. In summer, up to 600 may gather in one group. In winter they split into groups of 60 to 70 and may move a little lower down the mountains.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "57 to 76 cm long, with a tail of 51 to 72 cm.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Leaves, needles, buds and seeds in warm months, and bark and lichen in winter.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Mountain forest, 1,600 to 4,000 m up.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The mountains of central and southwest China.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Rhinopithecus roxellana (golden snub-nosed monkey)",
+      "url": "https://animaldiversity.org/accounts/Rhinopithecus_roxellana/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/golden-snub-nosed-monkey/photo.jpg",
+    "alt": "A golden snub-nosed monkey sitting on a branch",
+    "author": "Dinkun Chen",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RHINOPITHECUS_ROXELLANA_IN_SHENZHEN_SAFARI_PARK.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/golden-snub-nosed-monkey/silhouette.svg",
+    "alt": "A golden snub-nosed monkey climbing",
+    "author": "Yan Wong from drawing by Joseph Smit",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/648ed122-6b72-4c69-91f5-bf6c2bf75c78"
+  },
+  "sensitive": true,
+  "stories": []
+}

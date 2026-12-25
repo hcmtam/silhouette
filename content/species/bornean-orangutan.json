@@ -1,0 +1,75 @@
+{
+  "slug": "bornean-orangutan",
+  "commonName": "Bornean orangutan",
+  "scientificName": "Pongo pygmaeus",
+  "gbifKey": 5219532,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      114,
+      1
+    ],
+    "zoom": 4.6
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Bornean orangutans rarely come down from the trees. Most live alone, but groups may form when many trees fruit at once. They eat more than 500 kinds of plants, and sleep in nests 12 to 18 m above the ground.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males average 97 cm and 87 kg. Females average 78 cm and 37 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly fruit, plus leaves, bark, flowers, insects and eggs.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Old rainforest, from lowland swamps to hills.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Parts of Borneo.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Pongo pygmaeus (Bornean orangutan)",
+      "url": "https://animaldiversity.org/accounts/Pongo_pygmaeus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/bornean-orangutan/photo.jpg",
+    "alt": "A Bornean orangutan among tree trunks",
+    "author": "Nanosanchez",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanjung_Puting30477.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/bornean-orangutan/silhouette.svg",
+    "alt": "A Bornean orangutan on all fours",
+    "author": "T. Michael Keesey",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/0173bfdd-b5ab-4e8f-9053-b33830690ac5"
+  },
+  "sensitive": true,
+  "stories": []
+}

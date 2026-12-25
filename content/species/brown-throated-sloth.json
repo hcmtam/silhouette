@@ -1,0 +1,76 @@
+{
+  "slug": "brown-throated-sloth",
+  "commonName": "Brown-throated sloth",
+  "scientificName": "Bradypus variegatus",
+  "gbifKey": 2436353,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -66,
+      -3
+    ],
+    "zoom": 2.5
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This sloth sleeps 14 to 16 hours a day, hanging high in the trees. Algae often grow in its thick coat and turn it green. It needs very little space: less than 2 hectares is usually enough.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 60 cm long, and 3.5 to 5.2 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Leaves, flowers and fruit, mostly from cecropia trees.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "The upper branches of tropical forest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Central America, from Honduras, and South America as far south as Bolivia and Brazil.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Bradypus variegatus (brown-throated three-toed sloth)",
+      "url": "https://animaldiversity.org/accounts/Bradypus_variegatus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/brown-throated-sloth/photo.jpg",
+    "alt": "A brown-throated sloth climbing among large leaves",
+    "author": "Anthony Batista",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bradypus_variegatus_423905618.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/brown-throated-sloth/silhouette.svg",
+    "alt": "A sloth climbing",
+    "author": "Cecina Babich Morrow",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/dbc172df-a4c7-4d0d-9388-c337d01aca52",
+    "of": "another three-toed sloth"
+  },
+  "sensitive": false,
+  "stories": []
+}

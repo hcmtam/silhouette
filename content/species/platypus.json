@@ -1,0 +1,71 @@
+{
+  "slug": "platypus",
+  "commonName": "Platypus",
+  "scientificName": "Ornithorhynchus anatinus",
+  "gbifKey": 2433376,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      147.5,
+      -34
+    ],
+    "zoom": 3.6
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The platypus is one of the few mammals that lay eggs. It has a bill like a duck and a flat tail like a beaver. Males have spurs with venom on their back legs.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "diet": {
+      "text": "Mostly small water animals such as insect larvae and shrimp, plus fish eggs and small fish.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Rivers, streams and lagoons with steep, overgrown banks.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Eastern Australia and Tasmania.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Ornithorhynchus anatinus (duck-billed platypus)",
+      "url": "https://animaldiversity.org/accounts/Ornithorhynchus_anatinus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/platypus/photo.jpg",
+    "alt": "A platypus swimming at the surface",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/platypus/silhouette.svg",
+    "alt": "A platypus swimming",
+    "author": "Rachel T Mason",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/162021b6-349b-4a64-906f-33d4a191b30e"
+  },
+  "sensitive": false,
+  "stories": []
+}

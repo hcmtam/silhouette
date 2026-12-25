@@ -1,0 +1,79 @@
+{
+  "slug": "painted-lady",
+  "commonName": "Painted lady",
+  "scientificName": "Vanessa cardui",
+  "gbifKey": 4299368,
+  "obisName": null,
+  "group": "insects-and-amphibians",
+  "regions": [
+    "europe",
+    "africa",
+    "north-america",
+    "asia",
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      10,
+      30
+    ],
+    "zoom": 1.5
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Painted ladies migrate in their millions, up to 15,000 km in all. No single butterfly makes the whole trip: it takes several generations. They ride fast, high winds from Africa to Europe in spring, and the return is in autumn.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "5.1 to 7.3 cm.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Nectar from flowers such as thistles and asters. The caterpillars eat leaves from over 100 kinds of plants.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Open places with plenty of plants, such as fields and meadows.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Every continent except Antarctica and Australia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Vanessa cardui",
+      "url": "https://animaldiversity.org/accounts/Vanessa_cardui/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/painted-lady/photo.jpg",
+    "alt": "A painted lady butterfly on a pink flower",
+    "author": "Jean-Pol GRANDMONT",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:0_Belle-dame_(Vanessa_cardui)_-_Echinacea_purpurea_-_Havr%C3%A9_(3).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/painted-lady/silhouette.svg",
+    "alt": "A painted lady butterfly",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/4275ac3e-d74c-4ca3-9189-23f2d3a83def"
+  },
+  "sensitive": false,
+  "stories": []
+}

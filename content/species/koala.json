@@ -1,0 +1,75 @@
+{
+  "slug": "koala",
+  "commonName": "Koala",
+  "scientificName": "Phascolarctos cinereus",
+  "gbifKey": 2440012,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      148,
+      -30
+    ],
+    "zoom": 3.5
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Koalas eat eucalyptus leaves, which are poisonous to most animals. Bacteria inside them break down the poison. The leaves give little energy, so koalas move slowly and sleep up to 18 hours a day.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "In the south, males average 78 cm and 11.8 kg. In the north they average 6.5 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly leaves from a few kinds of eucalyptus tree.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Eucalyptus forest below 600 m.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Eastern Australia, from northern Queensland to Victoria.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Phascolarctos cinereus (koala)",
+      "url": "https://animaldiversity.org/accounts/Phascolarctos_cinereus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/koala/photo.jpg",
+    "alt": "A koala holding on to a tree trunk",
+    "author": "Diliff",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/koala/silhouette.svg",
+    "alt": "A koala climbing",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/132e695c-a23a-4e82-93c0-5ca8e8982844"
+  },
+  "sensitive": false,
+  "stories": []
+}

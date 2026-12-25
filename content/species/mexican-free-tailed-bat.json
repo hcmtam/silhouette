@@ -1,0 +1,77 @@
+{
+  "slug": "mexican-free-tailed-bat",
+  "commonName": "Mexican free-tailed bat",
+  "scientificName": "Tadarida brasiliensis",
+  "gbifKey": 2433011,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "north-america",
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -92,
+      20
+    ],
+    "zoom": 2.0
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "No other bat has been recorded flying so high: over 3,300 m up. It may travel more than 50 km in one night to find food. It lives in large colonies in caves, and also under bridges and in attics.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "8 to 10 cm long, with a tail of 3 to 4 cm. It weighs 7 to 12 g.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Flying insects such as moths, beetles, dragonflies and flies.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Caves, bridges and buildings for resting, and open sky for feeding.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Much of the United States, Mexico and Central America, and parts of South America.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Tadarida brasiliensis (Brazilian free-tailed bat)",
+      "url": "https://animaldiversity.org/accounts/Tadarida_brasiliensis/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/mexican-free-tailed-bat/photo.jpg",
+    "alt": "A Mexican free-tailed bat resting on a rock",
+    "author": "U.S. Fish and Wildlife Service Headquarters",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mexican_free-tailed_bat_(8006856842).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/mexican-free-tailed-bat/silhouette.svg",
+    "alt": "A bat with its wings spread",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/a2ef021b-2000-49f0-a36e-916840755480",
+    "of": "the hoary bat"
+  },
+  "sensitive": false,
+  "stories": []
+}

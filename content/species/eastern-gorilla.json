@@ -1,0 +1,76 @@
+{
+  "slug": "eastern-gorilla",
+  "commonName": "Eastern gorilla",
+  "scientificName": "Gorilla beringei",
+  "gbifKey": 7262070,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      28.6,
+      -1.2
+    ],
+    "zoom": 5.8
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Gorillas are the largest primates. A group is led by one big male, called a silverback for the pale hair that grows on his back. They build nests to sleep in, sometimes in trees and sometimes on the ground.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males average 1.85 m and 160 kg. Females average 1.5 m and weigh 70 to 114 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly leaves, stems and roots, plus some bark, fruit and insects.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Mountain forest that is often in cloud.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The Democratic Republic of the Congo, Rwanda and Uganda.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Gorilla beringei (eastern gorilla)",
+      "url": "https://animaldiversity.org/accounts/Gorilla_beringei/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/eastern-gorilla/photo.jpg",
+    "alt": "A male eastern gorilla with a silver back",
+    "author": "Daniel Aufgang",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Male_Gorilla_(181091305).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/eastern-gorilla/silhouette.svg",
+    "alt": "A gorilla standing on all fours",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/142e0571-3b5f-443d-a887-b572a224ea22",
+    "of": "the western gorilla"
+  },
+  "sensitive": true,
+  "stories": []
+}

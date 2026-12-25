@@ -1,0 +1,75 @@
+{
+  "slug": "sumatran-orangutan",
+  "commonName": "Sumatran orangutan",
+  "scientificName": "Pongo abelii",
+  "gbifKey": 5707420,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      97.8,
+      3.6
+    ],
+    "zoom": 6.0
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This is the largest primate that lives in trees. It builds a fresh nest of branches and leaves every night. Sumatran orangutans are more social than those on Borneo, and spend more time in small groups.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Males are up to 1.8 m tall and 50 to 90 kg. Females are up to 1.3 m and 30 to 50 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly fruit in season, above all figs.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Lowland rainforest and swamp forest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The northern tip of Sumatra, in Indonesia.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Pongo abelii (Sumatran orangutan)",
+      "url": "https://animaldiversity.org/accounts/Pongo_abelii/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/sumatran-orangutan/photo.jpg",
+    "alt": "A male Sumatran orangutan sitting in grass",
+    "author": "Fiver, der Hellseher",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumatra-Orang-Utan_im_Pongoland.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/sumatran-orangutan/silhouette.svg",
+    "alt": "A Sumatran orangutan reaching up",
+    "author": "Gareth Monger",
+    "licence": "CC BY 3.0",
+    "page": "https://www.phylopic.org/images/67144c22-93c2-4dc0-ba13-9f9dd2d223b9"
+  },
+  "sensitive": true,
+  "stories": []
+}

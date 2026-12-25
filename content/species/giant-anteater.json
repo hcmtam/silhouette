@@ -1,0 +1,75 @@
+{
+  "slug": "giant-anteater",
+  "commonName": "Giant anteater",
+  "scientificName": "Myrmecophaga tridactyla",
+  "gbifKey": 2436346,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -57,
+      -15
+    ],
+    "zoom": 2.6
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "The giant anteater flicks its long tongue in and out about 150 times a minute. It can eat a few thousand insects in minutes, then leaves before the soldier ants arrive. It opens nests with its long, sharp claws.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1 to 1.2 m long, with a tail of 65 to 90 cm. It weighs 18 to 39 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Ants, termites and soft grubs.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Swamp, forest and grassland.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Central and South America, as far south as northern Argentina.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Myrmecophaga tridactyla (giant anteater)",
+      "url": "https://animaldiversity.org/accounts/Myrmecophaga_tridactyla/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/giant-anteater/photo.jpg",
+    "alt": "A giant anteater walking across dry grass",
+    "author": "RaulMRTFonseca",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tamandu%C3%A1-bandeira_-_PARNA_da_Serra_da_Canastra_-_RaulMRTFonseca(001).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/giant-anteater/silhouette.svg",
+    "alt": "A giant anteater walking",
+    "author": "Steven Traver",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/d52b48fc-be52-46a1-94b7-ac7790b4730c"
+  },
+  "sensitive": false,
+  "stories": []
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "straw-coloured-fruit-bat",
+  "commonName": "Straw-coloured fruit bat",
+  "scientificName": "Eidolon helvum",
+  "gbifKey": 2432851,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      18,
+      2
+    ],
+    "zoom": 2.3
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "adw"
+  },
+  "status": {
+    "category": "NT",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This bat lives in large colonies, and groups of half a million have been seen on migration. At night it flies out to find fruit. It squeezes out the juice and spits out the rest, and it is a noisy eater.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "14 to 22 cm long, with a wingspan of up to 76 cm. It weighs 230 to 350 g.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mostly fruit juice.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "From coastal forest to dry land, but best of all tropical forest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Most of Africa south of the Sahara, and the southwest of the Arabian Peninsula.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Eidolon helvum (straw-colored fruit bat)",
+      "url": "https://animaldiversity.org/accounts/Eidolon_helvum/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/straw-coloured-fruit-bat/photo.jpg",
+    "alt": "A group of straw-coloured fruit bats hanging from a branch",
+    "author": "Fritz Geller-Grimm",
+    "licence": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Eidolon_helvum_fg01.JPG"
+  },
+  "silhouette": {
+    "src": "/animals/straw-coloured-fruit-bat/silhouette.svg",
+    "alt": "A fruit bat with its wings spread",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/9999598f-e938-4467-8088-57ef85bffe05",
+    "of": "the Indian flying fox"
+  },
+  "sensitive": false,
+  "stories": []
+}

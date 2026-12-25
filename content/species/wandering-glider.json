@@ -1,0 +1,81 @@
+{
+  "slug": "wandering-glider",
+  "commonName": "Wandering glider",
+  "scientificName": "Pantala flavescens",
+  "gbifKey": 1427855,
+  "obisName": null,
+  "group": "insects-and-amphibians",
+  "regions": [
+    "asia",
+    "africa",
+    "australia-nz",
+    "north-america",
+    "central-south-america",
+    "pacific"
+  ],
+  "home": {
+    "center": [
+      70,
+      10
+    ],
+    "zoom": 1.5
+  },
+  "movement": {
+    "kind": "migrates",
+    "source": "wiki-glider"
+  },
+  "status": {
+    "category": "LC",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This dragonfly makes one of the longest migrations of any insect. The full journey is about 18,000 km and takes several generations. A single dragonfly may fly more than 6,000 km of it.",
+    "sources": [
+      "wiki-glider"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Up to 4.5 cm long, with a wingspan of 7.2 to 8.4 cm.",
+      "source": "wiki-glider"
+    },
+    "diet": {
+      "text": "Small flying insects such as mosquitoes, flying ants and termites.",
+      "source": "wiki-glider"
+    },
+    "habitat": {
+      "text": "Open areas such as rice fields. It breeds in pools that may dry up, and even in swimming pools.",
+      "source": "wiki-glider"
+    },
+    "range": {
+      "text": "Warm parts of the world, between about 40° north and 40° south.",
+      "source": "wiki-glider"
+    }
+  },
+  "sources": [
+    {
+      "id": "wiki-glider",
+      "publisher": "Wikipedia",
+      "title": "Pantala flavescens",
+      "url": "https://en.wikipedia.org/wiki/Pantala_flavescens",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/wandering-glider/photo.jpg",
+    "alt": "A wandering glider resting on a stem",
+    "author": "Jeevan Jose, Kerala, India",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pantala_flavescens-Kadavoor-2017-05-04-002.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/wandering-glider/silhouette.svg",
+    "alt": "A dragonfly from above",
+    "author": "Andy Wilson",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/e46b514a-3248-4fdd-8d41-91b166643a57",
+    "of": "the common whitetail"
+  },
+  "sensitive": false,
+  "stories": []
+}

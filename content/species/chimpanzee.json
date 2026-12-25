@@ -1,0 +1,75 @@
+{
+  "slug": "chimpanzee",
+  "commonName": "Chimpanzee",
+  "scientificName": "Pan troglodytes",
+  "gbifKey": 5219534,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      12,
+      3
+    ],
+    "zoom": 3.0
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Chimpanzees are close relatives of humans. A whole community shares a home range, but it splits into small parties that often travel alone. Every night each adult builds a new nest in a tree to sleep in.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "1 to 1.7 m tall when standing. Males weigh 34 to 70 kg and females 26 to 50 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Mainly ripe fruit and young leaves, plus insects, eggs and small animals.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Rainforest, mountain forest, and places where forest meets savanna.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "From West Africa to Uganda.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Pan troglodytes (chimpanzee)",
+      "url": "https://animaldiversity.org/accounts/Pan_troglodytes/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/chimpanzee/photo.jpg",
+    "alt": "A chimpanzee sitting in the forest",
+    "author": "Giles Laurent",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/chimpanzee/silhouette.svg",
+    "alt": "A chimpanzee walking on all fours",
+    "author": "Kai R. Caspar",
+    "licence": "CC BY 3.0",
+    "page": "https://www.phylopic.org/images/34f93016-ee49-428c-8504-c7c4739232bc"
+  },
+  "sensitive": true,
+  "stories": []
+}

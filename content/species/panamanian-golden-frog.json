@@ -1,0 +1,76 @@
+{
+  "slug": "panamanian-golden-frog",
+  "commonName": "Panamanian golden frog",
+  "scientificName": "Atelopus zeteki",
+  "gbifKey": 5216695,
+  "obisName": null,
+  "group": "insects-and-amphibians",
+  "regions": [
+    "central-south-america"
+  ],
+  "home": {
+    "center": [
+      -80.2,
+      8.6
+    ],
+    "zoom": 6.5
+  },
+  "movement": {
+    "kind": "local",
+    "source": "wiki-frog"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This bright frog is a national symbol of Panama, but it may be gone from the wild. Its skin holds a strong poison that keeps most enemies away. It lives by noisy streams, so it also waves its feet to signal to others.",
+    "sources": [
+      "wiki-frog"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Females are 4.5 to 6.3 cm long and males 3.5 to 4.8 cm.",
+      "source": "wiki-frog"
+    },
+    "diet": {
+      "text": "The tadpoles eat algae.",
+      "source": "wiki-frog"
+    },
+    "habitat": {
+      "text": "Streams on the slopes of mountain cloud forest.",
+      "source": "wiki-frog"
+    },
+    "range": {
+      "text": "Only west-central Panama, where it may no longer live in the wild.",
+      "source": "wiki-frog"
+    }
+  },
+  "sources": [
+    {
+      "id": "wiki-frog",
+      "publisher": "Wikipedia",
+      "title": "Panamanian golden frog",
+      "url": "https://en.wikipedia.org/wiki/Atelopus_zeteki",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/panamanian-golden-frog/photo.jpg",
+    "alt": "A yellow and black Panamanian golden frog on a leaf",
+    "author": "Brian Gratwicke",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Atelopus_zeteki1.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/panamanian-golden-frog/silhouette.svg",
+    "alt": "A toad climbing",
+    "author": "Vijay Karthick",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/91788cb7-8763-4a9d-a72d-f5991343df76",
+    "of": "the Malabar tree toad"
+  },
+  "sensitive": true,
+  "stories": []
+}

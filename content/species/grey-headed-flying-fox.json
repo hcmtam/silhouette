@@ -1,0 +1,75 @@
+{
+  "slug": "grey-headed-flying-fox",
+  "commonName": "Grey-headed flying fox",
+  "scientificName": "Pteropus poliocephalus",
+  "gbifKey": 5218655,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "australia-nz"
+  ],
+  "home": {
+    "center": [
+      149,
+      -32
+    ],
+    "zoom": 4.0
+  },
+  "movement": {
+    "kind": "seasonal",
+    "source": "adw"
+  },
+  "status": {
+    "category": "VU",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This is the largest bat in Australia, with a face like a fox. It does not use echoes to find its way, so it relies on its big eyes. Camps can hold several thousand bats, which move with the seasons to follow their food.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "23 to 29 cm long, with a wingspan of up to 1 m.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Fruit, pollen, nectar and bark.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Rainforest, woodland and swamps, and sometimes gardens.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "The east coast of Australia, from Queensland to Victoria.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Pteropus poliocephalus (gray-headed flying fox)",
+      "url": "https://animaldiversity.org/accounts/Pteropus_poliocephalus/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/grey-headed-flying-fox/photo.jpg",
+    "alt": "A grey-headed flying fox drinking nectar from a yellow flower",
+    "author": "Andrew Mercer (www.baldwhiteguy.co.nz)",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grey-headed_Flying_Fox_(IMG0526).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/grey-headed-flying-fox/silhouette.svg",
+    "alt": "A grey-headed flying fox in flight",
+    "author": "Margot Michaud",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/e4ab0438-794b-4030-8e2a-7b5c1f23bf03"
+  },
+  "sensitive": false,
+  "stories": []
+}

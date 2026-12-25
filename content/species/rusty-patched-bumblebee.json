@@ -1,0 +1,76 @@
+{
+  "slug": "rusty-patched-bumblebee",
+  "commonName": "Rusty patched bumblebee",
+  "scientificName": "Bombus affinis",
+  "gbifKey": 1340481,
+  "obisName": null,
+  "group": "insects-and-amphibians",
+  "regions": [
+    "north-america"
+  ],
+  "home": {
+    "center": [
+      -85,
+      43
+    ],
+    "zoom": 3.4
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "This bumblebee nests underground, often in an old burrow dug by a chipmunk or a mouse. One queen lays the eggs while many workers gather food. Without a steady supply of nectar, the bees quickly starve.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "Queens are 19 to 23 mm long, workers 10 to 15 mm and males 13 to 17 mm.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Nectar and pollen from flowers.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Undisturbed burrows up to 1.2 m deep, near plenty of flowers.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Once found across the eastern United States and southeastern Canada.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Bombus affinis",
+      "url": "https://animaldiversity.org/accounts/Bombus_affinis/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/rusty-patched-bumblebee/photo.jpg",
+    "alt": "A rusty patched bumblebee on a pink flower",
+    "author": "USFWS Midwest Region from United States",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rusty_Patched_Bumble_Bee_(28971822177).jpg"
+  },
+  "silhouette": {
+    "src": "/animals/rusty-patched-bumblebee/silhouette.svg",
+    "alt": "A bumblebee from the side",
+    "author": "Ferran Sayol",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/2bd1e8b6-d616-4c50-a352-7a6e61271c61",
+    "of": "the buff-tailed bumblebee"
+  },
+  "sensitive": true,
+  "stories": []
+}

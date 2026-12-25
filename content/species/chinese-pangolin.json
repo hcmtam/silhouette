@@ -1,0 +1,83 @@
+{
+  "slug": "chinese-pangolin",
+  "commonName": "Chinese pangolin",
+  "scientificName": "Manis pentadactyla",
+  "gbifKey": 5219638,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "asia"
+  ],
+  "home": {
+    "center": [
+      105,
+      26
+    ],
+    "zoom": 3.4
+  },
+  "movement": {
+    "kind": "local",
+    "source": "pangolin-gps"
+  },
+  "status": {
+    "category": "CR",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "When a pangolin is afraid, it rolls into a ball, and its hard scales protect it. It is shy, slow and active at night. Its sticky tongue is about 25 cm long, just right for reaching into ant and termite nests.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "About 60 cm long, with a tail of 18 cm.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Ants and termites.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Forest where it can dig burrows.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Nepal, northeast India, Myanmar and China.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "pangolin-gps",
+      "publisher": "Research Square (preprint)",
+      "title": "Spatial ecology of the fossorial Chinese pangolin: Addressing methodological barriers to fundamental and conservation research",
+      "url": "https://doi.org/10.21203/rs.3.rs-9556585/v1",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Manis pentadactyla (Chinese pangolin)",
+      "url": "https://animaldiversity.org/accounts/Manis_pentadactyla/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/chinese-pangolin/photo.jpg",
+    "alt": "A Chinese pangolin walking over dead leaves",
+    "author": "Yung-Lun Lin",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Manis_pentadactyla_pentadactyla_462300623.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/chinese-pangolin/silhouette.svg",
+    "alt": "A pangolin walking",
+    "author": "Steven Traver",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/f628f6fe-6e2d-4173-a20f-265dc7d2d04f",
+    "of": "the Palawan pangolin"
+  },
+  "sensitive": true,
+  "stories": []
+}

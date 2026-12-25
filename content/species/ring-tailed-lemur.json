@@ -1,0 +1,75 @@
+{
+  "slug": "ring-tailed-lemur",
+  "commonName": "Ring-tailed lemur",
+  "scientificName": "Lemur catta",
+  "gbifKey": 2436412,
+  "obisName": null,
+  "group": "primates-and-others",
+  "regions": [
+    "africa"
+  ],
+  "home": {
+    "center": [
+      45.8,
+      -23
+    ],
+    "zoom": 5.2
+  },
+  "movement": {
+    "kind": "local",
+    "source": "adw"
+  },
+  "status": {
+    "category": "EN",
+    "asOf": "2026-07-28"
+  },
+  "summary": {
+    "text": "Ring-tailed lemurs live in troops of 15 to 20, and the females are in charge. Even the lowest female ranks above the highest male. Females stay in the troop they were born into, while males move on every few years.",
+    "sources": [
+      "adw"
+    ]
+  },
+  "facts": {
+    "size": {
+      "text": "39 to 46 cm long, with a tail of 56 to 63 cm. It weighs about 2.2 kg.",
+      "source": "adw"
+    },
+    "diet": {
+      "text": "Above all tamarind fruit, plus leaves, flowers, insects and small animals.",
+      "source": "adw"
+    },
+    "habitat": {
+      "text": "Forest along rivers, dry scrub and mixed forest.",
+      "source": "adw"
+    },
+    "range": {
+      "text": "Only southern and southwestern Madagascar.",
+      "source": "adw"
+    }
+  },
+  "sources": [
+    {
+      "id": "adw",
+      "publisher": "Animal Diversity Web",
+      "title": "Lemur catta (ring-tailed lemur)",
+      "url": "https://animaldiversity.org/accounts/Lemur_catta/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "photo": {
+    "src": "/animals/ring-tailed-lemur/photo.jpg",
+    "alt": "A ring-tailed lemur carrying a young one on its back",
+    "author": "David Dennis",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ringtailed_Lemurs_in_Berenty.jpg"
+  },
+  "silhouette": {
+    "src": "/animals/ring-tailed-lemur/silhouette.svg",
+    "alt": "A ring-tailed lemur walking",
+    "author": "Ferran Sayol",
+    "licence": "CC0",
+    "page": "https://www.phylopic.org/images/8a187391-82a3-4d9b-a402-3a310bf7dc38"
+  },
+  "sensitive": true,
+  "stories": []
+}
