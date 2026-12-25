@@ -17,6 +17,8 @@ export function MapMessage({ species, filter, states, onRetry, empty, onAllYears
   const show = sourcesToShow(species, filter)
   const gbif = show.gbif && states.gbif === 'down'
   const obis = show.obis && states.obis === 'down'
+  const loading = (show.gbif && states.gbif === 'loading') || (show.obis && states.obis === 'loading')
+  const nothing = !!empty && !gbif && !obis && !loading
   const text =
     (gbif || !show.gbif) && (obis || !show.obis)
       ? "Sightings can't load right now."
@@ -24,12 +26,11 @@ export function MapMessage({ species, filter, states, onRetry, empty, onAllYears
         ? "GBIF isn't answering. Showing OBIS only."
         : obis
           ? "OBIS isn't answering. Showing GBIF only."
-          : (show.gbif && states.gbif === 'loading') || (show.obis && states.obis === 'loading')
+          : loading
             ? 'Loading sightings…'
-            : empty
+            : nothing
               ? 'No sightings for these dates.'
               : null
-  const nothing = !!empty && !gbif && !obis
   const allYears = filter.years[0] === FIRST_YEAR && filter.years[1] === LAST_YEAR
   return (
     <div className={gbif || obis || nothing ? 'message' : 'message quiet'} role="status">

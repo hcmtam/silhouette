@@ -18,6 +18,8 @@ export function SpeciesList({ list, current, onChoose }: { list: ListItem[]; cur
   const [q, setQ] = useState(NONE)
   const found = useMemo(() => findSpecies(list, q), [list, q])
   const rows = useRef<HTMLUListElement>(null)
+  const any = found.length > 0
+  const filtered = !!(q.text || q.group || q.region)
 
   // Brings the open animal into view, on arrival and when a hidden list is shown. It runs first, so no other rows count as near.
   useLayoutEffect(() => {
@@ -32,7 +34,15 @@ export function SpeciesList({ list, current, onChoose }: { list: ListItem[]; cur
     })
     size.observe(ul)
     return () => size.disconnect()
-  }, [current])
+  }, [current, any])
+
+  // A new search starts at its first animal; a cleared one goes back to the open animal.
+  useLayoutEffect(() => {
+    const ul = rows.current
+    if (!ul) return
+    if (filtered) ul.scrollTop = 0
+    else showCurrent(ul)
+  }, [q, filtered])
 
   // Marks rows as they come near, so their silhouettes load then.
   useEffect(() => {
@@ -89,7 +99,7 @@ export function SpeciesList({ list, current, onChoose }: { list: ListItem[]; cur
           </select>
         </div>
       </div>
-      {found.length ? (
+      {any ? (
         <ul className="species" ref={rows}>
           {found.map((s) => (
             <li key={s.slug}>

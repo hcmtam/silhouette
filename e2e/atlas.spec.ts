@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { globe, openAnimal, openList, standIn } from './helpers'
+import { BASE, globe, openAnimal, openList, standIn } from './helpers'
 
 test('search, open an animal, and share its filters', async ({ page }) => {
   const errors: string[] = []
@@ -76,10 +76,11 @@ test('OBIS down: GBIF still shows', async ({ page }) => {
 test('a page reads without JavaScript', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false })
   const page = await context.newPage()
-  await page.goto('http://localhost:3311/animals/tiger/')
+  await page.goto(`http://localhost:3311${BASE}/animals/tiger/`)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Tiger')
   await expect(page.getByText(/one of the largest cats/)).toBeVisible()
   await expect(page.getByRole('link', { name: /Snow leopard/ })).toBeAttached()
+  await expect(page.locator('.species .shape').first()).not.toHaveCSS('mask-image', 'none')
   await context.close()
 })
 
@@ -111,6 +112,17 @@ test('the list opens at the animal on the page', async ({ page }) => {
   await expect(page.locator('.species [aria-current]')).toBeInViewport({ ratio: 1 })
 })
 
+test('a filtered list starts at its first animal, and clearing it goes back to the open one', async ({ page }) => {
+  const { asked } = await standIn(page)
+  await openAnimal(page, '/animals/tiger/', asked)
+  await openList(page)
+  await page.getByLabel('Group').selectOption('birds')
+  await expect(page.locator('.species li').first()).toBeInViewport({ ratio: 0.95 })
+  await page.getByLabel('Search animals').fill('zzz')
+  await page.getByRole('button', { name: 'Clear filters' }).click()
+  await expect(page.locator('.species [aria-current]')).toBeInViewport({ ratio: 1 })
+})
+
 test('an animal with no recent sightings says so, and can show all years', async ({ page }) => {
   await standIn(page)
   await page.route(/occurrence\/search/, (route) =>
@@ -119,7 +131,7 @@ test('an animal with no recent sightings says so, and can show all years', async
       headers: { 'access-control-allow-origin': '*' },
     }),
   )
-  await page.goto('/animals/panamanian-golden-frog/')
+  await page.goto(`${BASE}/animals/panamanian-golden-frog/`)
   await expect(page.getByText('No sightings for these dates.')).toBeVisible()
   await page.getByRole('button', { name: 'Show all years' }).click()
   await expect(page).toHaveURL(/y=2000-2026/)

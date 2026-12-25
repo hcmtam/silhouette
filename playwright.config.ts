@@ -1,5 +1,11 @@
 import { defineConfig } from '@playwright/test'
 
+// a build for a folder is served from that folder, as GitHub Pages does
+const base = process.env.NEXT_BASE_PATH
+const site = base
+  ? `rm -rf .next/site && mkdir -p .next/site && cp -R out .next/site${base} && bunx serve .next/site`
+  : 'bunx serve out'
+
 export default defineConfig({
   testDir: './e2e',
   timeout: 40_000,
@@ -13,8 +19,8 @@ export default defineConfig({
     { name: 'phone', use: { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true } },
   ],
   webServer: {
-    command: 'bunx serve out -l 3311',
-    url: 'http://localhost:3311',
+    command: `${site} -l 3311`,
+    url: `http://localhost:3311${base ?? ''}/`,
     reuseExistingServer: !process.env.CI,
     timeout: 30_000,
   },

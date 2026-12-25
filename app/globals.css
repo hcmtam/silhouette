@@ -651,6 +651,11 @@ h2 {
 }
 /* no JavaScript: a plain page, the animal first and every other one below it */
 @media (scripting: none) {
+  .species li:not([data-near]) .shape {
+    -webkit-mask-image: var(--shape);
+    mask-image: var(--shape);
+    background: currentColor;
+  }
   html,
   body,
   .atlas {

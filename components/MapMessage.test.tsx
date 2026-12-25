@@ -42,3 +42,8 @@ it('says when no one recorded the animal in these years, and offers all years', 
   expect(screen.getByText('No sightings for these dates.')).toBeVisible()
   expect(screen.queryByRole('button')).toBeNull()
 })
+it('waits for the map before it says there is nothing', () => {
+  render(<MapMessage {...base} states={{ gbif: 'loading', obis: 'ready' }} empty onAllYears={vi.fn()} />)
+  expect(screen.getByText('Loading sightings…')).toBeVisible()
+  expect(screen.queryByRole('button')).toBeNull()
+})

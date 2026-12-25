@@ -2,7 +2,7 @@
 
 Find the animal behind the shape: a globe of wild animals, where people have recorded them, and what they are.
 
-This first version has 11 animals. The plan is 135.
+It has 135 animals, from the blue whale to the painted lady butterfly.
 
 ## What you can do
 

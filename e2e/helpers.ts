@@ -1,6 +1,9 @@
 import { readFileSync } from 'node:fs'
 import { expect, type Page } from '@playwright/test'
 
+/** The folder the site is served from, as in the build. */
+export const BASE = process.env.NEXT_BASE_PATH ?? ''
+
 type Service = 'gbif' | 'obis'
 const tile = { gbif: readFileSync('e2e/gbif.mvt'), obis: readFileSync('e2e/obis.mvt') }
 const records = {
@@ -31,7 +34,7 @@ export const globe = (page: Page) => page.locator('.maplibregl-canvas')
 
 /** The map is ready once its first sightings have been asked for. */
 export async function openAnimal(page: Page, path: string, asked: string[]) {
-  await page.goto(path)
+  await page.goto(BASE + path)
   await expect.poll(() => asked.some((u) => u.includes('.mvt'))).toBe(true)
 }
 
