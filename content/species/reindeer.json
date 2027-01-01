@@ -4,6 +4,10 @@
   "scientificName": "Rangifer tarandus",
   "gbifKey": 5220114,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42199,
+    "model": 42199
+  },
   "group": "large-herbivores",
   "regions": [
     "arctic",

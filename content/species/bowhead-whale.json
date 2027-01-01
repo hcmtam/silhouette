@@ -4,6 +4,10 @@
   "scientificName": "Balaena mysticetus",
   "gbifKey": 2440330,
   "obisName": "Balaena mysticetus",
+  "habitatMaps": {
+    "range": 74103,
+    "model": 74103
+  },
   "group": "marine-mammals",
   "regions": [
     "arctic"

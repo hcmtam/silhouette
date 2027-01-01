@@ -4,6 +4,10 @@
   "scientificName": "Lynx pardinus",
   "gbifKey": 2435261,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41975,
+    "model": 41975
+  },
   "group": "carnivores",
   "regions": [
     "europe"

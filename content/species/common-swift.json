@@ -4,6 +4,10 @@
   "scientificName": "Apus apus",
   "gbifKey": 5228676,
   "obisName": null,
+  "habitatMaps": {
+    "range": 6638,
+    "model": 6638
+  },
   "group": "birds",
   "regions": [
     "europe",

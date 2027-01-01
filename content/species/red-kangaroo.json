@@ -5,6 +5,10 @@
   "gbifName": "Macropus rufus",
   "gbifKey": 5219963,
   "obisName": null,
+  "habitatMaps": {
+    "range": 1453439,
+    "model": 1453439
+  },
   "group": "large-herbivores",
   "regions": [
     "australia-nz"

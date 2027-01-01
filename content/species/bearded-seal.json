@@ -4,6 +4,10 @@
   "scientificName": "Erignathus barbatus",
   "gbifKey": 2434816,
   "obisName": "Erignathus barbatus",
+  "habitatMaps": {
+    "range": 41720,
+    "model": 41720
+  },
   "group": "marine-mammals",
   "regions": [
     "arctic",

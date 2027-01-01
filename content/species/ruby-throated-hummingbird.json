@@ -4,6 +4,10 @@
   "scientificName": "Archilochus colubris",
   "gbifKey": 5228514,
   "obisName": null,
+  "habitatMaps": {
+    "range": 6432,
+    "model": 6432
+  },
   "group": "birds",
   "regions": [
     "north-america",

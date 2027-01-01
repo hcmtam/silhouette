@@ -4,6 +4,10 @@
   "scientificName": "Diceros bicornis",
   "gbifKey": 5220111,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43350,
+    "model": 43350
+  },
   "group": "large-herbivores",
   "regions": [
     "africa"

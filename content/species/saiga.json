@@ -4,6 +4,10 @@
   "scientificName": "Saiga tatarica",
   "gbifKey": 2441067,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42378,
+    "model": 42378
+  },
   "group": "large-herbivores",
   "regions": [
     "asia",

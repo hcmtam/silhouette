@@ -4,6 +4,10 @@
   "scientificName": "Gymnogyps californianus",
   "gbifKey": 2481920,
   "obisName": null,
+  "habitatMaps": {
+    "range": 4778,
+    "model": 4778
+  },
   "group": "birds",
   "regions": [
     "north-america"

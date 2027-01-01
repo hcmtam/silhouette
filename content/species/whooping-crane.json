@@ -4,6 +4,10 @@
   "scientificName": "Grus americana",
   "gbifKey": 2474941,
   "obisName": null,
+  "habitatMaps": {
+    "range": 34,
+    "model": 34
+  },
   "group": "birds",
   "regions": [
     "north-america"

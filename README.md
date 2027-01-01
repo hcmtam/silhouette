@@ -14,7 +14,6 @@
 
 <p align="center">
   <a href="https://github.com/hcmtam/silhouette/actions/workflows/ci.yml"><img src="https://github.com/hcmtam/silhouette/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/hcmtam/silhouette/actions/workflows/pages.yml"><img src="https://github.com/hcmtam/silhouette/actions/workflows/pages.yml/badge.svg" alt="Deploy"></a>
 </p>
 
 <br>
@@ -58,6 +57,7 @@ Click near a dot to see the records there. You can share a link to any animal, w
 |---|---|
 | **GBIF** | Sightings of every animal, live. Also the names and IUCN Red List status saved on each card. |
 | **OBIS** | Sightings of the 45 animals that use the sea, live |
+| **iNaturalist** | Two estimates of where each animal lives: an expert range map, and a computer model. Live |
 | **Wikimedia Commons** | Photos, under open licences |
 | **PhyloPic** | Silhouettes, under open licences |
 | **Natural Earth** | Land and borders |
@@ -68,7 +68,7 @@ Most facts come from [Animal Diversity Web](https://animaldiversity.org/), the r
 
 | Area | Choice | Why |
 |---|---|---|
-| App | Next.js 15 (static export), React 19, TypeScript | Every animal is a plain page, so the site can live on GitHub Pages and its cards read without JavaScript. |
+| App | Next.js 16 (static export), React 19, TypeScript | Every animal is a plain page, so the site can live on GitHub Pages and its cards read without JavaScript. |
 | Map | [MapLibre GL JS](https://maplibre.org/) 6 | An open-source globe with no access token. The land is a file in the repo, so there is no basemap service. |
 | Sightings | [GBIF](https://techdocs.gbif.org/) and [OBIS](https://api.obis.org/) map tiles | The browser asks them directly. There is no database or server to run. |
 | Content | One JSON file per animal, checked with [Zod](https://zod.dev/) | A missing source, credit or open licence stops the build. |
@@ -77,7 +77,7 @@ Most facts come from [Animal Diversity Web](https://animaldiversity.org/), the r
 ## How it's built
 
 A Next.js static export, with the facts and pictures saved in the repo and the sightings fetched live.
-Every push to `main` builds the site and publishes it to GitHub Pages ([workflow](.github/workflows/pages.yml)).
+Every push to `main` builds and tests the site, then publishes that same build to GitHub Pages ([workflow](.github/workflows/ci.yml)).
 
 ```mermaid
 flowchart LR
@@ -87,6 +87,7 @@ flowchart LR
   C --> D[Static pages]
   E[GBIF] -- live --> F[Globe in<br>the browser]
   G[OBIS] -- live --> F
+  H[iNaturalist<br>habitat maps] -- live --> F
   D --> F
 ```
 
@@ -95,14 +96,14 @@ flowchart LR
 **Every fact has a source.**
 Each fact on a card points to the source it came from, and the build stops if one points nowhere.
 A test also fails if a card lists a source it doesn't use.
-`bun run check:species` compares the saved names and Red List status with GBIF.
+`bun run check:species` compares the saved names and Red List status with GBIF, and the habitat maps' names with iNaturalist.
 
 **Two sources, never added together.**
 GBIF and OBIS hold many of the same records, so their counts are shown apart.
 When you click near a dot, a record found in both is listed once and marked as being in both.
 
 **One source can fail without the other.**
-If OBIS is down, GBIF still shows, and the page says what is missing.
+If OBIS or a habitat map is down, GBIF still shows, and the page says what is missing.
 The card stays either way, because its facts are part of the page.
 
 ## Run locally
@@ -130,10 +131,17 @@ To build for another address, set both of these:
 ### Add an animal
 
 1. Add `content/species/<slug>.json`.
+   Its `habitatMaps` are iNaturalist taxon ids. Look at both maps before saving them.
 2. Run `bun run images <slug>` to fetch its photo and silhouette and check their credits.
 3. Run `bun run check:species` to compare its name and status with GBIF.
 
 ## Data caveats
+
+**Habitat maps are estimates**, drawn in violet under the sightings to compare the two.
+
+- **The expert range** is where specialists say the animal lives. It can be out of date, or broad. 3 animals have none, so they show the model.
+- **The model** is iNaturalist's Geomodel. It learns from sightings, so it is not an independent check on them, and it adds stray patches in the wrong places. 5 animals show only the range: 3 have no model, and the axolotl's and Komodo dragon's cover most of the world.
+- **Years and months** do not change either map.
 
 Dots are reported sightings, not a count of animals.
 More dots in a place often means more people looking, not more animals.
@@ -162,7 +170,7 @@ CI runs on every push and pull request ([workflow](.github/workflows/ci.yml)).
 
 - **Unit tests (Vitest):** the filters, the GBIF and OBIS requests, and the components.
 - **Content tests (Vitest):** every animal's text length, sources and pictures.
-- **End to end (Playwright):** the built site in a real browser, with saved GBIF and OBIS answers, so a slow service can't fail a test.
+- **End to end (Playwright):** the built site in a real browser, with saved GBIF, OBIS and iNaturalist answers, so a slow service can't fail a test.
 
 ```bash
 bun run test
@@ -174,5 +182,6 @@ bun run e2e
 - **Code:** MIT. See [LICENSE](LICENSE).
 - **Photos and silhouettes:** public domain, CC0, CC BY or CC BY-SA, not the code's licence. Each animal's page credits its own.
 - **Sightings:** GBIF and OBIS records keep the licence of their source datasets.
+- **Habitat maps:** shown from iNaturalist, not copied into this repo. They keep their own terms.
 - **Land and borders:** Natural Earth, public domain.
 - **Photos in this README:** [tiger](https://commons.wikimedia.org/wiki/File:Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg) and [Arctic tern](https://commons.wikimedia.org/wiki/File:Arctic_tern_%28Sterna_paradisaea%29_Flatey_3.jpg) by Charles J. Sharp, CC BY-SA 4.0. [Giant panda](https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG) by J. Patrick Fischer, CC BY-SA 3.0. [Orca](https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg) by Robert Pittman and [blue whale](https://commons.wikimedia.org/wiki/File:Bluewhale877.jpg) by NOAA, public domain.

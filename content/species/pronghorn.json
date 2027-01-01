@@ -4,6 +4,10 @@
   "scientificName": "Antilocapra americana",
   "gbifKey": 2440902,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42429,
+    "model": 42429
+  },
   "group": "large-herbivores",
   "regions": [
     "north-america"

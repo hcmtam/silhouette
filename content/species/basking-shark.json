@@ -4,6 +4,10 @@
   "scientificName": "Cetorhinus maximus",
   "gbifKey": 2420726,
   "obisName": "Cetorhinus maximus",
+  "habitatMaps": {
+    "range": 82128,
+    "model": 82128
+  },
   "group": "fish",
   "regions": [
     "atlantic-indian",

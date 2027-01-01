@@ -4,6 +4,10 @@
   "scientificName": "Branta canadensis",
   "gbifKey": 5232437,
   "obisName": null,
+  "habitatMaps": {
+    "range": 7089,
+    "model": 7089
+  },
   "group": "birds",
   "regions": [
     "north-america",

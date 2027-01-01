@@ -4,6 +4,10 @@
   "scientificName": "Falco amurensis",
   "gbifKey": 2480998,
   "obisName": null,
+  "habitatMaps": {
+    "range": 4686,
+    "model": 4686
+  },
   "group": "birds",
   "regions": [
     "asia",

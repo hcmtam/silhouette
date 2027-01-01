@@ -4,6 +4,10 @@
   "scientificName": "Cuculus canorus",
   "gbifKey": 5231918,
   "obisName": null,
+  "habitatMaps": {
+    "range": 1907,
+    "model": 1907
+  },
   "group": "birds",
   "regions": [
     "europe",

@@ -9,6 +9,7 @@ export const sample: Species = {
   scientificName: 'Exemplum felis',
   gbifKey: 1,
   obisName: null,
+  habitatMaps: { range: 101, model: 102 },
   group: 'carnivores',
   regions: ['asia'],
   home: { center: [80, 22], zoom: 3 },

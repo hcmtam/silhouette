@@ -4,6 +4,10 @@
   "scientificName": "Panthera tigris",
   "gbifKey": 5219416,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41967,
+    "model": 41967
+  },
   "group": "carnivores",
   "regions": [
     "asia"

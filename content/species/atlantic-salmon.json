@@ -4,6 +4,10 @@
   "scientificName": "Salmo salar",
   "gbifKey": 7595433,
   "obisName": "Salmo salar",
+  "habitatMaps": {
+    "range": 48648,
+    "model": 48648
+  },
   "group": "fish",
   "regions": [
     "europe",

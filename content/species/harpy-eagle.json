@@ -4,6 +4,10 @@
   "scientificName": "Harpia harpyja",
   "gbifKey": 2480516,
   "obisName": null,
+  "habitatMaps": {
+    "range": 5321,
+    "model": 5321
+  },
   "group": "birds",
   "regions": [
     "central-south-america"

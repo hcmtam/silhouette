@@ -4,6 +4,10 @@
   "scientificName": "Mola mola",
   "gbifKey": 5213725,
   "obisName": "Mola mola",
+  "habitatMaps": {
+    "range": null,
+    "model": 49601
+  },
   "group": "fish",
   "regions": [
     "atlantic-indian",

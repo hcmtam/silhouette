@@ -4,6 +4,10 @@
   "scientificName": "Alces alces",
   "gbifKey": 2440940,
   "obisName": null,
+  "habitatMaps": {
+    "range": 522193,
+    "model": 522193
+  },
   "group": "large-herbivores",
   "regions": [
     "north-america",

@@ -4,6 +4,10 @@
   "scientificName": "Pygoscelis adeliae",
   "gbifKey": 2481663,
   "obisName": "Pygoscelis adeliae",
+  "habitatMaps": {
+    "range": 3810,
+    "model": 3810
+  },
   "group": "birds",
   "regions": [
     "antarctica"

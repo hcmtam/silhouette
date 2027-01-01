@@ -4,6 +4,10 @@
   "scientificName": "Delphinapterus leucas",
   "gbifKey": 5220003,
   "obisName": "Delphinapterus leucas",
+  "habitatMaps": {
+    "range": 41461,
+    "model": 41461
+  },
   "group": "marine-mammals",
   "regions": [
     "arctic",

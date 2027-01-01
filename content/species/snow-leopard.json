@@ -5,6 +5,10 @@
   "gbifKey": 2435238,
   "gbifName": "Uncia uncia",
   "obisName": null,
+  "habitatMaps": {
+    "range": 74831,
+    "model": 74831
+  },
   "group": "carnivores",
   "regions": [
     "asia"

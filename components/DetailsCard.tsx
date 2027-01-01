@@ -1,12 +1,8 @@
-'use client'
-import { useEffect } from 'react'
 import { asset } from '@/lib/asset'
 import { sightingDate } from '@/lib/date'
-import { sourcesToShow, type MapFilter } from '@/lib/filters'
-import type { Fetcher } from '@/lib/sightings'
 import { MOVEMENTS, STATUSES, licenceUrl, type Picture, type Species } from '@/lib/types'
+import { Records } from './Records'
 import { Shape } from './Shape'
-import { useCounts, type Count } from './useCounts'
 
 const FACTS = [
   ['size', 'Size'],
@@ -14,13 +10,6 @@ const FACTS = [
   ['habitat', 'Habitat'],
   ['range', 'Where it lives'],
 ] as const
-
-const total = (name: string, n: Count) =>
-  typeof n === 'number' ? (
-    <li>
-      {name}: {n.toLocaleString('en-GB')} {n === 1 ? 'record' : 'records'}
-    </li>
-  ) : null
 
 const credit = (what: string, p: Picture) => (
   <>
@@ -39,14 +28,9 @@ const credit = (what: string, p: Picture) => (
   </>
 )
 
-type Props = { species: Species; filter: MapFilter; retry?: number; fetcher?: Fetcher; onEmpty?: (empty: boolean) => void }
-
-export function DetailsCard({ species: s, filter, retry, fetcher, onEmpty }: Props) {
-  const counts = useCounts(s, filter, fetcher, retry)
+/** What is known about one animal. All of it is in the page; only its records are looked up in the browser. */
+export function DetailsCard({ species: s }: { species: Species }) {
   const statusPage = s.sources.find((x) => x.id === s.status.source)?.url ?? `https://www.gbif.org/species/${s.gbifKey}`
-  const show = sourcesToShow(s, filter)
-  const empty = (!show.gbif || counts.gbif === 0) && (!show.obis || counts.obis === 0)
-  useEffect(() => onEmpty?.(empty), [onEmpty, empty])
   /** A small number that opens the source; the same number is in the list below. */
   const cite = (id: string) => {
     const i = s.sources.findIndex((x) => x.id === id)
@@ -67,7 +51,7 @@ export function DetailsCard({ species: s, filter, retry, fetcher, onEmpty }: Pro
     )
   }
   return (
-    <article className="details" key={s.slug}>
+    <article className="details">
       <figure className="reveal">
         {/* eslint-disable-next-line @next/next/no-img-element -- a static site has no image server */}
         <img src={asset(s.photo.src)} alt={s.photo.alt} />
@@ -110,14 +94,7 @@ export function DetailsCard({ species: s, filter, retry, fetcher, onEmpty }: Pro
           </dd>
         </div>
       </dl>
-      <section aria-label="Records" className="records">
-        <ul>
-          {show.gbif && total('GBIF', counts.gbif)}
-          {show.obis && total('OBIS', counts.obis)}
-        </ul>
-        {show.gbif && typeof counts.gbif === 'number' && counts.gbif < 100 && <p>Few public records.</p>}
-        {s.sensitive && <p>Locations may be blurred to protect this animal.</p>}
-      </section>
+      <Records slug={s.slug} sensitive={s.sensitive} />
       {s.stories.map((x) => (
         <a key={x.url} className="story" href={x.url}>
           {x.label}

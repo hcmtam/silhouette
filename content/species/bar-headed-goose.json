@@ -4,6 +4,10 @@
   "scientificName": "Anser indicus",
   "gbifKey": 2498035,
   "obisName": null,
+  "habitatMaps": {
+    "range": 7008,
+    "model": 7008
+  },
   "group": "birds",
   "regions": [
     "asia"

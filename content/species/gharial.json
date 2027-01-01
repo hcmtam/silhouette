@@ -4,6 +4,10 @@
   "scientificName": "Gavialis gangeticus",
   "gbifKey": 2441360,
   "obisName": null,
+  "habitatMaps": {
+    "range": 116523,
+    "model": 116523
+  },
   "group": "reptiles",
   "regions": [
     "asia"

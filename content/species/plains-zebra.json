@@ -4,6 +4,10 @@
   "scientificName": "Equus quagga",
   "gbifKey": 2440892,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43335,
+    "model": 43335
+  },
   "group": "large-herbivores",
   "regions": [
     "africa"

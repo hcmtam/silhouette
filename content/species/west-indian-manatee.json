@@ -4,6 +4,10 @@
   "scientificName": "Trichechus manatus",
   "gbifKey": 2435296,
   "obisName": "Trichechus manatus",
+  "habitatMaps": {
+    "range": 46316,
+    "model": 46316
+  },
   "group": "marine-mammals",
   "regions": [
     "north-america",

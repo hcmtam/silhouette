@@ -4,6 +4,10 @@
   "scientificName": "Odobenus rosmarus",
   "gbifKey": 5218819,
   "obisName": "Odobenus rosmarus",
+  "habitatMaps": {
+    "range": 41766,
+    "model": 41766
+  },
   "group": "marine-mammals",
   "regions": [
     "arctic",

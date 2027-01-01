@@ -1,10 +1,10 @@
 'use client'
 import { FIRST_YEAR, LAST_YEAR, sourcesToShow, type MapFilter } from '@/lib/filters'
-import type { Species } from '@/lib/types'
-import type { SourceStates } from './Globe'
+import type { MapSpecies } from '@/lib/types'
+import type { SourceStates } from './sourceHealth'
 
 type Props = {
-  species: Species
+  species: Pick<MapSpecies, 'obisName'>
   filter: MapFilter
   states: SourceStates
   onRetry: () => void

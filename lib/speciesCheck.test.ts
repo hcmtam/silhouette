@@ -1,5 +1,5 @@
 import { tiger } from './fixtures/species'
-import { compareSpecies, newerRedList } from './speciesCheck'
+import { compareHabitat, compareSpecies, newerRedList } from './speciesCheck'
 
 const live = { acceptedKey: tiger.gbifKey, name: tiger.scientificName, category: 'EN' }
 
@@ -33,4 +33,12 @@ describe('newerRedList', () => {
     const own = { ...tiger, status: { ...tiger.status, asOf: '2026-12-03', source: 'one' } }
     expect(newerRedList([tiger, own], '2026-12-01T00:00:00.000+00:00')).toHaveLength(1)
   })
+})
+
+it('notices a habitat map of another animal', () => {
+  const names = new Map([
+    [101, 'Panthera tigris'],
+    [102, 'Panthera leo'],
+  ])
+  expect(compareHabitat(tiger, names)).toEqual(['Tiger: habitat map 102 should be Panthera tigris, iNaturalist has Panthera leo'])
 })

@@ -4,6 +4,11 @@
   "scientificName": "Chelonoidis porteri",
   "gbifKey": 8305340,
   "obisName": null,
+  "habitatMaps": {
+    "range": 1367386,
+    "model": null,
+    "name": "Chelonoidis niger porteri"
+  },
   "group": "reptiles",
   "regions": [
     "central-south-america",

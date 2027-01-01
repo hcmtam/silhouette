@@ -4,6 +4,10 @@
   "scientificName": "Myrmecophaga tridactyla",
   "gbifKey": 2436346,
   "obisName": null,
+  "habitatMaps": {
+    "range": 47107,
+    "model": 47107
+  },
   "group": "primates-and-others",
   "regions": [
     "central-south-america"

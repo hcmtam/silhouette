@@ -4,6 +4,10 @@
   "scientificName": "Ornithorhynchus anatinus",
   "gbifKey": 2433376,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43236,
+    "model": 43236
+  },
   "group": "primates-and-others",
   "regions": [
     "australia-nz"

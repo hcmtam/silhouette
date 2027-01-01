@@ -4,6 +4,10 @@
   "scientificName": "Dugong dugon",
   "gbifKey": 9729967,
   "obisName": "Dugong dugon",
+  "habitatMaps": {
+    "range": 46311,
+    "model": 46311
+  },
   "group": "marine-mammals",
   "regions": [
     "australia-nz",

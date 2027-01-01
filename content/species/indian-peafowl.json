@@ -4,6 +4,10 @@
   "scientificName": "Pavo cristatus",
   "gbifKey": 9451184,
   "obisName": null,
+  "habitatMaps": {
+    "range": 1204,
+    "model": 1204
+  },
   "group": "birds",
   "regions": [
     "asia"

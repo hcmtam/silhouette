@@ -4,6 +4,10 @@
   "scientificName": "Connochaetes taurinus",
   "gbifKey": 2441105,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42280,
+    "model": 42280
+  },
   "group": "large-herbivores",
   "regions": [
     "africa"

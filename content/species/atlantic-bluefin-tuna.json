@@ -4,6 +4,10 @@
   "scientificName": "Thunnus thynnus",
   "gbifKey": 2373980,
   "obisName": "Thunnus thynnus",
+  "habitatMaps": {
+    "range": 114126,
+    "model": 114126
+  },
   "group": "fish",
   "regions": [
     "atlantic-indian",

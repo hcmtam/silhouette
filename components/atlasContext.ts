@@ -1,18 +1,14 @@
 import { createContext, useContext } from 'react'
-import { DEFAULT_FILTER, type MapFilter } from '@/lib/filters'
-import type { Species } from '@/lib/types'
+import type { MapSpecies } from '@/lib/types'
+import { NO_COUNTS, type Counts } from './useCounts'
 
-export type Shown = { species: Species; home: boolean }
+export type Shown = { species: MapSpecies; home: boolean }
+
 /** What a page shares with the globe around it. */
 export const AtlasContext = createContext<{
-  filter: MapFilter
-  retry: number
+  /** The slug of the animal on the globe. */
+  shown: string | null
+  counts: Counts
   show: (s: Shown) => void
-  setEmpty: (empty: boolean) => void
-}>({
-  filter: DEFAULT_FILTER,
-  retry: 0,
-  show: () => {},
-  setEmpty: () => {},
-})
+}>({ shown: null, counts: NO_COUNTS, show: () => {} })
 export const useAtlas = () => useContext(AtlasContext)

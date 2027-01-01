@@ -1,6 +1,6 @@
 import { DEFAULT_FILTER } from '@/lib/filters'
 import { orca, tiger } from '@/lib/fixtures/species'
-import { sightingLayers } from './globeLayers'
+import { habitatLayer, sightingLayers } from './globeLayers'
 
 const july = { ...DEFAULT_FILTER, month: 7 }
 
@@ -27,4 +27,12 @@ describe('sightingLayers', () => {
     expect(layers.every((l) => l.type === 'fill' && l['source-layer'] === 'grid')).toBe(true)
     expect(JSON.stringify(layers)).toContain('"doc_count"')
   })
+})
+
+it('draws a habitat map as pictures, credited to iNaturalist', () => {
+  for (const kind of ['range', 'model'] as const) {
+    const { source, layer } = habitatLayer({ kind, id: 5 })
+    expect(source).toMatchObject({ type: 'raster', attribution: 'iNaturalist' })
+    expect(layer).toMatchObject({ id: 'habitat', type: 'raster', source: 'habitat' })
+  }
 })

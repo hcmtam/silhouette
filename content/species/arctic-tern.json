@@ -4,6 +4,10 @@
   "scientificName": "Sterna paradisaea",
   "gbifKey": 5229230,
   "obisName": "Sterna paradisaea",
+  "habitatMaps": {
+    "range": 4449,
+    "model": 4449
+  },
   "group": "birds",
   "regions": [
     "arctic",

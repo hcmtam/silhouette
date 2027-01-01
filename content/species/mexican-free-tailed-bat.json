@@ -4,6 +4,10 @@
   "scientificName": "Tadarida brasiliensis",
   "gbifKey": 2433011,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41301,
+    "model": 41301
+  },
   "group": "primates-and-others",
   "regions": [
     "north-america",

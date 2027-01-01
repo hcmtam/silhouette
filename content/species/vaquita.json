@@ -4,6 +4,10 @@
   "scientificName": "Phocoena sinus",
   "gbifKey": 2440665,
   "obisName": "Phocoena sinus",
+  "habitatMaps": {
+    "range": 41443,
+    "model": null
+  },
   "group": "marine-mammals",
   "regions": [
     "north-america",

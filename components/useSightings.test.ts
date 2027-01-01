@@ -11,7 +11,7 @@ const serve = (g: () => Response, o: () => Response) => vi.fn(async (u: string) 
 const down = () => json({}, 500)
 
 it('is idle until a place is picked', () => {
-  const { result } = renderHook(() => useSightings(orca, DEFAULT_FILTER, null, serve(gbif, obis)))
+  const { result } = renderHook(() => useSightings(orca, DEFAULT_FILTER, null, 0, serve(gbif, obis)))
   expect(result.current).toEqual({ state: 'idle', items: [] })
 })
 it.each([
@@ -21,7 +21,7 @@ it.each([
   ['a failure when both fail', down, down, 'failed', []],
 ] as const)('gives %s', async (_, g, o, state, ids) => {
   const fetcher = serve(g, o)
-  const { result } = renderHook(() => useSightings(orca, DEFAULT_FILTER, near, fetcher))
+  const { result } = renderHook(() => useSightings(orca, DEFAULT_FILTER, near, 0, fetcher))
   expect(result.current.state).toBe('loading')
   await waitFor(() => expect(result.current.state).toBe(state))
   expect(result.current.items.map((s) => s.id)).toEqual(ids)
@@ -31,7 +31,7 @@ it('keeps this animal’s records when a late answer comes for the one before', 
   const fetcher = vi.fn((u: string) =>
     u.includes(String(tiger.gbifKey)) ? new Promise<Response>((r) => (late = r)) : serve(gbif, obis)(u),
   )
-  const { result, rerender } = renderHook(({ s }) => useSightings(s, DEFAULT_FILTER, near, fetcher), {
+  const { result, rerender } = renderHook(({ s }) => useSightings(s, DEFAULT_FILTER, near, 0, fetcher), {
     initialProps: { s: tiger },
   })
   rerender({ s: orca })
@@ -42,7 +42,7 @@ it('keeps this animal’s records when a late answer comes for the one before', 
 it('asks again on another attempt', async () => {
   let up = false
   const fetcher = vi.fn(async (u: string) => (up ? serve(gbif, obis)(u) : down()))
-  const { result, rerender } = renderHook(({ n }) => useSightings(tiger, DEFAULT_FILTER, near, fetcher, n), {
+  const { result, rerender } = renderHook(({ n }) => useSightings(tiger, DEFAULT_FILTER, near, n, fetcher), {
     initialProps: { n: 0 },
   })
   await waitFor(() => expect(result.current.state).toBe('failed'))

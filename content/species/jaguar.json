@@ -4,6 +4,10 @@
   "scientificName": "Panthera onca",
   "gbifKey": 5219426,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41970,
+    "model": 41970
+  },
   "group": "carnivores",
   "regions": [
     "central-south-america",

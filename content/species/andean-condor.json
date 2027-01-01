@@ -4,6 +4,10 @@
   "scientificName": "Vultur gryphus",
   "gbifKey": 2481907,
   "obisName": null,
+  "habitatMaps": {
+    "range": 4747,
+    "model": 4747
+  },
   "group": "birds",
   "regions": [
     "central-south-america"

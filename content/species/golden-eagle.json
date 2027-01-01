@@ -4,6 +4,10 @@
   "scientificName": "Aquila chrysaetos",
   "gbifKey": 2480506,
   "obisName": null,
+  "habitatMaps": {
+    "range": 5074,
+    "model": 5074
+  },
   "group": "birds",
   "regions": [
     "north-america",

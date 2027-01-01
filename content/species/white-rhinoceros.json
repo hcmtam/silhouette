@@ -4,6 +4,10 @@
   "scientificName": "Ceratotherium simum",
   "gbifKey": 2440880,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43348,
+    "model": 43348
+  },
   "group": "large-herbivores",
   "regions": [
     "africa"

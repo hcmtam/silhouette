@@ -4,6 +4,10 @@
   "scientificName": "Ailuropoda melanoleuca",
   "gbifKey": 2433399,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41659,
+    "model": 41659
+  },
   "group": "carnivores",
   "regions": [
     "asia"

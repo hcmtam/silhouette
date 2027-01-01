@@ -4,6 +4,10 @@
   "scientificName": "Balaenoptera musculus",
   "gbifKey": 2440735,
   "obisName": "Balaenoptera musculus",
+  "habitatMaps": {
+    "range": 41553,
+    "model": 41553
+  },
   "group": "marine-mammals",
   "regions": [
     "pacific",

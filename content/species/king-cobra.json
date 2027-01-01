@@ -4,6 +4,10 @@
   "scientificName": "Ophiophagus hannah",
   "gbifKey": 2469850,
   "obisName": null,
+  "habitatMaps": {
+    "range": 30472,
+    "model": 30472
+  },
   "group": "reptiles",
   "regions": [
     "asia"

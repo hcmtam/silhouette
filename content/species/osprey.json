@@ -4,6 +4,10 @@
   "scientificName": "Pandion haliaetus",
   "gbifKey": 2480726,
   "obisName": null,
+  "habitatMaps": {
+    "range": 116999,
+    "model": 116999
+  },
   "group": "birds",
   "regions": [
     "north-america",

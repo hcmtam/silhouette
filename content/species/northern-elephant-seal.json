@@ -4,6 +4,10 @@
   "scientificName": "Mirounga angustirostris",
   "gbifKey": 2434813,
   "obisName": "Mirounga angustirostris",
+  "habitatMaps": {
+    "range": 41728,
+    "model": 41728
+  },
   "group": "marine-mammals",
   "regions": [
     "north-america",

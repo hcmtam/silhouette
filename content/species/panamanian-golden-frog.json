@@ -4,6 +4,10 @@
   "scientificName": "Atelopus zeteki",
   "gbifKey": 5216695,
   "obisName": null,
+  "habitatMaps": {
+    "range": 21723,
+    "model": 21723
+  },
   "group": "insects-and-amphibians",
   "regions": [
     "central-south-america"

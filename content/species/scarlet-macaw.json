@@ -4,6 +4,10 @@
   "scientificName": "Ara macao",
   "gbifKey": 5959227,
   "obisName": null,
+  "habitatMaps": {
+    "range": 19022,
+    "model": 19022
+  },
   "group": "birds",
   "regions": [
     "central-south-america"

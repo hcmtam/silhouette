@@ -4,6 +4,10 @@
   "scientificName": "Mobula birostris",
   "gbifKey": 9548142,
   "obisName": "Mobula birostris",
+  "habitatMaps": {
+    "range": 623966,
+    "model": 623966
+  },
   "group": "fish",
   "regions": [
     "pacific",

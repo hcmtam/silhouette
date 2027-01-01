@@ -4,6 +4,10 @@
   "scientificName": "Loxodonta cyclotis",
   "gbifKey": 2435349,
   "obisName": null,
+  "habitatMaps": {
+    "range": 357910,
+    "model": 357910
+  },
   "group": "large-herbivores",
   "regions": [
     "africa"

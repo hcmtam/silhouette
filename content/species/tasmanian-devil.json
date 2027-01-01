@@ -4,6 +4,10 @@
   "scientificName": "Sarcophilus harrisii",
   "gbifKey": 2435451,
   "obisName": null,
+  "habitatMaps": {
+    "range": 40232,
+    "model": 40232
+  },
   "group": "carnivores",
   "regions": [
     "australia-nz"

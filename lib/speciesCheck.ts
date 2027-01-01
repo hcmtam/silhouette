@@ -20,3 +20,13 @@ export function newerRedList(all: Species[], published: string): string[] {
   const copied = all.filter((s) => !s.status.source) // the others follow a newer announcement
   return copied.some((s) => s.status.asOf >= day) ? [] : [`GBIF has a newer Red List, from ${day}: check every status again`]
 }
+
+/** One line for each habitat map that iNaturalist keeps under another animal's name. */
+export function compareHabitat(s: Species, names: Map<number, string>): string[] {
+  const { range, model, name = s.scientificName } = s.habitatMaps
+  return [...new Set([range, model])].flatMap((id) =>
+    id === null || names.get(id) === name
+      ? []
+      : [`${s.commonName}: habitat map ${id} should be ${name}, iNaturalist has ${names.get(id) ?? 'none'}`],
+  )
+}

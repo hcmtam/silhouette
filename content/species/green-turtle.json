@@ -4,6 +4,10 @@
   "scientificName": "Chelonia mydas",
   "gbifKey": 2442225,
   "obisName": "Chelonia mydas",
+  "habitatMaps": {
+    "range": 39659,
+    "model": 39659
+  },
   "group": "reptiles",
   "regions": [
     "pacific",

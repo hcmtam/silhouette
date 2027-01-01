@@ -4,6 +4,10 @@
   "scientificName": "Selasphorus rufus",
   "gbifKey": 2476855,
   "obisName": null,
+  "habitatMaps": {
+    "range": 6363,
+    "model": 6363
+  },
   "group": "birds",
   "regions": [
     "north-america",

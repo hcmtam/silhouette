@@ -1,15 +1,17 @@
-import { act, render, waitFor } from '@testing-library/react'
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { DEFAULT_FILTER } from '@/lib/filters'
 import { orca, tiger } from '@/lib/fixtures/species'
 import { Globe } from './Globe'
 
 type Handler = (e: Record<string, unknown>) => void
-const { maps, FakeMap } = vi.hoisted(() => {
+const { maps, broken, FakeMap } = vi.hoisted(() => {
+  const broken = { now: false }
   const maps: InstanceType<typeof FakeMap>[] = []
   class FakeMap {
     on_: Record<string, Handler[]> = {}
     sources: Record<string, unknown> = {}
     layers: string[] = []
+    under: Record<string, string> = {}
     flyTo = vi.fn()
     jumpTo = vi.fn()
     remove = vi.fn()
@@ -17,6 +19,7 @@ const { maps, FakeMap } = vi.hoisted(() => {
     allLoaded = false
     canvas = document.createElement('canvas')
     constructor(public options: Record<string, unknown>) {
+      if (broken.now) throw new Error('no WebGL')
       maps.push(this)
     }
     on(name: string, fn: Handler) {
@@ -35,7 +38,8 @@ const { maps, FakeMap } = vi.hoisted(() => {
     getSource(id: string) {
       return this.sources[id]
     }
-    addLayer(l: { id: string }) {
+    addLayer(l: { id: string }, before?: string) {
+      if (before) this.under[l.id] = before
       this.layers.push(l.id)
     }
     removeLayer(id: string) {
@@ -60,7 +64,7 @@ const { maps, FakeMap } = vi.hoisted(() => {
       return this.canvas
     }
   }
-  return { maps, FakeMap }
+  return { maps, broken, FakeMap }
 })
 vi.mock('maplibre-gl', () => ({ Map: FakeMap, NavigationControl: class {}, setWorkerUrl: vi.fn() }))
 
@@ -70,7 +74,17 @@ const motion = (reduce: boolean) => {
   })) as unknown as typeof window.matchMedia
 }
 const open = async (props: Partial<Parameters<typeof Globe>[0]> = {}) => {
-  const all = { species: tiger, filter: DEFAULT_FILTER, turning: false, onPick: vi.fn(), onState: vi.fn(), retry: 0, ...props }
+  const all = {
+    species: tiger,
+    filter: DEFAULT_FILTER,
+    turning: false,
+    onPick: vi.fn(),
+    onState: vi.fn(),
+    retry: 0,
+    habitat: null,
+    onHabitat: vi.fn(),
+    ...props,
+  }
   const view = render(<Globe {...all} />)
   await waitFor(() => expect(maps).toHaveLength(1))
   act(() => maps[0].fire('load'))
@@ -79,6 +93,8 @@ const open = async (props: Partial<Parameters<typeof Globe>[0]> = {}) => {
 
 beforeEach(() => {
   maps.length = 0
+  broken.now = false
+  vi.restoreAllMocks()
   motion(false)
 })
 
@@ -182,4 +198,62 @@ it('cleans up', async () => {
   const { map, unmount } = await open()
   unmount()
   expect(map.remove).toHaveBeenCalled()
+})
+
+it('says so when the globe cannot be drawn', async () => {
+  broken.now = true
+  render(
+    <Globe
+      species={tiger}
+      filter={DEFAULT_FILTER}
+      turning={false}
+      onPick={vi.fn()}
+      onState={vi.fn()}
+      retry={0}
+      habitat={null}
+      onHabitat={vi.fn()}
+    />,
+  )
+  expect(await screen.findByText(/The globe can’t be drawn here/)).toBeVisible()
+})
+
+it('turns once the flight is over, until it is touched', async () => {
+  vi.useFakeTimers({
+    shouldAdvanceTime: true,
+    toFake: ['setTimeout', 'clearTimeout', 'requestAnimationFrame', 'cancelAnimationFrame'],
+  })
+  try {
+    const { map, container } = await open({ turning: true })
+    act(() => void vi.advanceTimersByTime(2000))
+    expect(map.jumpTo).not.toHaveBeenCalled()
+    act(() => void vi.advanceTimersByTime(1000))
+    expect(map.jumpTo).toHaveBeenCalled()
+    fireEvent.pointerDown(container.querySelector('.globe-map')!)
+    map.jumpTo.mockClear()
+    act(() => void vi.advanceTimersByTime(1000))
+    expect(map.jumpTo).not.toHaveBeenCalled()
+  } finally {
+    vi.useRealTimers()
+  }
+})
+
+describe('the habitat map', () => {
+  it('goes under the coast, and leaves the sightings alone when it changes', async () => {
+    const { map, again } = await open({ habitat: { kind: 'range', id: 1 } })
+    expect(map.under.habitat).toBe('coast')
+    const sightings = map.sources.gbif
+    const before = map.sources.habitat
+    again({ habitat: { kind: 'model', id: 2 } })
+    expect(map.sources.habitat).not.toBe(before)
+    expect(map.sources.gbif).toBe(sightings)
+    again({ habitat: null })
+    expect(map.sources.habitat).toBeUndefined()
+    expect(map.layers).not.toContain('habitat')
+  })
+  it('can fail without the sightings', async () => {
+    const { map, onHabitat, onState } = await open({ habitat: { kind: 'range', id: 1 } })
+    for (let i = 0; i < 3; i++) act(() => map.fire('error', { sourceId: 'habitat' }))
+    expect(onHabitat).toHaveBeenLastCalledWith('down')
+    expect(onState).toHaveBeenLastCalledWith({ gbif: 'loading', obis: 'loading' })
+  })
 })

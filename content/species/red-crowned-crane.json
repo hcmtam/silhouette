@@ -4,6 +4,10 @@
   "scientificName": "Grus japonensis",
   "gbifKey": 2474944,
   "obisName": null,
+  "habitatMaps": {
+    "range": 39,
+    "model": 39
+  },
   "group": "birds",
   "regions": [
     "asia"

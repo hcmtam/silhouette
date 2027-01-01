@@ -4,6 +4,10 @@
   "scientificName": "Spheniscus demersus",
   "gbifKey": 5229384,
   "obisName": "Spheniscus demersus",
+  "habitatMaps": {
+    "range": 3813,
+    "model": 3813
+  },
   "group": "birds",
   "regions": [
     "africa",

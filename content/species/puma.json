@@ -4,6 +4,10 @@
   "scientificName": "Puma concolor",
   "gbifKey": 2435099,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42007,
+    "model": 42007
+  },
   "group": "carnivores",
   "regions": [
     "north-america",

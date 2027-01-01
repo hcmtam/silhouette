@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { Atlas } from '@/components/Atlas'
-import type { ListItem } from '@/lib/filters'
+import { listItem } from '@/lib/filters'
 import { allSpecies } from '@/lib/species'
 import './globals.css'
 
@@ -12,19 +12,10 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: '#07090c' }
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  const list: ListItem[] = allSpecies().map(({ slug, commonName, scientificName, group, regions, status, silhouette }) => ({
-    slug,
-    commonName,
-    scientificName,
-    group,
-    regions,
-    status,
-    silhouette,
-  }))
   return (
     <html lang="en">
       <body>
-        <Atlas list={list}>{children}</Atlas>
+        <Atlas list={allSpecies().map(listItem)}>{children}</Atlas>
       </body>
     </html>
   )

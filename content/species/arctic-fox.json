@@ -4,6 +4,10 @@
   "scientificName": "Vulpes lagopus",
   "gbifKey": 5219303,
   "obisName": "Vulpes lagopus",
+  "habitatMaps": {
+    "range": 233598,
+    "model": 233598
+  },
   "group": "carnivores",
   "regions": [
     "arctic",

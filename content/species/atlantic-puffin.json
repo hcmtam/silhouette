@@ -4,6 +4,10 @@
   "scientificName": "Fratercula arctica",
   "gbifKey": 2481353,
   "obisName": "Fratercula arctica",
+  "habitatMaps": {
+    "range": 4504,
+    "model": 4504
+  },
   "group": "birds",
   "regions": [
     "europe",

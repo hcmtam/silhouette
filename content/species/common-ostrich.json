@@ -4,6 +4,10 @@
   "scientificName": "Struthio camelus",
   "gbifKey": 2495150,
   "obisName": null,
+  "habitatMaps": {
+    "range": 20526,
+    "model": 20526
+  },
   "group": "birds",
   "regions": [
     "africa"

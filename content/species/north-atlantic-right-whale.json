@@ -4,6 +4,10 @@
   "scientificName": "Eubalaena glacialis",
   "gbifKey": 2440339,
   "obisName": "Eubalaena glacialis",
+  "habitatMaps": {
+    "range": 41570,
+    "model": 41570
+  },
   "group": "marine-mammals",
   "regions": [
     "north-america",

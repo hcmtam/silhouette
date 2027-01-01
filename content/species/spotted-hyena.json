@@ -4,6 +4,10 @@
   "scientificName": "Crocuta crocuta",
   "gbifKey": 5218781,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41886,
+    "model": 41886
+  },
   "group": "carnivores",
   "regions": [
     "africa"

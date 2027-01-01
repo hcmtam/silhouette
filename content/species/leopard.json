@@ -4,6 +4,10 @@
   "scientificName": "Panthera pardus",
   "gbifKey": 5219436,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41963,
+    "model": 41963
+  },
   "group": "carnivores",
   "regions": [
     "africa",

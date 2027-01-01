@@ -4,6 +4,10 @@
   "scientificName": "Pusa hispida",
   "gbifKey": 5219369,
   "obisName": "Pusa hispida",
+  "habitatMaps": {
+    "range": 41691,
+    "model": 41691
+  },
   "group": "marine-mammals",
   "regions": [
     "arctic",

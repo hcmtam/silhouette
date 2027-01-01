@@ -4,6 +4,10 @@
   "scientificName": "Amblyrhynchus cristatus",
   "gbifKey": 5224602,
   "obisName": "Amblyrhynchus cristatus",
+  "habitatMaps": {
+    "range": 35347,
+    "model": 35347
+  },
   "group": "reptiles",
   "regions": [
     "central-south-america",

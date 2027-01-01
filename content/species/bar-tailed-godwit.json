@@ -4,6 +4,10 @@
   "scientificName": "Limosa lapponica",
   "gbifKey": 2481681,
   "obisName": null,
+  "habitatMaps": {
+    "range": 3951,
+    "model": 3951
+  },
   "group": "birds",
   "regions": [
     "australia-nz",

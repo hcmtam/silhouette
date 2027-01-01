@@ -4,6 +4,10 @@
   "scientificName": "Calidris pygmaea",
   "gbifKey": 10658506,
   "obisName": null,
+  "habitatMaps": {
+    "range": 979640,
+    "model": 979640
+  },
   "group": "birds",
   "regions": [
     "asia",

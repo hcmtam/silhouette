@@ -4,6 +4,10 @@
   "scientificName": "Bombus affinis",
   "gbifKey": 1340481,
   "obisName": null,
+  "habitatMaps": {
+    "range": 121519,
+    "model": 121519
+  },
   "group": "insects-and-amphibians",
   "regions": [
     "north-america"

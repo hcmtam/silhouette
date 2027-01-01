@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from '@testing-library/react'
-import { DEFAULT_FILTER } from '@/lib/filters'
+import { DEFAULT_FILTER, FIRST_YEAR, LAST_YEAR } from '@/lib/filters'
 import { orca, tiger } from '@/lib/fixtures/species'
 import { MapMessage } from './MapMessage'
 
@@ -37,7 +37,7 @@ it('says when no one recorded the animal in these years, and offers all years', 
   expect(screen.getByText('No sightings for these dates.')).toBeVisible()
   fireEvent.click(screen.getByRole('button', { name: 'Show all years' }))
   expect(onAllYears).toHaveBeenCalled()
-  const all = { ...DEFAULT_FILTER, years: [2000, 2026] as [number, number] }
+  const all = { ...DEFAULT_FILTER, years: [FIRST_YEAR, LAST_YEAR] as [number, number] }
   rerender(<MapMessage {...base} filter={all} states={states} empty onAllYears={onAllYears} />)
   expect(screen.getByText('No sightings for these dates.')).toBeVisible()
   expect(screen.queryByRole('button')).toBeNull()

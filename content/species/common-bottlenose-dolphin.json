@@ -4,6 +4,10 @@
   "scientificName": "Tursiops truncatus",
   "gbifKey": 2440447,
   "obisName": "Tursiops truncatus",
+  "habitatMaps": {
+    "range": 41482,
+    "model": 41482
+  },
   "group": "marine-mammals",
   "regions": [
     "atlantic-indian",

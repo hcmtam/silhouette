@@ -4,6 +4,10 @@
   "scientificName": "Ursus maritimus",
   "gbifKey": 2433451,
   "obisName": "Ursus maritimus",
+  "habitatMaps": {
+    "range": 41644,
+    "model": 41644
+  },
   "group": "marine-mammals",
   "regions": [
     "arctic",

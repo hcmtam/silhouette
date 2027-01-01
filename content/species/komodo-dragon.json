@@ -4,6 +4,10 @@
   "scientificName": "Varanus komodoensis",
   "gbifKey": 2470854,
   "obisName": null,
+  "habitatMaps": {
+    "range": 39449,
+    "model": null
+  },
   "group": "reptiles",
   "regions": [
     "asia"

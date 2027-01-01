@@ -4,6 +4,10 @@
   "scientificName": "Monodon monoceros",
   "gbifKey": 5220008,
   "obisName": "Monodon monoceros",
+  "habitatMaps": {
+    "range": 41459,
+    "model": 41459
+  },
   "group": "marine-mammals",
   "regions": [
     "arctic"

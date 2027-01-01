@@ -4,6 +4,10 @@
   "scientificName": "Vombatus ursinus",
   "gbifKey": 2440301,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43009,
+    "model": 43009
+  },
   "group": "primates-and-others",
   "regions": [
     "australia-nz"

@@ -4,6 +4,10 @@
   "scientificName": "Andrias davidianus",
   "gbifKey": 2432037,
   "obisName": null,
+  "habitatMaps": {
+    "range": 26813,
+    "model": 1688535
+  },
   "group": "insects-and-amphibians",
   "regions": [
     "asia"

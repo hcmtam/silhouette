@@ -4,6 +4,10 @@
   "scientificName": "Helarctos malayanus",
   "gbifKey": 2433403,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41655,
+    "model": 41655
+  },
   "group": "carnivores",
   "regions": [
     "asia"

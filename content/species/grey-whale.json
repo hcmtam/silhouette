@@ -4,6 +4,10 @@
   "scientificName": "Eschrichtius robustus",
   "gbifKey": 2440704,
   "obisName": "Eschrichtius robustus",
+  "habitatMaps": {
+    "range": 41478,
+    "model": 41478
+  },
   "group": "marine-mammals",
   "regions": [
     "north-america",

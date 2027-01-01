@@ -4,6 +4,10 @@
   "scientificName": "Aptenodytes forsteri",
   "gbifKey": 2481661,
   "obisName": "Aptenodytes forsteri",
+  "habitatMaps": {
+    "range": 3820,
+    "model": 3820
+  },
   "group": "birds",
   "regions": [
     "antarctica"

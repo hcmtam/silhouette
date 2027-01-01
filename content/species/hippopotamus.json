@@ -4,6 +4,10 @@
   "scientificName": "Hippopotamus amphibius",
   "gbifKey": 2441247,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42149,
+    "model": 42149
+  },
   "group": "large-herbivores",
   "regions": [
     "africa"

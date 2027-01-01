@@ -4,6 +4,10 @@
   "scientificName": "Caretta caretta",
   "gbifKey": 8894817,
   "obisName": "Caretta caretta",
+  "habitatMaps": {
+    "range": 39665,
+    "model": 39665
+  },
   "group": "reptiles",
   "regions": [
     "atlantic-indian",

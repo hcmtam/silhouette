@@ -19,6 +19,13 @@ export const speciesSchema: z.ZodType<Species> = z
     gbifKey: z.number().int().positive(),
     gbifName: text.optional(),
     obisName: text.nullable(),
+    habitatMaps: z
+      .strictObject({
+        range: z.number().int().positive().nullable(),
+        model: z.number().int().positive().nullable(),
+        name: text.optional(),
+      })
+      .refine((m) => m.range || m.model, 'needs a habitat map'),
     group: keys(GROUPS),
     regions: z.array(keys(REGIONS)).min(1),
     home: z.strictObject({

@@ -4,6 +4,10 @@
   "scientificName": "Eidolon helvum",
   "gbifKey": 2432851,
   "obisName": null,
+  "habitatMaps": {
+    "range": 40827,
+    "model": 40827
+  },
   "group": "primates-and-others",
   "regions": [
     "africa"

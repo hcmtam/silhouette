@@ -4,6 +4,11 @@
   "scientificName": "Bison bison",
   "gbifKey": 2441176,
   "obisName": null,
+  "habitatMaps": {
+    "range": 208700,
+    "model": 208700,
+    "name": "Bos bison"
+  },
   "group": "large-herbivores",
   "regions": [
     "north-america"

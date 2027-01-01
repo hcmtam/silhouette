@@ -4,6 +4,10 @@
   "scientificName": "Platalea minor",
   "gbifKey": 2480805,
   "obisName": null,
+  "habitatMaps": {
+    "range": 3729,
+    "model": 3729
+  },
   "group": "birds",
   "regions": [
     "asia"

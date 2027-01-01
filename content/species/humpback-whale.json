@@ -4,6 +4,10 @@
   "scientificName": "Megaptera novaeangliae",
   "gbifKey": 5220086,
   "obisName": "Megaptera novaeangliae",
+  "habitatMaps": {
+    "range": 41566,
+    "model": 41566
+  },
   "group": "marine-mammals",
   "regions": [
     "pacific",

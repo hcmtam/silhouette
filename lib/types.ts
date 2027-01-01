@@ -57,6 +57,9 @@ export type Fact = { text: string; source: string }
 export type Source = { id: string; publisher: string; title: string; url: string; accessed: string }
 export type Picture = { src: string; alt: string; author: string; licence: Licence; page: string }
 
+/** The ids of its habitat maps on iNaturalist, which can differ; null where it has none, or a plainly wrong one. */
+export type HabitatMaps = { range: number | null; model: number | null }
+
 export type Species = {
   slug: string
   commonName: string
@@ -66,6 +69,8 @@ export type Species = {
   gbifName?: string
   /** The name OBIS knows it by; null for land animals. */
   obisName: string | null
+  /** `name` is what iNaturalist calls it, when that differs. */
+  habitatMaps: HabitatMaps & { name?: string }
   group: Group
   regions: Region[]
   home: { center: [number, number]; zoom: number }
@@ -82,3 +87,6 @@ export type Species = {
   sensitive: boolean
   stories: { label: string; url: string }[]
 }
+
+/** The part of an animal the map and its records need. */
+export type MapSpecies = Pick<Species, 'slug' | 'gbifKey' | 'obisName' | 'habitatMaps' | 'home'>

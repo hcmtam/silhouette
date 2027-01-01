@@ -4,6 +4,10 @@
   "scientificName": "Rhinoceros unicornis",
   "gbifKey": 5220113,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43345,
+    "model": 43345
+  },
   "group": "large-herbivores",
   "regions": [
     "asia"

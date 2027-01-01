@@ -1,11 +1,9 @@
 'use client'
+import { useEffect, useRef } from 'react'
 import { sightingDate } from '@/lib/date'
 import type { Sighting } from '@/lib/sightings'
 import { useEscape } from './useEscape'
 import type { Found } from './useSightings'
-import { useEffect, useRef } from 'react'
-
-export { sightingDate }
 
 function Item({ s }: { s: Sighting }) {
   const name = s.source === 'gbif' ? 'GBIF' : 'OBIS'

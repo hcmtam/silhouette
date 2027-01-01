@@ -4,6 +4,10 @@
   "scientificName": "Gorilla beringei",
   "gbifKey": 7262070,
   "obisName": null,
+  "habitatMaps": {
+    "range": 68790,
+    "model": 68790
+  },
   "group": "primates-and-others",
   "regions": [
     "africa"

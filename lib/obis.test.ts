@@ -1,4 +1,4 @@
-import { DEFAULT_FILTER } from './filters'
+import { DEFAULT_FILTER, LAST_YEAR } from './filters'
 import { obisCount, obisNear, obisTiles } from './obis'
 
 const params = (url: string) => Object.fromEntries(new URL(url.replace(/\{.\}/g, '0')).searchParams)
@@ -9,7 +9,7 @@ it('obisTiles asks for the years', () => {
   expect(params(obisTiles('Orcinus orca', DEFAULT_FILTER))).toMatchObject({
     scientificname: 'Orcinus orca',
     startdate: '2015-01-01',
-    enddate: '2026-12-31',
+    enddate: `${LAST_YEAR}-12-31`,
   })
 })
 

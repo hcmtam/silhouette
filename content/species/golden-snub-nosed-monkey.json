@@ -4,6 +4,10 @@
   "scientificName": "Rhinopithecus roxellana",
   "gbifKey": 7262005,
   "obisName": null,
+  "habitatMaps": {
+    "range": 75028,
+    "model": 75028
+  },
   "group": "primates-and-others",
   "regions": [
     "asia"

@@ -4,6 +4,10 @@
   "scientificName": "Ailurus fulgens",
   "gbifKey": 5219446,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41653,
+    "model": 41653
+  },
   "group": "carnivores",
   "regions": [
     "asia"

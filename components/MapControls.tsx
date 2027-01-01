@@ -1,4 +1,5 @@
 'use client'
+import type { ReactNode } from 'react'
 import { FIRST_YEAR, LAST_YEAR, type MapFilter, type SourceChoice } from '@/lib/filters'
 import { MONTHS } from '@/lib/months'
 
@@ -9,9 +10,9 @@ const SOURCES: [SourceChoice, string][] = [
   ['obis', 'OBIS'],
 ]
 
-type Props = { filter: MapFilter; hasObis: boolean; onChange: (f: MapFilter) => void }
+type Props = { filter: MapFilter; hasObis: boolean; onChange: (f: MapFilter) => void; children?: ReactNode }
 
-export function MapControls({ filter, hasObis, onChange }: Props) {
+export function MapControls({ filter, hasObis, onChange, children }: Props) {
   const [from, to] = filter.years
   const year = (label: string, value: number, set: (y: number) => [number, number]) => (
     <select aria-label={label} value={value} onChange={(e) => onChange({ ...filter, years: set(Number(e.target.value)) })}>
@@ -56,6 +57,7 @@ export function MapControls({ filter, hasObis, onChange }: Props) {
         )}
       </div>
       {hasObis && filter.month && <p>OBIS can&apos;t be filtered by month, so this shows GBIF only.</p>}
+      {children}
       <p>Dots are reported sightings.</p>
     </div>
   )

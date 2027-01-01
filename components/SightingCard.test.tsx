@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react'
 import type { Sighting } from '@/lib/sightings'
-import { SightingCard, sightingDate } from './SightingCard'
+import { SightingCard } from './SightingCard'
 
 const bare: Sighting = {
   id: 'gbif-1',
@@ -37,14 +37,6 @@ it('shows a full record, and that it is in both', () => {
   for (const t of ['2 January 2026', 'Canada', 'iNaturalist', 'In GBIF and OBIS']) expect(screen.getByText(t)).toBeVisible()
   expect(screen.getByText(/Photo: Sam, CC BY 4.0/)).toBeVisible()
 })
-it.each([
-  ['2026-01-02', '2 January 2026'],
-  ['2019-07', 'July 2019'],
-  ['2019', '2019'],
-  ['2019-07-01/2019-07-03', '1 July 2019'],
-  ['sometime', null],
-  [null, null],
-])('reads the date %s', (a, b) => expect(sightingDate(a)).toBe(b))
 it('says when there is nothing here', () => {
   render(<SightingCard state="done" items={[]} onClose={vi.fn()} onRetry={vi.fn()} />)
   expect(screen.getByText('No records here. Try closer to a dot.')).toBeVisible()

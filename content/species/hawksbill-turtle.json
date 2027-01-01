@@ -4,6 +4,10 @@
   "scientificName": "Eretmochelys imbricata",
   "gbifKey": 8841716,
   "obisName": "Eretmochelys imbricata",
+  "habitatMaps": {
+    "range": 39672,
+    "model": 39672
+  },
   "group": "reptiles",
   "regions": [
     "pacific",

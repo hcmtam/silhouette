@@ -4,6 +4,10 @@
   "scientificName": "Canis lupus",
   "gbifKey": 5219173,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42048,
+    "model": 42048
+  },
   "group": "carnivores",
   "regions": [
     "north-america",

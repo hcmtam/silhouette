@@ -4,6 +4,10 @@
   "scientificName": "Physeter macrocephalus",
   "gbifKey": 8123917,
   "obisName": "Physeter macrocephalus",
+  "habitatMaps": {
+    "range": 74890,
+    "model": 74890
+  },
   "group": "marine-mammals",
   "regions": [
     "pacific",

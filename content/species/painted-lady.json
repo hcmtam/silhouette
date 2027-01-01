@@ -4,6 +4,10 @@
   "scientificName": "Vanessa cardui",
   "gbifKey": 4299368,
   "obisName": null,
+  "habitatMaps": {
+    "range": 48548,
+    "model": 48548
+  },
   "group": "insects-and-amphibians",
   "regions": [
     "europe",

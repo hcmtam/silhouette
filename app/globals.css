@@ -6,6 +6,7 @@
   --panel: rgb(13 17 22 / 0.86);
   --gbif: #ffb454;
   --obis: #4fd1c5;
+  --habitat: #b9a7ff;
   --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
   --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
@@ -410,6 +411,16 @@ fieldset .gbif :checked + span {
 }
 fieldset .obis :checked + span {
   color: var(--obis);
+}
+fieldset .habitat :checked + span {
+  color: var(--habitat);
+}
+.controls .key {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #8b6ff0;
 }
 fieldset :focus-visible + span {
   outline: 2px solid var(--gbif);

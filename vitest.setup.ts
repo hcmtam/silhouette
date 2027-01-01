@@ -12,7 +12,7 @@ if (typeof window !== 'undefined' && !('PointerEvent' in window)) {
   ;(window as unknown as { PointerEvent: unknown }).PointerEvent = PointerEventPolyfill
 }
 
-// jsdom has no ResizeObserver; the story deck only uses it to re-lay out on resize
+// jsdom has no ResizeObserver; the list uses it to notice when it is shown
 globalThis.ResizeObserver ??= class {
   observe() {}
   unobserve() {}

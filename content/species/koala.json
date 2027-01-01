@@ -4,6 +4,10 @@
   "scientificName": "Phascolarctos cinereus",
   "gbifKey": 2440012,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42983,
+    "model": 42983
+  },
   "group": "primates-and-others",
   "regions": [
     "australia-nz"

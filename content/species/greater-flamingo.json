@@ -4,6 +4,10 @@
   "scientificName": "Phoenicopterus roseus",
   "gbifKey": 4352332,
   "obisName": null,
+  "habitatMaps": {
+    "range": 73222,
+    "model": 73222
+  },
   "group": "birds",
   "regions": [
     "africa",

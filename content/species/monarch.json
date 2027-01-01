@@ -4,6 +4,10 @@
   "scientificName": "Danaus plexippus",
   "gbifKey": 5133088,
   "obisName": null,
+  "habitatMaps": {
+    "range": 48662,
+    "model": 48662
+  },
   "group": "insects-and-amphibians",
   "regions": [
     "north-america",

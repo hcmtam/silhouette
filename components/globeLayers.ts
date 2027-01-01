@@ -2,8 +2,9 @@ import type { ExpressionSpecification, LayerSpecification, SourceSpecification, 
 import { asset } from '@/lib/asset'
 import { sourcesToShow, type MapFilter } from '@/lib/filters'
 import { gbifTiles } from '@/lib/gbif'
+import { habitatTiles, type Habitat } from '@/lib/habitat'
 import { obisTiles } from '@/lib/obis'
-import type { Species } from '@/lib/types'
+import type { MapSpecies } from '@/lib/types'
 
 export const COLORS = { sea: '#07090c', land: '#161b22', borders: '#2a323d', gbif: '#ffb454', obis: '#4fd1c5' }
 
@@ -75,8 +76,23 @@ const dots = (id: string, scale: number, blur: number, [few, many]: [number, num
   },
 })
 
+/** The estimate of where it lives. Its layer goes under the coast, so the sightings stay on top. */
+export function habitatLayer(habitat: Habitat): { source: SourceSpecification; layer: LayerSpecification } {
+  // the model only comes in a faint blue: turn it to the range's violet
+  const violet = { 'raster-opacity': 0.85, 'raster-hue-rotate': 40, 'raster-brightness-min': 0.32 }
+  return {
+    source: { type: 'raster', tiles: [habitatTiles(habitat)], tileSize: 512, maxzoom: 8, attribution: 'iNaturalist' },
+    layer: {
+      id: 'habitat',
+      type: 'raster',
+      source: 'habitat',
+      paint: { 'raster-opacity': 0.55, ...(habitat.kind === 'model' ? violet : {}) },
+    },
+  }
+}
+
 /** What to draw for this animal, bottom first: OBIS, then GBIF over it. */
-export function sightingLayers(species: Species, filter: MapFilter) {
+export function sightingLayers(species: Pick<MapSpecies, 'gbifKey' | 'obisName'>, filter: MapFilter) {
   const show = sourcesToShow(species, filter)
   const sources: Record<string, SourceSpecification> = {}
   const layers: LayerSpecification[] = []

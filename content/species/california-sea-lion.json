@@ -4,6 +4,10 @@
   "scientificName": "Zalophus californianus",
   "gbifKey": 2433458,
   "obisName": "Zalophus californianus",
+  "habitatMaps": {
+    "range": 41740,
+    "model": 41740
+  },
   "group": "marine-mammals",
   "regions": [
     "north-america",

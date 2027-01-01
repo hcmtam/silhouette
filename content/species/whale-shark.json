@@ -4,6 +4,10 @@
   "scientificName": "Rhincodon typus",
   "gbifKey": 2417522,
   "obisName": "Rhincodon typus",
+  "habitatMaps": {
+    "range": 52188,
+    "model": 52188
+  },
   "group": "fish",
   "regions": [
     "pacific",

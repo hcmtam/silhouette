@@ -1,4 +1,4 @@
-import { DEFAULT_FILTER } from './filters'
+import { DEFAULT_FILTER, LAST_YEAR } from './filters'
 import { gbifCount, gbifNear, gbifTiles } from './gbif'
 
 const july = { ...DEFAULT_FILTER, month: 7 }
@@ -16,7 +16,7 @@ describe('gbifTiles', () => {
       srs: 'EPSG:3857',
       bin: 'square',
       squareSize: '128',
-      year: '2015,2026',
+      year: `2015,${LAST_YEAR}`,
     })
   })
   it('leaves out surveys that found none', () => expect(params(gbifTiles(1, july)).occurrenceStatus).toBe('PRESENT'))

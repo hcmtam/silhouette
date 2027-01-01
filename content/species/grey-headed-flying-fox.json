@@ -4,6 +4,10 @@
   "scientificName": "Pteropus poliocephalus",
   "gbifKey": 5218655,
   "obisName": null,
+  "habitatMaps": {
+    "range": 40905,
+    "model": 40905
+  },
   "group": "primates-and-others",
   "regions": [
     "australia-nz"

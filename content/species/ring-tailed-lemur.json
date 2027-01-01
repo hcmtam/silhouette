@@ -4,6 +4,10 @@
   "scientificName": "Lemur catta",
   "gbifKey": 2436412,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43617,
+    "model": 43617
+  },
   "group": "primates-and-others",
   "regions": [
     "africa"

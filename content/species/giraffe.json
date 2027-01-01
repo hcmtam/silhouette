@@ -4,6 +4,10 @@
   "scientificName": "Giraffa camelopardalis",
   "gbifKey": 2441205,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42157,
+    "model": 42157
+  },
   "group": "large-herbivores",
   "regions": [
     "africa"

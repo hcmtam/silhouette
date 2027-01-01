@@ -4,6 +4,10 @@
   "scientificName": "Pongo pygmaeus",
   "gbifKey": 5219532,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43582,
+    "model": 43582
+  },
   "group": "primates-and-others",
   "regions": [
     "asia"

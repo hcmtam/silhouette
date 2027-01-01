@@ -4,6 +4,10 @@
   "scientificName": "Crocodylus porosus",
   "gbifKey": 2441333,
   "obisName": "Crocodylus porosus",
+  "habitatMaps": {
+    "range": 26068,
+    "model": 26068
+  },
   "group": "reptiles",
   "regions": [
     "australia-nz",

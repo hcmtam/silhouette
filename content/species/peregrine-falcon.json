@@ -4,6 +4,10 @@
   "scientificName": "Falco peregrinus",
   "gbifKey": 2481047,
   "obisName": null,
+  "habitatMaps": {
+    "range": 4647,
+    "model": 4647
+  },
   "group": "birds",
   "regions": [
     "north-america",

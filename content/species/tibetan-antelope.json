@@ -4,6 +4,10 @@
   "scientificName": "Pantholops hodgsonii",
   "gbifKey": 2441103,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42382,
+    "model": 42382
+  },
   "group": "large-herbivores",
   "regions": [
     "asia"

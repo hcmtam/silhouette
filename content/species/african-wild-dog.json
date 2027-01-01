@@ -4,6 +4,10 @@
   "scientificName": "Lycaon pictus",
   "gbifKey": 5219317,
   "obisName": null,
+  "habitatMaps": {
+    "range": 42093,
+    "model": 42093
+  },
   "group": "carnivores",
   "regions": [
     "africa"

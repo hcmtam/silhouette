@@ -4,6 +4,10 @@
   "scientificName": "Ambystoma mexicanum",
   "gbifKey": 2431950,
   "obisName": null,
+  "habitatMaps": {
+    "range": 26777,
+    "model": null
+  },
   "group": "insects-and-amphibians",
   "regions": [
     "central-south-america"

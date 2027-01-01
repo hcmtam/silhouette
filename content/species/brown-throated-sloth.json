@@ -4,6 +4,10 @@
   "scientificName": "Bradypus variegatus",
   "gbifKey": 2436353,
   "obisName": null,
+  "habitatMaps": {
+    "range": 47067,
+    "model": 47067
+  },
   "group": "primates-and-others",
   "regions": [
     "central-south-america"

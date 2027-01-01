@@ -4,6 +4,10 @@
   "scientificName": "Diomedea exulans",
   "gbifKey": 5229302,
   "obisName": "Diomedea exulans",
+  "habitatMaps": {
+    "range": 4117,
+    "model": 4117
+  },
   "group": "birds",
   "regions": [
     "antarctica",

@@ -4,6 +4,10 @@
   "scientificName": "Ursus americanus",
   "gbifKey": 2433407,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41638,
+    "model": 41638
+  },
   "group": "carnivores",
   "regions": [
     "north-america"

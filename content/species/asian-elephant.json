@@ -4,6 +4,10 @@
   "scientificName": "Elephas maximus",
   "gbifKey": 5219461,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43697,
+    "model": 43697
+  },
   "group": "large-herbivores",
   "regions": [
     "asia"

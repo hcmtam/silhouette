@@ -4,6 +4,10 @@
   "scientificName": "Dermochelys coriacea",
   "gbifKey": 9789983,
   "obisName": "Dermochelys coriacea",
+  "habitatMaps": {
+    "range": 39677,
+    "model": 39677
+  },
   "group": "reptiles",
   "regions": [
     "atlantic-indian",

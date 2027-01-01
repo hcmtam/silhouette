@@ -4,6 +4,10 @@
   "scientificName": "Calidris canutus",
   "gbifKey": 2481765,
   "obisName": null,
+  "habitatMaps": {
+    "range": 3845,
+    "model": 3845
+  },
   "group": "birds",
   "regions": [
     "arctic",

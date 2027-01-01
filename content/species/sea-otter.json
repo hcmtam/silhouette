@@ -4,6 +4,10 @@
   "scientificName": "Enhydra lutris",
   "gbifKey": 2433670,
   "obisName": "Enhydra lutris",
+  "habitatMaps": {
+    "range": 41860,
+    "model": 41860
+  },
   "group": "marine-mammals",
   "regions": [
     "north-america",

@@ -4,6 +4,10 @@
   "scientificName": "Ciconia ciconia",
   "gbifKey": 2481912,
   "obisName": null,
+  "habitatMaps": {
+    "range": 4733,
+    "model": 4733
+  },
   "group": "birds",
   "regions": [
     "europe",

@@ -4,6 +4,10 @@
   "scientificName": "Ursus arctos",
   "gbifKey": 2433433,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41641,
+    "model": 41641
+  },
   "group": "carnivores",
   "regions": [
     "north-america",

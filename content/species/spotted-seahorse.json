@@ -4,6 +4,10 @@
   "scientificName": "Hippocampus kuda",
   "gbifKey": 5201037,
   "obisName": "Hippocampus kuda",
+  "habitatMaps": {
+    "range": null,
+    "model": 84970
+  },
   "group": "fish",
   "regions": [
     "asia",

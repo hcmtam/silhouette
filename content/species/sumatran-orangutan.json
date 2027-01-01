@@ -4,6 +4,10 @@
   "scientificName": "Pongo abelii",
   "gbifKey": 5707420,
   "obisName": null,
+  "habitatMaps": {
+    "range": 569678,
+    "model": 569678
+  },
   "group": "primates-and-others",
   "regions": [
     "asia"

@@ -4,6 +4,10 @@
   "scientificName": "Oncorhynchus nerka",
   "gbifKey": 5204039,
   "obisName": "Oncorhynchus nerka",
+  "habitatMaps": {
+    "range": 69922,
+    "model": 69922
+  },
   "group": "fish",
   "regions": [
     "north-america",

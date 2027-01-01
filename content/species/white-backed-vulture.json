@@ -4,6 +4,10 @@
   "scientificName": "Gyps africanus",
   "gbifKey": 9487001,
   "obisName": null,
+  "habitatMaps": {
+    "range": 5363,
+    "model": 5363
+  },
   "group": "birds",
   "regions": [
     "africa"

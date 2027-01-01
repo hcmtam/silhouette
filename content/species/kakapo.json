@@ -4,6 +4,11 @@
   "scientificName": "Strigops habroptila",
   "gbifKey": 2479236,
   "obisName": null,
+  "habitatMaps": {
+    "range": 1584019,
+    "model": null,
+    "name": "Strigops habroptilus"
+  },
   "group": "birds",
   "regions": [
     "australia-nz"

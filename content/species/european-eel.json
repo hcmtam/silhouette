@@ -4,6 +4,10 @@
   "scientificName": "Anguilla anguilla",
   "gbifKey": 5212973,
   "obisName": "Anguilla anguilla",
+  "habitatMaps": {
+    "range": 94105,
+    "model": 94105
+  },
   "group": "fish",
   "regions": [
     "europe",

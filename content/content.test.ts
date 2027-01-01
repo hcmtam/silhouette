@@ -39,4 +39,5 @@ it.each<[string, (s: Species) => unknown]>([
   ['name', (s) => s.commonName],
   ['summary', (s) => s.summary.text],
   ['photo', (s) => s.photo.page],
+  ['habitat map', (s) => s.habitatMaps.range ?? s.habitatMaps.model],
 ])('no two animals share a %s', (_, of) => expect(new Set(all.map(of)).size).toBe(all.length))

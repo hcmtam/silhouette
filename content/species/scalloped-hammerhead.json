@@ -4,6 +4,10 @@
   "scientificName": "Sphyrna lewini",
   "gbifKey": 2418789,
   "obisName": "Sphyrna lewini",
+  "habitatMaps": {
+    "range": 56764,
+    "model": 56764
+  },
   "group": "fish",
   "regions": [
     "pacific",

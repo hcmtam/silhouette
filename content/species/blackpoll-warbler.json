@@ -4,6 +4,10 @@
   "scientificName": "Setophaga striata",
   "gbifKey": 6092935,
   "obisName": null,
+  "habitatMaps": {
+    "range": 145240,
+    "model": 145240
+  },
   "group": "birds",
   "regions": [
     "north-america",

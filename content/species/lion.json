@@ -4,6 +4,10 @@
   "scientificName": "Panthera leo",
   "gbifKey": 5219404,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41964,
+    "model": 41964
+  },
   "group": "carnivores",
   "regions": [
     "africa",

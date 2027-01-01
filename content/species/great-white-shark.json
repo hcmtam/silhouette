@@ -4,6 +4,10 @@
   "scientificName": "Carcharodon carcharias",
   "gbifKey": 2420694,
   "obisName": "Carcharodon carcharias",
+  "habitatMaps": {
+    "range": 50873,
+    "model": 50873
+  },
   "group": "fish",
   "regions": [
     "pacific",

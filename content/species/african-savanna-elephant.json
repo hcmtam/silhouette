@@ -4,6 +4,10 @@
   "scientificName": "Loxodonta africana",
   "gbifKey": 2435350,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43694,
+    "model": 43694
+  },
   "group": "large-herbivores",
   "regions": [
     "africa"

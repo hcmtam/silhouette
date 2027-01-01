@@ -4,6 +4,10 @@
   "scientificName": "Acinonyx jubatus",
   "gbifKey": 2435270,
   "obisName": null,
+  "habitatMaps": {
+    "range": 41955,
+    "model": 41955
+  },
   "group": "carnivores",
   "regions": [
     "africa",

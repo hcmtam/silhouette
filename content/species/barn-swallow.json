@@ -4,6 +4,10 @@
   "scientificName": "Hirundo rustica",
   "gbifKey": 9515886,
   "obisName": null,
+  "habitatMaps": {
+    "range": 11901,
+    "model": 11901
+  },
   "group": "birds",
   "regions": [
     "north-america",

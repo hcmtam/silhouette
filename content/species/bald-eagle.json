@@ -4,6 +4,10 @@
   "scientificName": "Haliaeetus leucocephalus",
   "gbifKey": 2480446,
   "obisName": null,
+  "habitatMaps": {
+    "range": 5305,
+    "model": 5305
+  },
   "group": "birds",
   "regions": [
     "north-america"

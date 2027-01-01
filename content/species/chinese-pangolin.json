@@ -4,6 +4,10 @@
   "scientificName": "Manis pentadactyla",
   "gbifKey": 5219638,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43366,
+    "model": 43366
+  },
   "group": "primates-and-others",
   "regions": [
     "asia"

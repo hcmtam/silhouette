@@ -4,6 +4,10 @@
   "scientificName": "Pan troglodytes",
   "gbifKey": 5219534,
   "obisName": null,
+  "habitatMaps": {
+    "range": 43577,
+    "model": 43577
+  },
   "group": "primates-and-others",
   "regions": [
     "africa"

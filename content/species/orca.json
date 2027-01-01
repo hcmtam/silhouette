@@ -4,6 +4,10 @@
   "scientificName": "Orcinus orca",
   "gbifKey": 2440483,
   "obisName": "Orcinus orca",
+  "habitatMaps": {
+    "range": 41521,
+    "model": 41521
+  },
   "group": "marine-mammals",
   "regions": [
     "arctic",

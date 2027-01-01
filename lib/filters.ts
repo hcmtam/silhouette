@@ -1,14 +1,29 @@
+import type { HabitatChoice } from './habitat'
 import type { Group, Region, Species } from './types'
 
 export const FIRST_YEAR = 2000
-export const LAST_YEAR = 2026
+/** This year, by the visitor's clock. */
+export const LAST_YEAR = new Date().getFullYear()
 
 export type SourceChoice = 'both' | 'gbif' | 'obis'
 /** month: 1 to 12, or null for all year */
 export type MapFilter = { years: [number, number]; month: number | null; source: SourceChoice }
 export const DEFAULT_FILTER: MapFilter = { years: [2015, LAST_YEAR], month: null, source: 'both' }
 
-export type ListItem = Pick<Species, 'slug' | 'commonName' | 'scientificName' | 'group' | 'regions' | 'status' | 'silhouette'>
+/** The part of an animal the list needs. Every page carries all of them, so it stays small. */
+export type ListItem = Pick<Species, 'slug' | 'commonName' | 'scientificName' | 'group' | 'regions'> & {
+  status: Pick<Species['status'], 'category'>
+  silhouette: Pick<Species['silhouette'], 'src'>
+}
+export const listItem = ({ slug, commonName, scientificName, group, regions, status, silhouette }: ListItem): ListItem => ({
+  slug,
+  commonName,
+  scientificName,
+  group,
+  regions,
+  status: { category: status.category },
+  silhouette: { src: silhouette.src },
+})
 export type Query = { text: string; group: Group | null; region: Region | null }
 
 /** "Galápagos " -> "galapagos" */
@@ -40,11 +55,12 @@ export function readFilter(search: string): MapFilter {
 }
 
 /** "?y=2018-2020&m=7", or nothing when all is as it opens. */
-export function writeFilter(f: MapFilter): string {
+export function writeFilter(f: MapFilter, habitat: HabitatChoice = 'range'): string {
   const p = new URLSearchParams()
   if (f.years.join() !== DEFAULT_FILTER.years.join()) p.set('y', f.years.join('-'))
   if (f.month) p.set('m', String(f.month))
   if (f.source !== 'both') p.set('src', f.source)
+  if (habitat !== 'range') p.set('h', habitat)
   const link = p.toString()
   return link && `?${link}`
 }

@@ -4,6 +4,10 @@
   "scientificName": "Prionace glauca",
   "gbifKey": 2417940,
   "obisName": "Prionace glauca",
+  "habitatMaps": {
+    "range": 110361,
+    "model": 110361
+  },
   "group": "fish",
   "regions": [
     "atlantic-indian",

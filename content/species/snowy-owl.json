@@ -4,6 +4,10 @@
   "scientificName": "Bubo scandiacus",
   "gbifKey": 5959143,
   "obisName": null,
+  "habitatMaps": {
+    "range": 144594,
+    "model": 144594
+  },
   "group": "birds",
   "regions": [
     "arctic",

@@ -4,6 +4,10 @@
   "scientificName": "Pantala flavescens",
   "gbifKey": 1427855,
   "obisName": null,
+  "habitatMaps": {
+    "range": null,
+    "model": 108344
+  },
   "group": "insects-and-amphibians",
   "regions": [
     "asia",
